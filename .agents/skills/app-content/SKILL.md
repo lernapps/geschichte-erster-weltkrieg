@@ -44,3 +44,10 @@ Letters of Karl, Anna and Louis are invented ("erfunden"), based on field post l
 2. Start with a recap page for prerequisites, then one page per competency of the map with `competencies:`.
 3. Use the patterns above, drawings in `src/images/`, gebiete in the data file, `npx vp check --fix`, `npx --no -- lernapps check`, commit.
 4. Next increments (Weimar chapters of the same strand) are issue #520.
+
+## Rules learned from mistakes
+
+- `matching`: the right-hand entries must be unique; use distinct answers, not repeated camp names.
+- `table`: header cells and row-header cells must not be empty and need `{ de, en }` maps.
+- `quote` and `figure` with `image` need `source`, `author` and `licence`; the image path is `images/<name>.svg`.
+- The timeline component's bar name must be short (years only), else it overflows at the right edge.
