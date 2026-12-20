@@ -40,11 +40,11 @@ blocks:
           de: |
             **Leitfrage: Warum war 1917 ein Wendejahr, und war der Frieden von 1919 gerecht?**
 
-            Russland führte seit 1914 Krieg gegen das Deutsche Reich und Österreich-Ungarn. Millionen Soldaten waren gefallen, in den Städten fehlte Brot, und der Zar Nikolaus II. regierte allein. Im Frühjahr 1917 streikten Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd. Soldaten schossen nicht mehr auf sie.
+            Russland führte seit 1914 Krieg gegen das Deutsche Reich und Österreich-Ungarn. Millionen Soldaten waren gefallen, in den Städten fehlte Brot, und der Zar Nikolaus II. hatte fast die ganze Macht. Im Frühjahr 1917 streikten Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd. Soldaten schossen nicht mehr auf sie.
           en: |
             **Key question: Why was 1917 a turning point, and was the peace of 1919 fair?**
 
-            Russia had been at war since 1914 against the German Empire and Austria-Hungary. Millions of soldiers had died, there was no bread in the cities, and Tsar Nicholas II ruled alone. In spring 1917 workers went on strike in the capital, Petrograd. Soldiers no longer shot at them.
+            Russia had been at war since 1914 against the German Empire and Austria-Hungary. Millions of soldiers had died, there was no bread in the cities, and Tsar Nicholas II held almost all the power. In spring 1917 workers went on strike in the capital, Petrograd. Soldiers no longer shot at them.
   - type: section
     id: ablauf
     title: { de: Zwei Revolutionen im Jahr 1917, en: Two revolutions in 1917 }
@@ -143,11 +143,11 @@ blocks:
             info: { de: "Richtig, beides machte die Menschen wütend.", en: "Right, both made people angry." }
           - text:
               {
-                de: "Der Zar hatte Russland gerade eine Verfassung gegeben.",
-                en: "The Tsar had just given Russia a constitution.",
+                de: "Der Zar hatte gerade seine Macht an das Parlament abgegeben.",
+                en: "The Tsar had just handed his power to parliament.",
               }
             correct: false
-            info: { de: "Nein, der Zar herrschte allein.", en: "No, the Tsar ruled alone." }
+            info: { de: "Nein, der Zar behielt die entscheidende Macht.", en: "No, the Tsar kept the decisive power." }
           - text: { de: "Russland hatte den Krieg schon gewonnen.", en: "Russia had already won the war." }
             correct: false
             info: { de: "Nein, es erlitt schwere Niederlagen.", en: "No, it suffered heavy defeats." }

@@ -202,8 +202,8 @@ blocks:
             }
         explanation:
           {
-            de: "Beide Soldaten litten unter Nässe und Kälte. Die Briefe zeigen zwei Sichten auf denselben Graben.",
-            en: "Both soldiers suffered from wet and cold. The letters show two views of the same trench.",
+            de: "Beide Soldaten litten unter Nässe und Kälte. Die Briefe zeigen zwei Sichten auf dieselbe Front.",
+            en: "Both soldiers suffered from wet and cold. The letters show two views of the same front.",
           }
       - type: multiple-choice
         id: industrieller-krieg

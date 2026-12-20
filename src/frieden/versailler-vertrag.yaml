@@ -13,11 +13,11 @@ blocks:
           de: |
             **Leitfrage: War der Frieden von 1919 gerecht?**
 
-            Am 11. November 1918 schwiegen die Waffen: Das Deutsche Reich unterschrieb einen Waffenstillstand. Danach verhandelten die Sieger in Paris über den Frieden. Das Deutsche Reich durfte nicht mitverhandeln. Am 28. Juni 1919 musste es im Schloss von Versailles den **Versailler Vertrag** unterschreiben.
+            Am 11. November 1918 schwiegen die Waffen: Das Deutsche Reich unterschrieb einen Waffenstillstand. Danach verhandelten die Sieger in Paris über den Frieden. Das Deutsche Reich durfte nicht mitverhandeln, nur schriftliche Einwände schicken. Am 28. Juni 1919 musste es im Schloss von Versailles den **Versailler Vertrag** unterschreiben.
           en: |
             **Key question: Was the peace of 1919 fair?**
 
-            On 11 November 1918 the guns fell silent: the German Empire signed an armistice. Afterwards the victors negotiated the peace in Paris. The German Empire was not allowed to take part. On 28 June 1919 it had to sign the **Treaty of Versailles** in the palace of Versailles.
+            On 11 November 1918 the guns fell silent: the German Empire signed an armistice. Afterwards the victors negotiated the peace in Paris. The German Empire was not allowed to take part, only to send written objections. On 28 June 1919 it had to sign the **Treaty of Versailles** in the palace of Versailles.
       - type: table
         caption: { de: "Die wichtigsten Bestimmungen", en: "The main terms" }
         header: [{ de: Bestimmung, en: Term }, { de: Inhalt, en: Content }]
@@ -25,8 +25,8 @@ blocks:
           - [
               { de: Gebiete, en: Territory },
               {
-                de: "Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen. Alle Kolonien gingen verloren.",
-                en: "Alsace-Lorraine to France, large parts of Posen and West Prussia to Poland. All colonies were lost.",
+                de: "Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen, außerdem Nordschleswig und Eupen-Malmedy. Danzig und das Saargebiet kamen unter den Völkerbund. Alle Kolonien gingen verloren.",
+                en: "Alsace-Lorraine to France, large parts of Posen and West Prussia to Poland, plus North Schleswig and Eupen-Malmedy. Danzig and the Saar went under the League of Nations. All colonies were lost.",
               },
             ]
           - [

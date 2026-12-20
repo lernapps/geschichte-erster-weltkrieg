@@ -109,12 +109,12 @@ blocks:
           en: "I no longer know any parties, I only know Germans."
         origin:
           author: { de: "Kaiser Wilhelm II.", en: "Kaiser Wilhelm II" }
-          work: { de: Thronrede, en: Speech from the throne }
+          work: { de: Rede des Kaisers, en: Speech of the Kaiser }
           year: 1914
         source:
           {
-            de: "Thronrede im Reichstag am 4. August 1914",
-            en: "Speech from the throne in the Reichstag on 4 August 1914",
+            de: "Rede des Kaisers in Berlin, August 1914 (Wortlaut nach der gängigen Überlieferung)",
+            en: "Speech of the Kaiser in Berlin, August 1914 (wording as commonly handed down)",
           }
         licence: gemeinfrei
       - type: text
@@ -202,7 +202,7 @@ blocks:
         text: { de: "Ist es eine Quelle oder eine Darstellung?", en: "Is it a source or a retelling?" }
         pairs:
           - {
-              left: { de: "Die Thronrede von 1914", en: "The speech from the throne of 1914" },
+              left: { de: "Die Rede des Kaisers von 1914", en: "The Kaiser's speech of 1914" },
               right: { de: "Quelle aus der Zeit", en: "Source from the time" },
             }
           - {
