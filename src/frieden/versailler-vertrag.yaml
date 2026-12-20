@@ -140,7 +140,7 @@ blocks:
             de: "Wie viele Soldaten durfte das deutsche Heer nach dem Vertrag höchstens haben?",
             en: "At most how many soldiers could the German army have under the treaty?",
           }
-        answer: 100 000
+        answer: 100000
         tolerance: 0
         unit: { de: Soldaten, en: soldiers }
         explanation:
