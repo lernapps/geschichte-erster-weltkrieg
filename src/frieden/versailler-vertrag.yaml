@@ -50,6 +50,21 @@ blocks:
                 en: "Article 231: the German Empire and its allies bear responsibility for all damage caused by the war.",
               },
             ]
+      - type: figure
+        image: images/orpen-friedensunterzeichnung-versailles-1919.jpg
+        alt:
+          {
+            de: "Gemälde des Spiegelsaals von Versailles: Delegierte sitzen an langen Tischen unter hohen Fenstern und Kronleuchtern.",
+            en: "Painting of the Hall of Mirrors at Versailles: Delegates sit at long tables under tall windows and chandeliers.",
+          }
+        caption:
+          {
+            de: "Gemälde von William Orpen: Die Unterzeichnung des Friedens im Spiegelsaal von Versailles am 28. Juni 1919. Ein Gemälde ist eine Darstellung des Malers, kein Foto.",
+            en: "Painting by William Orpen: The signing of the peace in the Hall of Mirrors at Versailles on 28 June 1919. A painting is the painter's picture, not a photograph.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg"
+        author: "William Orpen"
+        licence: gemeinfrei
   - type: section
     id: sichten
     title: { de: Zwei Sichten, en: Two views }
@@ -75,6 +90,21 @@ blocks:
         source: { de: "eigener Text, nach Stimmen der Zeit", en: "own text, based on voices of the time" }
         licence: CC-BY-4.0
         author: Oliver Jägle
+      - type: figure
+        image: images/demonstration-reichstag-versailles-1919.jpg
+        alt:
+          {
+            de: "Schwarz-weiß-Foto einer riesigen Menschenmenge vor dem Reichstagsgebäude.",
+            en: "Black-and-white photo of a huge crowd in front of the Reichstag building.",
+          }
+        caption:
+          {
+            de: "Foto: Demonstration vor dem Reichstag gegen den Versailler Vertrag, 15. Mai 1919. Das Foto zeigt die Empörung vieler Deutscher.",
+            en: "Photo: Demonstration in front of the Reichstag against the Treaty of Versailles, 15 May 1919. The photo shows the anger of many Germans.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Mass_demonstration_in_front_of_the_Reichstag_against_the_Treaty_of_Versailles.jpg"
+        author: "unbekannt"
+        licence: gemeinfrei
       - type: text
         text:
           de: |

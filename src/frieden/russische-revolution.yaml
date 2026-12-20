@@ -87,6 +87,21 @@ blocks:
                   en: "Russia makes peace with the German Empire and loses large areas.",
                 },
             }
+      - type: figure
+        image: images/lenin-1920.jpg
+        alt:
+          {
+            de: "Schwarz-weiß-Porträt eines Mannes mit Glatze und Spitzbart in dunklem Anzug mit Krawatte.",
+            en: "Black-and-white portrait of a bald man with a goatee in a dark suit and tie.",
+          }
+        caption:
+          {
+            de: "Foto: Wladimir Lenin, Führer der Bolschewiki, April 1920. Das Porträt entstand nach der Revolution von 1917.",
+            en: "Photo: Vladimir Lenin, leader of the Bolsheviks, April 1920. The portrait was taken after the revolution of 1917.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg"
+        author: "unbekannt"
+        licence: gemeinfrei
       - type: text
         text:
           de: "Die **Bolschewiki** waren eine Partei, die sich auf Marx berief. Sie versprachen Frieden, Land für die Bauern und Brot für die Städte. Weil die Übergangsregierung den Krieg weiterführte, verlor sie Rückhalt. Nach der Machtübernahme entstand eine Regierung, die keine Opposition duldete."

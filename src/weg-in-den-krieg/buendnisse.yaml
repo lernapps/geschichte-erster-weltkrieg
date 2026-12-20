@@ -144,6 +144,21 @@ blocks:
             Der **Dreibund** (seit 1882) und die **Entente** (Frankreich und Russland 1892, mit Großbritannien 1904 und 1907) waren **Bündnisse**: Wer einen Partner angriff, bekam es mit allen zu tun. Zugleich gab es ein **Wettrüsten**: Das Deutsche Reich baute eine große Kriegsflotte und Großbritannien baute noch mehr Schiffe. Alle Großmächte vergrößerten ihre Heere.
           en: |
             The **Triple Alliance** (since 1882) and the **Entente** (France and Russia in 1892, with Britain in 1904 and 1907) were **alliances**: whoever attacked one partner had to deal with all of them. At the same time there was an **arms race**: the German Empire built a large war fleet and Britain built even more ships. All the great powers made their armies bigger.
+      - type: figure
+        image: images/karikatur-no-limit-1909.jpg
+        alt:
+          {
+            de: "Farbige Karikatur: Staatsoberhäupter sitzen an einem Pokertisch und setzen Kriegsschiffe als Einsatz.",
+            en: "Coloured cartoon: Heads of state sit at a poker table and stake warships as their bets.",
+          }
+        caption:
+          {
+            de: "Karikatur „No Limit“ (Kein Limit), amerikanische Zeitschrift Puck, 1909: Die Mächte pokern mit Kriegsschiffen. Das ist eine Quelle, die zeigt, wie Zeitgenossen das Flottenwettrüsten sahen.",
+            en: "Cartoon “No Limit”, American magazine Puck, 1909: The powers gamble with warships. It is a source that shows how contemporaries saw the naval arms race.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Naval-race-1909.jpg"
+        author: "Louis M. Glackens (Puck)"
+        licence: gemeinfrei
       - type: definition
         term: { de: Bündnis, en: Alliance }
         explanation:

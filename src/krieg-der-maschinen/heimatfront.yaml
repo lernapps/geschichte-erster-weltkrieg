@@ -64,31 +64,57 @@ blocks:
     id: heimat
     title: { de: Leben zu Hause, en: Life at home }
     blocks:
-      - type: labelled-figure
-        image: images/lebensmittelkarte.svg
-        alt:
-          de: "Eine Karte mit vielen kleinen Abschnitten. Links drei Reihen: oben Brot (1), in der Mitte Brot und Kartoffeln (2), unten Kartoffeln und Fett (3). Rechts vier Abschnitte mit Fettmarken (3) und ein roter Stempel (4)."
-          en: "A card with many small coupons. On the left three rows: bread at the top (1), bread and potatoes in the middle (2), potatoes and fat below (3). On the right four coupons for fat (3) and a red stamp (4)."
-        caption:
-          {
-            de: "Zeichnung einer Lebensmittelkarte: Mit Abschnitten bekam man nur eine bestimmte Menge.",
-            en: "Drawing of a ration card: with coupons you only got a set amount.",
-          }
-        source:
-          { de: eigene Zeichnung (Nachzeichnung einer Lebensmittelkarte), en: own drawing (redrawn from a ration card) }
-        author: Oliver Jägle
-        licence: CC-BY-4.0
-        labels:
-          - { x: 35, y: 28, text: { de: Brotmarken, en: Bread coupons } }
-          - { x: 35, y: 42, text: { de: "Brot- und Kartoffelmarken", en: "Bread and potato coupons" } }
-          - { x: 25, y: 66, text: { de: "Kartoffel- und Fettmarken", en: "Potato and fat coupons" } }
-          - { x: 80, y: 80, text: { de: Stempel, en: Stamp } }
       - type: text
         text:
           de: |
             Großbritannien sperrte mit seinen Schiffen die Meere. Dadurch kam kaum Nahrung nach Deutschland, und es fehlten auch viele Männer auf den Feldern. Seit 1915 gab es **Lebensmittelkarten**. Im Winter 1916/17 hungerten viele, weil die Kartoffeln schlecht geraten waren und es fast nur Steckrüben gab. Frauen übernahmen die Arbeit der Männer, in Fabriken, Straßenbahnen und auf dem Hof. Zu Kriegsbeginn hatte der Kaiser gesagt, er kenne keine Parteien mehr, nur noch Deutsche. Später stritt man wieder, und viele streikten.
           en: |
             Britain blocked the seas with its ships. As a result hardly any food reached Germany, and many men were missing in the fields. From 1915 there were **ration cards**. In the winter of 1916/17 many went hungry because the potato harvest was bad and there were almost only swedes. Women took over the men's work, in factories, trams and on farms. At the start of the war the Kaiser had said that he knew no parties any more, only Germans. Later people quarrelled again, and many went on strike.
+      - type: figure
+        image: images/strassenbahnschaffnerinnen-bordeaux-1916.jpg
+        alt:
+          {
+            de: "Schwarz-weiß-Foto einer Straßenbahn. Frauen in Dienstkleidung stehen auf der Plattform, Kinder und Passanten stehen davor.",
+            en: "Black-and-white photo of a tram. Women in uniform stand on the platform, children and passers-by stand in front.",
+          }
+        caption:
+          {
+            de: "Foto: Frauen als Straßenbahnschaffnerinnen in Bordeaux (Frankreich), 1916. In allen Krieg führenden Ländern übernahmen Frauen Männerarbeit.",
+            en: "Photo: Women as tram conductors in Bordeaux (France), 1916. In all warring countries women took over men's work.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:A_Bordeaux,_les_femmes_conductrices_de_Tramway_-_btv1b90448843.jpg"
+        author: "Agence de presse Meurisse (Gallica/BnF)"
+        licence: gemeinfrei
+      - type: figure
+        image: images/plakat-john-bull-1915.jpg
+        alt:
+          {
+            de: "Plakat: Ein Mann in einer Weste mit britischer Flagge zeigt mit dem Finger auf den Betrachter. Hinter ihm steht eine Reihe Soldaten mit einer Lücke.",
+            en: "Poster: A man in a waistcoat with the British flag points his finger at the viewer. Behind him stands a line of soldiers with a gap.",
+          }
+        caption:
+          {
+            de: "Britisches Werbeplakat „Who's absent? Is it you?“ (Wer fehlt? Bist du es?), um 1915. Plakate wie dieses sollten Männer zum Kriegsdienst bewegen. Auch in Deutschland gab es solche Propaganda.",
+            en: "British recruiting poster “Who's absent? Is it you?”, about 1915. Posters like this were meant to move men to join up. There was such propaganda in Germany too.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:John_Bull_-_World_War_I_recruiting_poster.jpeg"
+        author: "unbekannt (Parliamentary Recruiting Committee, London)"
+        licence: gemeinfrei
+      - type: figure
+        image: images/feldpostkarte-kamerad.jpg
+        alt:
+          {
+            de: "Farbige Postkarte: Ein Soldat mit Tornister kniet an einem Holzkreuz auf einer Wiese. Darunter steht „Ich hatt' einen Kameraden!“.",
+            en: "Coloured postcard: A soldier with a pack kneels at a wooden cross in a meadow. Below it says “Ich hatt' einen Kameraden!”.",
+          }
+        caption:
+          {
+            de: "Feldpostkarte „Ich hatt' einen Kameraden“ (nach einem bekannten Lied), um 1915. Solche gedruckten Karten verschickten Soldaten und Familien.",
+            en: "Field post card “Ich hatt' einen Kameraden” (after a well-known song), about 1915. Soldiers and families sent such printed cards.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Feldpostkarte_1._Weltkrieg,_Kamerad.jpg"
+        author: "Verlag Karl Voegels, Berlin"
+        licence: CC0-1.0
       - type: definition
         term: { de: Heimatfront, en: Home front }
         explanation:

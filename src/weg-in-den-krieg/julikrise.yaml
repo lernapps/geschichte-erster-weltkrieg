@@ -18,6 +18,21 @@ blocks:
             **Key question: Why did a war across the whole of Europe begin in 1914, and where could it still have been stopped?**
 
             On 28 June 1914 a young Serb shot the Austrian heir to the throne, Franz Ferdinand, and his wife Sophie in Sarajevo. That was the **trigger**. The **causes** lay deeper: alliances, the arms race, quarrels over colonies and national pride. What happened in the next five weeks is called the **July Crisis**.
+      - type: figure
+        image: images/sarajevo-festnahme-1914.jpg
+        alt:
+          {
+            de: "Schwarz-weiß-Foto: Polizisten in Uniform führen einen Mann durch eine Menschenmenge vor einem Gebäude ab.",
+            en: "Black-and-white photo: Uniformed policemen lead a man away through a crowd in front of a building.",
+          }
+        caption:
+          {
+            de: "Foto: Eine Festnahme in Sarajevo am 28. Juni 1914. Oft wird sie mit dem Attentäter in Verbindung gebracht. Forschende halten es für möglich, dass ein unbeteiligter Zuschauer festgenommen wurde.",
+            en: "Photo: An arrest in Sarajevo on 28 June 1914. It is often linked to the assassin. Researchers think it possible that an uninvolved bystander was arrested.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Ferdinand_Behr_arrested_in_Sarajevo_1914.jpg"
+        author: "unbekannt"
+        licence: gemeinfrei
       - type: definition
         term: { de: Anlass, en: Trigger }
         explanation:

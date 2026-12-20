@@ -88,6 +88,21 @@ blocks:
     id: graben
     title: { de: Der Graben, en: The trench }
     blocks:
+      - type: figure
+        image: images/graben-somme-1916.jpg
+        alt:
+          {
+            de: "Schwarz-weiß-Foto eines schmalen, tiefen Grabens mit Holzverkleidung. Ein Soldat mit Helm und Gewehr hält Wache, die anderen ruhen sich erschöpft aus.",
+            en: "Black-and-white photo of a narrow, deep trench with timber revetment. One soldier in a helmet with a rifle keeps watch, the others rest exhausted.",
+          }
+        caption:
+          {
+            de: "Foto: Britische Soldaten in einem eroberten deutschen Graben an der Somme, Juli 1916. Eine Fotografie ist eine Quelle, sie zeigt nur einen Augenblick.",
+            en: "Photo: British soldiers in a captured German trench on the Somme, July 1916. A photograph is a source, but it shows only a moment.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Cheshire_Regiment_trench_Somme_1916.jpg"
+        author: "John Warwick Brooke (Imperial War Museum)"
+        licence: gemeinfrei
       - type: labelled-figure
         image: images/schuetzengraben.svg
         alt:

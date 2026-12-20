@@ -13,30 +13,11 @@ blocks:
           de: |
             **Leitfrage: Wie erinnern wir uns heute an den Krieg?**
 
-            Fast jeder Ort in Deutschland, Frankreich und Großbritannien hat ein Denkmal für die Toten des Ersten Weltkriegs. Meist stehen Namen darauf. Ein Denkmal ist eine **Spur**: Es zeigt nicht nur den Krieg, sondern auch, wie Menschen danach an ihn erinnern wollten. Hier siehst du eine Zeichnung eines solchen Denkmals.
+            Fast jeder Ort in Deutschland, Frankreich und Großbritannien hat ein Denkmal für die Toten des Ersten Weltkriegs. Meist stehen Namen darauf. Ein Denkmal ist eine **Spur**: Es zeigt nicht nur den Krieg, sondern auch, wie Menschen danach an ihn erinnern wollten. Suche in deinem Ort oder auf dem Friedhof ein solches Denkmal und lies die Inschrift.
           en: |
             **Key question: How do we remember the war today?**
 
-            Almost every village in Germany, France and Britain has a memorial to the dead of the First World War. Usually names are on it. A monument is a **trace**: it shows not only the war but also how people afterwards wanted to remember it. Here you see a drawing of such a monument.
-      - type: labelled-figure
-        image: images/kriegerdenkmal.svg
-        alt:
-          de: "Zeichnung eines Denkmals: ein Steinpfeiler auf Stufen. Oben ein Kreuz (1), darunter ein Feld für die Inschrift (2), darunter eine Tafel mit vielen Zeilen für Namen (3), unten ein Kranz aus Zweigen mit roter Schleife (4), die Stufen (5)."
-          en: "Drawing of a monument: a stone pillar on steps. At the top a cross (1), below it a panel for the inscription (2), below that a plaque with many lines for names (3), at the bottom a wreath of branches with a red ribbon (4), the steps (5)."
-        caption:
-          {
-            de: "Zeichnung: ein Kriegerdenkmal, wie es in vielen Orten steht.",
-            en: "Drawing: a war memorial such as stands in many villages.",
-          }
-        source: { de: eigene Zeichnung, en: own drawing }
-        author: Oliver Jägle
-        licence: CC-BY-4.0
-        labels:
-          - { x: 50, y: 11, text: { de: Kreuz, en: Cross } }
-          - { x: 50, y: 29, text: { de: Inschrift, en: Inscription } }
-          - { x: 50, y: 52, text: { de: Namenstafel, en: Name plaque } }
-          - { x: 50, y: 80, text: { de: "Kranz zum Gedenken", en: "Memorial wreath" } }
-          - { x: 85, y: 78, text: { de: Stufen, en: Steps } }
+            Almost every village in Germany, France and Britain has a memorial to the dead of the First World War. Usually names are on it. A monument is a **trace**: it shows not only the war but also how people afterwards wanted to remember it. Look for such a monument in your village or at the cemetery and read its inscription.
       - type: text
         text:
           de: |
