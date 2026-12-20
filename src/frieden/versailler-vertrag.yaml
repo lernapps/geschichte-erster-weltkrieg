@@ -133,6 +133,21 @@ blocks:
             de: "Gebiete, Heer, Geld und Schuld waren die vier großen Punkte.",
             en: "Territory, army, money and guilt were the four big points.",
           }
+      - type: number
+        id: heer-grenze
+        text:
+          {
+            de: "Wie viele Soldaten durfte das deutsche Heer nach dem Vertrag höchstens haben?",
+            en: "At most how many soldiers could the German army have under the treaty?",
+          }
+        answer: 100000
+        tolerance: 0
+        unit: { de: Soldaten, en: soldiers }
+        explanation:
+          {
+            de: "Erlaubt waren 100000 Soldaten, ohne Panzer und Flugzeuge. Vor dem Krieg waren es viele mehr.",
+            en: "100,000 soldiers were allowed, without tanks and aircraft. Before the war there were many more.",
+          }
       - type: single-choice
         id: warum-ablehnung
         text: { de: "Warum lehnten viele Deutsche den Vertrag ab?", en: "Why did many Germans reject the treaty?" }

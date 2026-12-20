@@ -5,59 +5,42 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer "Der Erste Weltkrieg" (de, en), strand `geschichte/weltkrieg-weimar`, repo lernapps/geschichte-erster-weltkrieg, Epic lernapps/apps#546, issue #519.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Geschichte, Sekundarstufe I (Stufen 7-8 intern; no grade in learner texts). Orientation: Lehrpläne HE, BY, NW via `.vibe/research-geschichte.md` in lernapps/apps; the learning map `https://lernapps.net/apps/map/geschichte.json` decides.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+- Chapter `weg-in-den-krieg`: `buendnisse` (buendnisse-und-wettruesten), `julikrise` (julikrise-1914); recap page `wiederholung` (imperialismus).
+- Chapter `krieg-der-maschinen`: `stellungskrieg` (stellungskrieg), `heimatfront` (krieg-und-zivilbevoelkerung), `erinnerung` (erinnerung-an-den-ersten-weltkrieg); recap `wiederholung` (industrialisierung-deutschland, spuren-der-vergangenheit).
+- Chapter `frieden`: `russische-revolution`, `epochenjahr-1917`, `versailler-vertrag`, `neuordnung` (neuordnung-europas-1919); recap `wiederholung` (sozialismus-und-kommunismus, was-ist-eine-revolution).
+Exercise ids are on each page (section `uebung`).
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Each content page: section `einstieg` (first page of a chapter starts with `ZeitstrahlAnzeige`, then a bold "Leitfrage"), material sections (source as `quote` plus `table` Quellenkärtchen, drawings as `figure`/`labelled-figure`, maps with `KarteAnzeige`), section `uebung` with 3-5 exercises. Definitions only once per app (glossary). Recap pages have text only.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+"Dreibund", "Entente", "Anlass" and "Ursache" (not "Schuld" for causes), "Heimatfront", "Stellungskrieg". No grade level in texts. Addressed with "du" / "you". Violence factual, no graphic images.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+`matching` (camp, perspective, source/retelling), `ordering` without any number in the options (Julikrise, Russia 1917), `single-choice`/`multiple-choice` (cause, judgement with reasons), `true-false`, `number` (ultimatum 48 hours, army 100000). Judgement exercises accept an answer that names both views.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+Own SVG drawings in `src/images/` (author Oliver Jägle, CC-BY-4.0): `buendnisse-1914`, `kriegsbeginn-1914`, `schuetzengraben`, `lebensmittelkarte`, `kriegerdenkmal`; no text in the SVGs, labels via `labelled-figure`. Maps: `src/data/europa-grundkarte.yaml` (copy from the G-02 template, Natural Earth) and `weltkrieg-gebiete.yaml`/`weltkrieg-orte.yaml`: areas built from today's country borders plus own cut lines (rough, marked as a drawing). Pattern 1 = Central Powers/losers, 2 = Entente/winners, 3 = neutral/other, 4 = new states, 5 = Soviet Russia. Components `ZeitstrahlAnzeige` and `KarteAnzeige` are copies from the epic's G-01/G-02 (origin in file head). Short bar name on the timeline (years only) because of the known overflow at the right edge.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Letters of Karl, Anna and Louis are invented ("erfunden"), based on field post letters; they are retellings. Real words only from public-domain sources: Wilhelm II, speech from the throne 4 Aug 1914; Scheidemann 12 May 1919 (shortened). Facts: LeMO (DHM), bpb, Lernlandkarte. Unchecked: exact map borders, number of casualties (not given).
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Add the chapter folder with `chapter.yaml`, list it in `src/app.yaml` `chapters`.
+2. Start with a recap page for prerequisites, then one page per competency of the map with `competencies:`.
+3. Use the patterns above, drawings in `src/images/`, gebiete in the data file, `npx vp check --fix`, `npx --no -- lernapps check`, commit.
+4. Next increments (Weimar chapters of the same strand) are issue #520.

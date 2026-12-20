@@ -232,6 +232,21 @@ blocks:
             de: "Es gab mehrere Gelegenheiten. Historiker streiten, wer die größte Verantwortung trug. Wichtig ist: Der Krieg war nicht unausweichlich.",
             en: "There were several chances. Historians argue about who bore the greatest responsibility. What matters: the war was not unavoidable.",
           }
+      - type: number
+        id: ultimatum-frist
+        text:
+          {
+            de: "Österreich-Ungarn gab Serbien eine Frist für seine Antwort. Wie viele Stunden hatte Serbien Zeit?",
+            en: "Austria-Hungary gave Serbia a deadline for its answer. How many hours did Serbia have?",
+          }
+        answer: 48
+        tolerance: 0
+        unit: { de: Stunden, en: hours }
+        explanation:
+          {
+            de: "Die Frist betrug zwei Tage, also 48 Stunden. Sie war sehr kurz und sollte Serbien keine Zeit zum Verhandeln lassen.",
+            en: "The deadline was two days, so 48 hours. It was very short and meant to leave Serbia no time to negotiate.",
+          }
       - type: true-false
         id: einmarsch-belgien
         text:
