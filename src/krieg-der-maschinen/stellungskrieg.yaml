@@ -125,7 +125,7 @@ blocks:
           }
       - type: quote
         text:
-          de: "Cher frère, la boue est partout. Nous avons mangé du pain dur. Le canon ne se tait jamais. Mais ici, quelqu'un m'a dit que les Allemands ont aussi froid que nous. Je pense à notre père. Louis"
+          de: "Lieber Bruder, der Schlamm ist überall. Wir haben hartes Brot gegessen. Die Kanonen schweigen nie. Aber hier hat mir jemand gesagt, dass die Deutschen genauso frieren wie wir. Ich denke an unseren Vater. Louis"
           en: "Dear brother, the mud is everywhere. We ate hard bread. The guns never fall silent. But here someone told me that the Germans are as cold as we are. I think of our father. Louis"
         origin:
           author: { de: "Louis (erfunden, nach Feldpostbriefen)", en: "Louis (invented, based on field post letters)" }

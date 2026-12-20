@@ -32,7 +32,7 @@ blocks:
           - [
               { de: Heer, en: Army },
               {
-                de: "Höchstens 100000 Soldaten, keine Panzer, keine Flugzeuge, keine Wehrpflicht.",
+                de: "Höchstens 100 000 Soldaten, keine Panzer, keine Flugzeuge, keine Wehrpflicht.",
                 en: "At most 100,000 soldiers, no tanks, no aircraft, no conscription.",
               },
             ]
@@ -66,7 +66,7 @@ blocks:
         licence: gemeinfrei
       - type: quote
         text:
-          de: "Lieber Karl, bei uns im Norden sind die Dörfer zerstört, und die Felder sind voller Granaten. Wir wollen nie wieder, dass die Deutschen uns angreifen. Wer soll das alles bezahlen? Wir sagen: die, die den Krieg begonnen haben. Louis"
+          de: "Lieber Bruder, bei uns im Norden sind die Dörfer zerstört, und die Felder sind voller Granaten. Wir wollen nie wieder, dass die Deutschen uns angreifen. Wer soll das alles bezahlen? Wir sagen: die, die den Krieg begonnen haben. Louis"
           en: "Dear brother, in our north the villages are destroyed and the fields are full of shells. We never want the Germans to attack us again. Who is to pay for all of this? We say: those who started the war. Louis"
         origin:
           author: { de: "Louis (erfunden, nach Stimmen der Zeit)", en: "Louis (invented, based on voices of the time)" }
@@ -117,7 +117,7 @@ blocks:
               { de: "Ja, auch Gebiete im Osten gingen an Polen.", en: "Yes, areas in the east also went to Poland." }
           - text: { de: "Das Heer wurde stark begrenzt.", en: "The army was strictly limited." }
             correct: true
-            info: { de: "Ja, höchstens 100000 Soldaten.", en: "Yes, at most 100,000 soldiers." }
+            info: { de: "Ja, das Heer wurde stark verkleinert.", en: "Yes, the army was made much smaller." }
           - text: { de: "Das Reich musste Reparationen zahlen.", en: "The Reich had to pay reparations." }
             correct: true
             info: { de: "Ja, für die Schäden der Sieger.", en: "Yes, for the victors' damage." }
@@ -140,12 +140,12 @@ blocks:
             de: "Wie viele Soldaten durfte das deutsche Heer nach dem Vertrag höchstens haben?",
             en: "At most how many soldiers could the German army have under the treaty?",
           }
-        answer: 100000
+        answer: 100 000
         tolerance: 0
         unit: { de: Soldaten, en: soldiers }
         explanation:
           {
-            de: "Erlaubt waren 100000 Soldaten, ohne Panzer und Flugzeuge. Vor dem Krieg waren es viele mehr.",
+            de: "Erlaubt waren 100 000 Soldaten, ohne Panzer und Flugzeuge. Vor dem Krieg waren es viele mehr.",
             en: "100,000 soldiers were allowed, without tanks and aircraft. Before the war there were many more.",
           }
       - type: single-choice
@@ -224,24 +224,24 @@ blocks:
               }
           - text:
               {
-                de: "Der Frieden war gerecht, weil die Sieger immer recht haben.",
-                en: "The peace was fair because the victors are always right.",
+                de: "Der Frieden war gerecht, weil Deutschland den Krieg verloren hatte.",
+                en: "The peace was fair because Germany had lost the war.",
               }
             correct: false
-            info: { de: "Das ist keine Begründung.", en: "That is not a reason." }
+            info: { de: "Das ist keine Begründung für Gerechtigkeit.", en: "That is not a reason for fairness." }
           - text:
               {
-                de: "Der Frieden war ungerecht, weil Deutschland nichts verloren hat.",
-                en: "The peace was unfair because Germany lost nothing.",
+                de: "Der Frieden war ungerecht, weil nur Frankreich Gebiete bekam.",
+                en: "The peace was unfair because only France gained land.",
               }
             correct: false
             info:
               {
-                de: "Das stimmt nicht: Es verlor Gebiete und Kolonien.",
-                en: "That is not true: it lost land and colonies.",
+                de: "Das stimmt nicht: Auch Polen und andere bekamen Gebiete.",
+                en: "That is not true: Poland and others also gained land.",
               }
         explanation:
           {
-            de: "Ein gutes Urteil nennt Gründe und beide Sichten. Eine einzige richtige Antwort gibt es hier nicht.",
-            en: "A good judgement gives reasons and both views. There is no single right answer here.",
+            de: "Ein gutes Urteil nennt Gründe und beide Sichten. Wichtig ist, dass du beide Sichten und Gründe nennst.",
+            en: "A good judgement gives reasons and both views. What matters is that you name both views and reasons.",
           }

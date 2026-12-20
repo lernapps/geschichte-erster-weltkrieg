@@ -56,8 +56,8 @@ blocks:
               title: { de: "Februarrevolution", en: "February Revolution" },
               text:
                 {
-                  de: "Streiks und Meuterei stürzen den Zaren. Eine Übergangsregierung führt den Krieg weiter.",
-                  en: "Strikes and mutiny overthrow the Tsar. A provisional government continues the war.",
+                  de: "Streiks und Meuterei stürzen den Zaren. (Nach dem damaligen russischen Kalender war es noch Februar.) Eine Übergangsregierung führt den Krieg weiter.",
+                  en: "Strikes and mutiny overthrow the Tsar. (By the Russian calendar of the time it was still February.) A provisional government continues the war.",
                 },
             }
           - {
