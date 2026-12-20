@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/weltkrieg-weimar
+title:
+  de: Der Erste Weltkrieg
+  en: The First World War
+intro:
+  de: |
+    Im Sommer 1914 beginnt in Europa ein Krieg, der vier Jahre dauert. Du liest Briefe von **Karl**, einem Soldaten an der Westfront, von seiner Schwester **Anna** in der Heimat und von **Louis**, einem französischen Soldaten. Die drei sind erfunden, ihre Briefe stützen sich auf echte Feldpostbriefe. Dazu legst du die Karte von Europa von 1914 neben die von 1919.
+  en: |
+    In the summer of 1914 a war begins in Europe that lasts four years. You read letters from **Karl**, a soldier on the Western Front, from his sister **Anna** at home and from **Louis**, a French soldier. The three are invented, but their letters are based on real field post letters. You also put the map of Europe in 1914 next to the map of 1919.
+languages: [de, en]
+chapters: [weg-in-den-krieg]
+sources:
+  - title:
+      {
+        de: "Lernlandkarte Geschichte, Strang „Imperialismus, Erster Weltkrieg und Weimarer Republik“",
+        en: "Learning map History, strand on imperialism, the First World War and the Weimar Republic",
+      }
+    url: "https://lernapps.net/apps/map/geschichte/"
+  - title:
+      {
+        de: "Deutsches Historisches Museum: Lebendiges Museum Online (LeMO), Der Erste Weltkrieg",
+        en: "German Historical Museum: LeMO online, The First World War",
+      }
+    url: "https://www.dhm.de/lemo/kapitel/erster-weltkrieg"
+  - title:
+      {
+        de: "Bundeszentrale für politische Bildung: Der Erste Weltkrieg",
+        en: "Federal Agency for Civic Education: The First World War",
+      }
+    url: "https://www.bpb.de/themen/erster-weltkrieg/"

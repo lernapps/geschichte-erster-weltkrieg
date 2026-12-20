@@ -1,0 +1,247 @@
+title: { de: Die Julikrise 1914, en: The July Crisis of 1914 }
+description:
+  de: "Vom Attentat in Sarajevo bis zur Kriegserklärung: Wie aus einem Anlass ein Weltkrieg wurde."
+  en: "From the assassination in Sarajevo to the declarations of war: how one event became a world war."
+competencies: [julikrise-1914]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Fünf Wochen im Sommer, en: Five weeks in summer }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum begann 1914 ein Krieg in ganz Europa, und wo hätte man ihn noch aufhalten können?**
+
+            Am 28. Juni 1914 erschoss in Sarajevo ein junger Serbe den österreichischen Thronfolger Franz Ferdinand und seine Frau Sophie. Das war der **Anlass**. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien und Nationalstolz. Was danach in fünf Wochen geschah, nennt man die **Julikrise**.
+          en: |
+            **Key question: Why did a war across the whole of Europe begin in 1914, and where could it still have been stopped?**
+
+            On 28 June 1914 a young Serb shot the Austrian heir to the throne, Franz Ferdinand, and his wife Sophie in Sarajevo. That was the **trigger**. The **causes** lay deeper: alliances, the arms race, quarrels over colonies and national pride. What happened in the next five weeks is called the **July Crisis**.
+      - type: definition
+        term: { de: Anlass, en: Trigger }
+        explanation:
+          {
+            de: "Das Ereignis, das etwas auslöst. Es erklärt nicht allein, warum es so weit kam.",
+            en: "The event that sets something off. It does not explain on its own why things went so far.",
+          }
+      - type: definition
+        term: { de: Ursache, en: Cause }
+        explanation:
+          {
+            de: "Ein Grund, der schon länger wirkt und ein Ereignis überhaupt möglich macht.",
+            en: "A reason that has worked for a long time and makes an event possible at all.",
+          }
+  - type: section
+    id: telegramme
+    title: { de: Die Krise in Telegrammen, en: The crisis in telegrams }
+    blocks:
+      - type: text
+        text:
+          de: "Die Regierungen schrieben sich Telegramme und Noten. Hier steht, was sie taten und was sie sich sagten, nacherzählt in eigenen Worten (Darstellung, keine Originaltexte)."
+          en: "The governments sent each other telegrams and notes. Here is what they did and said, retold in our own words (a retelling, not the original texts)."
+      - type: timeline
+        events:
+          - {
+              date: "1914-07-05",
+              title: { de: "Blankoscheck", en: "Blank cheque" },
+              text:
+                {
+                  de: "Das Deutsche Reich verspricht Österreich-Ungarn Hilfe, was auch immer es gegen Serbien tut.",
+                  en: "The German Empire promises Austria-Hungary help, whatever it does against Serbia.",
+                },
+            }
+          - {
+              date: "1914-07-23",
+              title: { de: "Ultimatum", en: "Ultimatum" },
+              text:
+                {
+                  de: "Österreich-Ungarn stellt Serbien eine Frist von 48 Stunden mit sehr harten Forderungen.",
+                  en: "Austria-Hungary gives Serbia 48 hours to meet very harsh demands.",
+                },
+            }
+          - {
+              date: "1914-07-25",
+              title: { de: "Serbiens Antwort", en: "Serbia's answer" },
+              text:
+                {
+                  de: "Serbien nimmt fast alles an. Österreich-Ungarn ist nicht zufrieden.",
+                  en: "Serbia accepts almost everything. Austria-Hungary is not satisfied.",
+                },
+            }
+          - {
+              date: "1914-07-28",
+              title: { de: "Kriegserklärung an Serbien", en: "War on Serbia" },
+              text:
+                { de: "Österreich-Ungarn erklärt Serbien den Krieg.", en: "Austria-Hungary declares war on Serbia." },
+            }
+          - {
+              date: "1914-07-30",
+              title: { de: "Russland mobilisiert", en: "Russia mobilises" },
+              text:
+                {
+                  de: "Russland ruft seine Soldaten zusammen, um Serbien zu helfen. Der Zar und der deutsche Kaiser schreiben sich noch Telegramme, doch die Heere sind schon unterwegs.",
+                  en: "Russia calls up its soldiers to help Serbia. The Tsar and the German Kaiser still exchange telegrams, but the armies are already on the move.",
+                },
+            }
+          - {
+              date: "1914-08-01",
+              title: { de: "Das Reich erklärt Russland den Krieg", en: "The Reich declares war on Russia" },
+              text:
+                {
+                  de: "Nach Russlands Mobilmachung erklärt das Deutsche Reich Russland den Krieg, zwei Tage später Frankreich.",
+                  en: "After Russia's mobilisation the German Empire declares war on Russia, and two days later on France.",
+                },
+            }
+          - {
+              date: "1914-08-04",
+              title: { de: "Einmarsch in Belgien", en: "Invasion of Belgium" },
+              text:
+                {
+                  de: "Deutsche Truppen marschieren in das neutrale Belgien ein. Großbritannien erklärt dem Deutschen Reich den Krieg.",
+                  en: "German troops march into neutral Belgium. Britain declares war on the German Empire.",
+                },
+            }
+      - type: figure
+        image: images/kriegsbeginn-1914.svg
+        alt:
+          {
+            de: "Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, Berlin und Sankt Petersburg bis nach London und Paris führen.",
+            en: "A row of seven boxes with arrows leading from Sarajevo through Vienna, Berlin and Saint Petersburg to London and Paris.",
+          }
+        caption:
+          {
+            de: "Zeichnung: Wie ein Funke nach dem anderen die Hauptstädte erreichte.",
+            en: "Drawing: How one spark after another reached the capitals.",
+          }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: julikrise-reihenfolge
+        text:
+          {
+            de: "Bringe die Schritte der Julikrise in die richtige Reihenfolge, vom frühesten zum spätesten.",
+            en: "Put the steps of the July Crisis in the right order, from earliest to latest.",
+          }
+        items:
+          - { de: "Schüsse auf den Thronfolger in Sarajevo", en: "Shots at the heir to the throne in Sarajevo" }
+          - { de: "Ultimatum Österreich-Ungarns an Serbien", en: "Austria-Hungary's ultimatum to Serbia" }
+          - { de: "Österreich-Ungarn erklärt Serbien den Krieg", en: "Austria-Hungary declares war on Serbia" }
+          - { de: "Russland ruft seine Soldaten zusammen", en: "Russia calls up its soldiers" }
+          - { de: "Deutsche Truppen marschieren in Belgien ein", en: "German troops march into Belgium" }
+        explanation:
+          {
+            de: "Das Attentat war am 28. Juni, das Ultimatum am 23. Juli, die Kriegserklärung an Serbien am 28. Juli, die russische Mobilmachung am 30. Juli und der Einmarsch in Belgien am 4. August.",
+            en: "The assassination was on 28 June, the ultimatum on 23 July, the declaration of war on Serbia on 28 July, Russia's mobilisation on 30 July and the invasion of Belgium on 4 August.",
+          }
+      - type: single-choice
+        id: anlass-ursache
+        text:
+          { de: "Das Attentat von Sarajevo gilt als der ...", en: "The assassination in Sarajevo counts as the ..." }
+        options:
+          - text:
+              { de: "Anlass des Krieges: Es löste die Krise aus.", en: "trigger of the war: it set off the crisis." }
+            correct: true
+            info:
+              {
+                de: "Richtig. Ohne die tieferen Ursachen hätte der Schuss keinen Weltkrieg ausgelöst.",
+                en: "Right. Without the deeper causes the shot would not have started a world war.",
+              }
+          - text:
+              {
+                de: "einzigen Grund des Krieges: Sonst wäre nichts geschehen.",
+                en: "only reason for the war: otherwise nothing would have happened.",
+              }
+            correct: false
+            info:
+              {
+                de: "Falsch. Bündnisse und Wettrüsten spielten eine große Rolle.",
+                en: "Wrong. Alliances and the arms race played a big part.",
+              }
+          - text:
+              {
+                de: "Ende der Krise: Danach beruhigte sich alles.",
+                en: "end of the crisis: afterwards everything calmed down.",
+              }
+            correct: false
+            info:
+              {
+                de: "Falsch. Danach begann die Krise erst richtig.",
+                en: "Wrong. The crisis only really began afterwards.",
+              }
+        explanation:
+          {
+            de: "Ein Anlass löst etwas aus, die Ursachen machen es möglich.",
+            en: "A trigger sets something off, the causes make it possible.",
+          }
+      - type: multiple-choice
+        id: anhalten
+        text:
+          {
+            de: "Du urteilst: Wo hätte man den Krieg noch anhalten können? Wähle die Stellen, an denen Politiker die Wahl hatten.",
+            en: "You judge: where could the war still have been stopped? Choose the moments when politicians had a choice.",
+          }
+        options:
+          - text:
+              {
+                de: "Das Deutsche Reich hätte Österreich-Ungarn zur Zurückhaltung raten können, statt Hilfe zu versprechen.",
+                en: "The German Empire could have advised Austria-Hungary to hold back instead of promising help.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja. Der „Blankoscheck“ nahm Österreich-Ungarn die Sorge vor den Folgen.",
+                en: "Yes. The “blank cheque” took away Austria-Hungary's worry about the consequences.",
+              }
+          - text:
+              {
+                de: "Österreich-Ungarn hätte Serbiens fast vollständige Antwort als Erfolg annehmen können.",
+                en: "Austria-Hungary could have accepted Serbia's almost complete answer as a success.",
+              }
+            correct: true
+            info: { de: "Ja. Es wollte aber Krieg und lehnte ab.", en: "Yes. But it wanted war and refused." }
+          - text:
+              {
+                de: "Russland hätte mit der Mobilmachung noch warten können, während die Gespräche liefen.",
+                en: "Russia could have waited with its mobilisation while talks were going on.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja. Doch die Heere waren schon in Bewegung, und keiner wollte als Erster zu spät sein.",
+                en: "Yes. But the armies were already moving, and nobody wanted to be too late.",
+              }
+          - text:
+              {
+                de: "Der Mord in Sarajevo hätte nicht geschehen können, weil es dort keine Politik gab.",
+                en: "The murder in Sarajevo could not have happened because there was no politics there.",
+              }
+            correct: false
+            info:
+              {
+                de: "Falsch. Das Attentat geschah. Entscheidend war, was die Regierungen danach taten.",
+                en: "Wrong. The assassination happened. What mattered was what the governments did afterwards.",
+              }
+        explanation:
+          {
+            de: "Es gab mehrere Gelegenheiten. Historiker streiten, wer die größte Verantwortung trug. Wichtig ist: Der Krieg war nicht unausweichlich.",
+            en: "There were several chances. Historians argue about who bore the greatest responsibility. What matters: the war was not unavoidable.",
+          }
+      - type: true-false
+        id: einmarsch-belgien
+        text:
+          {
+            de: "Großbritannien erklärte dem Deutschen Reich den Krieg, nachdem deutsche Truppen in das neutrale Belgien einmarschiert waren.",
+            en: "Britain declared war on the German Empire after German troops had marched into neutral Belgium.",
+          }
+        answer: true
+        explanation:
+          {
+            de: "Großbritannien hatte die Neutralität Belgiens garantiert. Der Einmarsch am 4. August 1914 war für die britische Regierung der Grund, in den Krieg zu ziehen.",
+            en: "Britain had guaranteed Belgium's neutrality. The invasion on 4 August 1914 was the reason for the British government to go to war.",
+          }
