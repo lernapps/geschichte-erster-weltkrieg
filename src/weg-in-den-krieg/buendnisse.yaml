@@ -207,45 +207,40 @@ blocks:
       - type: single-choice
         id: kettenreaktion
         text:
-          {
-            de: "Österreich-Ungarn und Russland geraten in Streit. Warum könnte daraus ein Krieg in ganz Europa werden?",
-            en: "Austria-Hungary and Russia quarrel. Why could this turn into a war across the whole of Europe?",
-          }
+          de: Serbien wird von Österreich-Ungarn bedroht, und Russland hat Serbien Hilfe versprochen. Welche Folge ist wegen der Bündnisse von 1914 am wahrscheinlichsten?
+          en: Serbia is threatened by Austria-Hungary, and Russia has promised Serbia help. Which result is most likely because of the alliances of 1914?
         options:
           - text:
-              {
-                de: "Die Partner beider Seiten müssen ihnen nach den Verträgen helfen.",
-                en: "The partners on both sides must help them under the treaties.",
-              }
+              de: Eine britische Seeblockade hielt Importe fern, und auf den Feldern fehlten Männer und Dünger.
+              en: A British naval blockade kept imports out, and the fields lacked men and fertiliser.
             correct: true
             info:
-              {
-                de: "Genau: Ein Streit zwischen zwei Staaten zog die Verbündeten mit hinein.",
-                en: "Exactly: a quarrel between two states pulled the allies in as well.",
-              }
+              de: "Richtig: Mehrere Gründe wirkten zusammen."
+              en: "Right: several reasons worked together."
           - text:
-              {
-                de: "Alle Großmächte wollten den Streit schnell mit Gesprächen beenden.",
-                en: "All the great powers wanted to end the quarrel quickly with talks.",
-              }
+              de: Das Reich verkaufte sein Getreide an die Entente, um Waffen zu bezahlen.
+              en: The Reich sold its grain to the Entente to pay for weapons.
             correct: false
             info:
-              {
-                de: "Gespräche gab es, aber die Verträge und das Misstrauen standen dagegen.",
-                en: "There were talks, but the treaties and the distrust worked against them.",
-              }
+              de: Es stand im Krieg mit der Entente.
+              en: It was at war with the Entente.
           - text:
-              {
-                de: "Die Bündnisse verboten es den Staaten, ein Heer aufzustellen.",
-                en: "The alliances forbade the states to raise an army.",
-              }
+              de: Die Soldaten in Frankreich bekamen alle Lebensmittel, sodass nichts übrig blieb.
+              en: The soldiers in France received all the food so nothing was left.
             correct: false
-            info: { de: "Im Gegenteil: Alle rüsteten auf.", en: "On the contrary: everyone built up their forces." }
+            info:
+              de: Auch Soldaten bekamen oft zu wenig.
+              en: Soldiers too often got too little.
+          - text:
+              de: Die Bauern lieferten freiwillig weniger ab, weil sie den Krieg ablehnten.
+              en: The farmers voluntarily delivered less because they rejected the war.
+            correct: false
+            info:
+              de: Sie hatten zu wenig Arbeitskräfte und Dünger.
+              en: They lacked workers and fertiliser.
         explanation:
-          {
-            de: "Bündnisse sollten schützen. Sie machten aber aus einem Streit zweier Staaten leicht einen Streit vieler.",
-            en: "Alliances were meant to protect. But they easily turned a quarrel of two states into a quarrel of many.",
-          }
+          de: Seeblockade, fehlende Arbeitskräfte und schlechte Ernten wirkten zusammen.
+          en: Naval blockade, missing workers and bad harvests worked together.
       - type: true-false
         id: italien-neutral
         text:
@@ -262,45 +257,37 @@ blocks:
       - type: multiple-choice
         id: wettruesten-folgen
         text:
-          {
-            de: "Was gehört zum Wettrüsten vor 1914? Wähle alles, was stimmt.",
-            en: "What belonged to the arms race before 1914? Choose everything that is true.",
-          }
+          de: "Ein Politiker sagt 1912: „Wenn wir mehr Schiffe bauen, sind wir sicher.“ Welche Folge des Wettrüstens hatte er nicht bedacht? Wähle alles, was stimmt."
+          en: "A politician says in 1912: “If we build more ships, we are safe.” Which result of the arms race had he not considered? Choose everything that is true."
         options:
           - text:
-              {
-                de: "Das Deutsche Reich baute eine große Kriegsflotte.",
-                en: "The German Empire built a large war fleet.",
-              }
+              de: Andere Staaten fühlen sich bedroht und rüsten ebenfalls auf.
+              en: Other states feel threatened and build up their forces too.
             correct: true
             info:
-              {
-                de: "Ja, und Großbritannien antwortete mit noch mehr Schiffen.",
-                en: "Yes, and Britain answered with even more ships.",
-              }
-          - text: { de: "Die Großmächte vergrößerten ihre Heere.", en: "The great powers made their armies bigger." }
-            correct: true
-            info:
-              {
-                de: "Ja, jeder wollte nicht schwächer sein als die anderen.",
-                en: "Yes, none wanted to be weaker than the others.",
-              }
+              de: Ja, so schaukelt sich das Wettrüsten auf.
+              en: Yes, that is how an arms race escalates.
           - text:
-              {
-                de: "Die Großmächte schafften ihre Heere nach und nach ab.",
-                en: "The great powers gradually abolished their armies.",
-              }
+              de: Das Misstrauen wächst, auch wenn alle nur Sicherheit wollen.
+              en: Distrust grows even if everyone only wants security.
+            correct: true
+            info:
+              de: Ja, Rüstung wirkt auf andere wie eine Drohung.
+              en: Yes, weapons look like a threat to others.
+          - text:
+              de: Die Staaten verlassen sich stärker auf Bündnisse, um nicht allein zu sein.
+              en: The states rely more on alliances so as not to stand alone.
+            correct: true
+            info:
+              de: Ja, Rüstung und Bündnisse verstärkten einander.
+              en: Yes, weapons and alliances strengthened each other.
+          - text:
+              de: Die Heere werden kleiner, weil stärkere Waffen den Krieg unwahrscheinlicher machen.
+              en: Armies shrink because stronger weapons make war less likely.
             correct: false
-            info: { de: "Das Gegenteil geschah.", en: "The opposite happened." }
-          - text:
-              {
-                de: "Ein Staat rüstete auf, und die anderen fühlten sich bedroht und rüsteten auch auf.",
-                en: "One state built up its forces, and the others felt threatened and did so too.",
-              }
-            correct: true
-            info: { de: "Genau das ist ein Wettrüsten.", en: "That is exactly an arms race." }
+            info:
+              de: Das war die Hoffnung, aber die Heere wuchsen.
+              en: That was the hope, but the armies grew.
         explanation:
-          {
-            de: "Aufrüstung machte die anderen misstrauisch. Sie rüsteten ebenfalls auf, und das Misstrauen wuchs.",
-            en: "Building up weapons made the others suspicious. They built up too, and the distrust grew.",
-          }
+          de: Aufrüstung sollte schützen, machte die anderen aber misstrauisch.
+          en: Building up arms was meant to protect but made the others suspicious.

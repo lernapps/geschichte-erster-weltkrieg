@@ -127,58 +127,77 @@ blocks:
       - type: multiple-choice
         id: neue-staaten
         text:
-          {
-            de: "Welche Staaten gab es 1919 neu? Wähle alles, was stimmt.",
-            en: "Which states were new in 1919? Choose everything that is true.",
-          }
+          de: Welche Staaten gab es 1919 neu auf der Karte? Wähle alles, was stimmt.
+          en: Which states were new on the map in 1919? Choose everything that is true.
         options:
-          - text: { de: Polen, en: Poland }
+          - text:
+              de: Polen
+              en: Poland
             correct: true
-            info: { de: "Ja, aus Gebieten dreier früherer Reiche.", en: "Yes, from areas of three former empires." }
-          - text: { de: Tschechoslowakei, en: Czechoslovakia }
+            info:
+              de: Ja, aus Gebieten dreier früherer Reiche.
+              en: Yes, from areas of three former empires.
+          - text:
+              de: Tschechoslowakei
+              en: Czechoslovakia
             correct: true
-            info: { de: "Ja, aus Teilen von Österreich-Ungarn.", en: "Yes, from parts of Austria-Hungary." }
-          - text: { de: Frankreich, en: France }
+            info:
+              de: Ja, aus Teilen von Österreich-Ungarn.
+              en: Yes, from parts of Austria-Hungary.
+          - text:
+              de: Estland
+              en: Estonia
+            correct: true
+            info:
+              de: Ja, aus dem Russischen Reich.
+              en: Yes, from the Russian Empire.
+          - text:
+              de: Rumänien
+              en: Romania
             correct: false
-            info: { de: "Nein, Frankreich gab es schon 1914.", en: "No, France already existed in 1914." }
-          - text: { de: Estland, en: Estonia }
-            correct: true
-            info: { de: "Ja, aus dem Russischen Reich.", en: "Yes, from the Russian Empire." }
+            info:
+              de: Rumänien gab es schon 1914, es wurde nur größer.
+              en: Romania already existed in 1914, it only grew.
         explanation:
-          {
-            de: "Aus den zerfallenen Reichen entstanden viele neue Staaten.",
-            en: "Many new states arose from the collapsed empires.",
-          }
+          de: Aus zerfallenen Reichen entstanden neue Staaten, andere wuchsen.
+          en: New states arose from collapsed empires, others grew.
       - type: single-choice
         id: voelkerbund-zweck
-        text: { de: "Wozu wurde der Völkerbund gegründet?", en: "What was the League of Nations founded for?" }
+        text:
+          de: Warum war der Völkerbund 1920 schwach, obwohl er den Frieden sichern sollte?
+          en: Why was the League of Nations weak in 1920 although it was meant to keep the peace?
         options:
           - text:
-              {
-                de: "Streit zwischen Staaten sollte durch Verhandeln gelöst werden, damit es keinen Krieg gibt.",
-                en: "Quarrels between states were to be settled by negotiation so that there would be no war.",
-              }
+              de: "Wichtige Staaten fehlten: Die USA traten nicht bei, und das Reich erst 1926."
+              en: "Important states were missing: the USA did not join and the Reich only in 1926."
             correct: true
-            info: { de: "Richtig.", en: "Right." }
+            info:
+              de: Richtig, und er hatte keine eigene Armee.
+              en: Right, and it had no army of its own.
           - text:
-              {
-                de: "Er sollte eine gemeinsame Armee für alle Mitgliedsstaaten führen.",
-                en: "It was to lead a joint army for all member states.",
-              }
+              de: Er hatte zu viele Mitglieder, sodass keine Entscheidung möglich war.
+              en: It had too many members, so no decision was possible.
             correct: false
-            info: { de: "Nein, es ging um Verhandlungen.", en: "No, it was about negotiations." }
+            info:
+              de: Es fehlten Mitglieder, nicht zu viele.
+              en: Members were missing, not too many.
           - text:
-              {
-                de: "Er sollte die Wirtschaft aller Länder gemeinsam lenken.",
-                en: "It was to steer the economy of all countries together.",
-              }
+              de: Er wurde von den Verlierern des Krieges gegründet und geleitet.
+              en: It was founded and led by the losers of the war.
             correct: false
-            info: { de: "Das war nicht sein Hauptzweck.", en: "That was not its main purpose." }
+            info:
+              de: Die Sieger gründeten ihn.
+              en: The victors founded it.
+          - text:
+              de: Er sollte nur Handel regeln, nicht Streit zwischen Staaten.
+              en: It was only meant to regulate trade, not quarrels between states.
+            correct: false
+            info:
+              de: Sein Ziel war der Frieden.
+              en: Its aim was peace.
         explanation:
-          {
-            de: "Der Völkerbund sollte den Frieden sichern. Weil wichtige Staaten fehlten, blieb er schwach.",
-            en: "The League was meant to keep the peace. Because important states were missing, it stayed weak.",
-          }
+          de: Ohne wichtige Staaten und ohne eigene Mittel konnte er Streit kaum lösen.
+          en: Without important states and without means of its own it could hardly settle quarrels.
       - type: true-false
         id: selbstbestimmung
         text:
@@ -195,38 +214,37 @@ blocks:
       - type: single-choice
         id: heute
         text:
-          {
-            de: "Was erinnert heute noch an die Ordnung von 1919?",
-            en: "What still reminds us of the order of 1919 today?",
-          }
+          de: Welche Verbindung gibt es zwischen dem Völkerbund von 1920 und heute?
+          en: What link is there between the League of Nations of 1920 and today?
         options:
           - text:
-              {
-                de: "Der Gedanke des Völkerbunds lebt in den Vereinten Nationen (UNO) weiter, einem Bund fast aller Staaten.",
-                en: "The idea of the League lives on in the United Nations (UN), an association of almost all states.",
-              }
+              de: Der Gedanke lebt in den Vereinten Nationen weiter, einem Bund fast aller Staaten.
+              en: The idea lives on in the United Nations, an association of almost all states.
             correct: true
-            info: { de: "Ja, das sind bleibende Spuren.", en: "Yes, those are lasting traces." }
+            info:
+              de: "Richtig: Man lernte aus dem Scheitern."
+              en: "Right: lessons were learned from the failure."
           - text:
-              {
-                de: "Nichts mehr, denn die UNO hat mit dem Völkerbund nichts zu tun.",
-                en: "Nothing any more, because the UN has nothing to do with the League.",
-              }
+              de: Der Völkerbund besteht heute unverändert in Genf und tagt dort jedes Jahr.
+              en: The League still exists unchanged in Geneva and meets there every year.
             correct: false
             info:
-              {
-                de: "Hier stimmt etwas nicht, denn die UNO setzt den Gedanken fort.",
-                en: "In fact, some borders and states still exist.",
-              }
+              de: Er wurde 1946 aufgelöst.
+              en: It was dissolved in 1946.
           - text:
-              {
-                de: "Der Völkerbund besteht heute noch unverändert.",
-                en: "The League of Nations still exists unchanged today.",
-              }
+              de: Die Vereinten Nationen sind ein Nachfolger des Völkerbunds und haben dieselben Mitglieder.
+              en: The United Nations is a successor to the League and has the same members.
             correct: false
-            info: { de: "Er wurde 1946 aufgelöst.", en: "It was dissolved in 1946." }
+            info:
+              de: Es sind viel mehr Mitglieder.
+              en: There are many more members.
+          - text:
+              de: Der Völkerbund wurde zur Europäischen Union, als die USA beitraten.
+              en: The League became the European Union when the USA joined.
+            correct: false
+            info:
+              de: Das trifft nicht zu.
+              en: That is not true.
         explanation:
-          {
-            de: "Der Gegenwartsbezug: Die Idee, Streit zwischen Staaten durch eine gemeinsame Organisation zu lösen, lebt in den Vereinten Nationen weiter.",
-            en: "The link to today: the idea of settling quarrels between states through a common organisation lives on in the United Nations.",
-          }
+          de: Die Idee, Streit zwischen Staaten gemeinsam zu lösen, lebt in der UNO weiter.
+          en: The idea of settling quarrels between states together lives on in the UN.

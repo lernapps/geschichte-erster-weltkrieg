@@ -142,96 +142,77 @@ blocks:
       - type: single-choice
         id: anlass-ursache
         text:
-          { de: "Das Attentat von Sarajevo gilt als der ...", en: "The assassination in Sarajevo counts as the ..." }
+          de: "Ein Mitschüler sagt: „Der Erste Weltkrieg begann nur, weil in Sarajevo geschossen wurde.“ Welche Antwort stimmt?"
+          en: "A classmate says: “The First World War only began because shots were fired in Sarajevo.” Which answer is right?"
         options:
           - text:
-              { de: "Anlass des Krieges: Es löste die Krise aus.", en: "trigger of the war: it set off the crisis." }
+              de: Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen.
+              en: The shot was the trigger, but alliances and the arms race were deeper causes.
             correct: true
             info:
-              {
-                de: "Richtig. Ohne die tieferen Ursachen hätte der Schuss keinen Weltkrieg ausgelöst.",
-                en: "Right. Without the deeper causes the shot would not have started a world war.",
-              }
+              de: "Richtig: Anlass und Ursachen sind verschieden."
+              en: "Right: trigger and causes are different things."
           - text:
-              {
-                de: "einzigen Grund des Krieges: Sonst wäre nichts geschehen.",
-                en: "only reason for the war: otherwise nothing would have happened.",
-              }
+              de: Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass.
+              en: The shot was the cause, and alliances and the arms race were only the trigger.
             correct: false
             info:
-              {
-                de: "Falsch. Bündnisse und Wettrüsten spielten eine große Rolle.",
-                en: "Wrong. Alliances and the arms race played a big part.",
-              }
+              de: Das vertauscht Anlass und Ursache.
+              en: That swaps trigger and cause.
           - text:
-              {
-                de: "Ende der Krise: Danach beruhigte sich alles.",
-                en: "end of the crisis: afterwards everything calmed down.",
-              }
+              de: Der Schuss war ohne Bedeutung, weil die Regierungen den Krieg längst beschlossen hatten.
+              en: The shot meant nothing because the governments had long decided on war.
             correct: false
             info:
-              {
-                de: "Falsch. Danach begann die Krise erst richtig.",
-                en: "Wrong. The crisis only really began afterwards.",
-              }
+              de: Die Krise entstand erst nach dem Attentat.
+              en: The crisis only arose after the assassination.
+          - text:
+              de: Der Schuss war die einzige Ursache, denn ohne ihn hätte es nie Krieg gegeben.
+              en: The shot was the only cause, for without it there would never have been war.
+            correct: false
+            info:
+              de: Ein Anlass allein erklärt nicht, warum es so weit kam.
+              en: A trigger alone does not explain why it went so far.
         explanation:
-          {
-            de: "Ein Anlass löst etwas aus, die Ursachen machen es möglich.",
-            en: "A trigger sets something off, the causes make it possible.",
-          }
+          de: Ein Anlass löst aus, Ursachen machen es möglich.
+          en: A trigger sets off, causes make it possible.
       - type: multiple-choice
         id: anhalten
         text:
-          {
-            de: "Du urteilst: Wo hätte man den Krieg noch anhalten können? Wähle die Stellen, an denen Politiker die Wahl hatten.",
-            en: "You judge: where could the war still have been stopped? Choose the moments when politicians had a choice.",
-          }
+          de: "Du urteilst: An welchen Stellen hätten Regierungen den Krieg noch anhalten können? Wähle alles, was passt."
+          en: "You judge: at which points could governments still have stopped the war? Choose everything that fits."
         options:
           - text:
-              {
-                de: "Das Deutsche Reich hätte Österreich-Ungarn zur Zurückhaltung raten können, statt Hilfe zu versprechen.",
-                en: "The German Empire could have advised Austria-Hungary to hold back instead of promising help.",
-              }
+              de: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.
+              en: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.
             correct: true
             info:
-              {
-                de: "Ja. Der „Blankoscheck“ nahm Österreich-Ungarn die Sorge vor den Folgen.",
-                en: "Yes. The “blank cheque” took away Austria-Hungary's worry about the consequences.",
-              }
+              de: Ja, es gab eine Brücke, die nicht genutzt wurde.
+              en: Yes, there was a bridge that was not used.
           - text:
-              {
-                de: "Österreich-Ungarn hätte Serbiens fast vollständige Antwort als Erfolg annehmen können.",
-                en: "Austria-Hungary could have accepted Serbia's almost complete answer as a success.",
-              }
-            correct: true
-            info: { de: "Ja. Es wollte aber Krieg und lehnte ab.", en: "Yes. But it wanted war and refused." }
-          - text:
-              {
-                de: "Russland hätte mit der Mobilmachung noch warten können, während die Gespräche liefen.",
-                en: "Russia could have waited with its mobilisation while talks were going on.",
-              }
+              de: Das Deutsche Reich rät Österreich-Ungarn zur Zurückhaltung, statt Hilfe zu versprechen.
+              en: The German Empire advises Austria-Hungary to hold back instead of promising help.
             correct: true
             info:
-              {
-                de: "Ja. Doch die Heere waren schon in Bewegung, und keiner wollte als Erster zu spät sein.",
-                en: "Yes. But the armies were already moving, and nobody wanted to be too late.",
-              }
+              de: Ja, der „Blankoscheck“ nahm die Sorge vor Folgen.
+              en: Yes, the “blank cheque” removed the worry about consequences.
           - text:
-              {
-                de: "Der Mord in Sarajevo hätte nicht geschehen können, weil es dort keine Politik gab.",
-                en: "The murder in Sarajevo could not have happened because there was no politics there.",
-              }
+              de: Russland wartet mit der Mobilmachung, solange noch verhandelt wird.
+              en: Russia waits with mobilisation as long as talks are still going on.
+            correct: true
+            info:
+              de: Ja, doch keiner wollte zu spät kommen.
+              en: Yes, but nobody wanted to be too late.
+          - text:
+              de: Die USA greifen schon im Juli 1914 ein und zwingen die Großmächte zum Frieden.
+              en: The USA steps in as early as July 1914 and forces the great powers to make peace.
             correct: false
             info:
-              {
-                de: "Falsch. Das Attentat geschah. Entscheidend war, was die Regierungen danach taten.",
-                en: "Wrong. The assassination happened. What mattered was what the governments did afterwards.",
-              }
+              de: Die USA hielten sich bis 1917 aus dem Krieg heraus.
+              en: The USA stayed out of the war until 1917.
         explanation:
-          {
-            de: "Es gab mehrere Gelegenheiten. Historiker streiten, wer die größte Verantwortung trug. Wichtig ist: Der Krieg war nicht unausweichlich.",
-            en: "There were several chances. Historians argue about who bore the greatest responsibility. What matters: the war was not unavoidable.",
-          }
+          de: Es gab mehrere Gelegenheiten. Der Krieg war nicht unausweichlich.
+          en: There were several chances. The war was not unavoidable.
       - type: number
         id: ultimatum-frist
         text:

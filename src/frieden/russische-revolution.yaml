@@ -129,48 +129,77 @@ blocks:
       - type: single-choice
         id: ursachen-revolution
         text:
-          {
-            de: "Was war eine wichtige Ursache der Revolution von 1917?",
-            en: "What was an important cause of the revolution of 1917?",
-          }
+          de: "Ein Zeitgenosse sagt: „Die Revolution kam nur, weil Lenin sie wollte.“ Welche Antwort ist die beste?"
+          en: "A contemporary says: “The revolution only came because Lenin wanted it.” Which answer is best?"
         options:
           - text:
-              {
-                de: "Der verlustreiche Krieg und der Mangel an Brot in den Städten.",
-                en: "The costly war and the lack of bread in the cities.",
-              }
+              de: Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten.
+              en: Lenin used a situation that war, hunger and discontent had already prepared.
             correct: true
-            info: { de: "Richtig, beides machte die Menschen wütend.", en: "Right, both made people angry." }
+            info:
+              de: "Richtig: Ursachen und Anlass unterscheiden."
+              en: "Right: tell causes and trigger apart."
           - text:
-              {
-                de: "Der Zar hatte gerade seine Macht an das Parlament abgegeben.",
-                en: "The Tsar had just handed his power to parliament.",
-              }
+              de: Die Revolution kam nur, weil der Zar zu schwach regierte und keine Armee mehr hatte.
+              en: The revolution only came because the Tsar ruled too weakly and no longer had an army.
             correct: false
-            info: { de: "Nein, der Zar behielt die entscheidende Macht.", en: "No, the Tsar kept the decisive power." }
-          - text: { de: "Russland hatte den Krieg schon gewonnen.", en: "Russia had already won the war." }
+            info:
+              de: Die Armee kämpfte, aber Soldaten verweigerten Befehle.
+              en: The army fought, but soldiers refused orders.
+          - text:
+              de: Die Revolution kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten.
+              en: The revolution came because neighbouring states had conquered Russia with money and weapons.
             correct: false
-            info: { de: "Nein, es erlitt schwere Niederlagen.", en: "No, it suffered heavy defeats." }
+            info:
+              de: Das trifft nicht zu.
+              en: That is not true.
+          - text:
+              de: Die Revolution kam, weil Russland den Krieg gewonnen hatte und das Volk mehr Rechte wollte.
+              en: The revolution came because Russia had won the war and the people wanted more rights.
+            correct: false
+            info:
+              de: Russland erlitt Niederlagen.
+              en: Russia suffered defeats.
         explanation:
-          {
-            de: "Krieg und Hunger waren die Ursachen. Der Streik in Petrograd war der Anlass.",
-            en: "War and hunger were the causes. The strike in Petrograd was the trigger.",
-          }
-      - type: matching
+          de: Krieg und Hunger waren Ursachen, die Streiks in Petrograd der Anlass.
+          en: War and hunger were causes, the strikes in Petrograd the trigger.
+      - type: single-choice
         id: bolschewiki-versprechen
-        text: { de: "Was versprachen die Bolschewiki wem?", en: "What did the Bolsheviks promise to whom?" }
-        pairs:
-          - { left: { de: "den Soldaten", en: "the soldiers" }, right: { de: Frieden, en: Peace } }
-          - { left: { de: "den Bauern", en: "the peasants" }, right: { de: Land, en: Land } }
-          - {
-              left: { de: "den Menschen in den Städten", en: "the people in the cities" },
-              right: { de: Brot, en: Bread },
-            }
+        text:
+          de: "Ein Soldat an der Front hört 1917 zwei Forderungen: Die Übergangsregierung will weiterkämpfen, Lenin fordert „Frieden“. Warum folgen ihm viele Soldaten eher Lenin?"
+          en: "A soldier at the front hears two demands in 1917: the provisional government wants to keep fighting, Lenin demands “peace”. Why do many soldiers rather follow Lenin?"
+        options:
+          - text:
+              de: Sie sind kriegsmüde, und Frieden verspricht ihnen sofort ein Ende der Verluste.
+              en: They are tired of war, and peace promises them an immediate end to the losses.
+            correct: true
+            info:
+              de: "Richtig: Lenin sprach ihre Not an."
+              en: "Right: Lenin addressed their need."
+          - text:
+              de: Sie halten Lenin für einen Offizier mit mehr Erfahrung im Krieg.
+              en: They consider Lenin an officer with more war experience.
+            correct: false
+            info:
+              de: Lenin war Politiker, kein Offizier.
+              en: Lenin was a politician, not an officer.
+          - text:
+              de: Sie wollen den Krieg gewinnen, und Lenin hat den besseren Plan dafür.
+              en: They want to win the war, and Lenin has the better plan for it.
+            correct: false
+            info:
+              de: Lenin wollte den Krieg beenden.
+              en: Lenin wanted to end the war.
+          - text:
+              de: Sie hoffen, dass der Zar zurückkehrt, wenn Lenin an die Macht kommt.
+              en: They hope that the Tsar returns if Lenin comes to power.
+            correct: false
+            info:
+              de: Der Zar war gestürzt.
+              en: The Tsar had been overthrown.
         explanation:
-          {
-            de: "Mit „Frieden, Land und Brot“ sprach Lenin die Gruppen an, die am meisten unter dem Krieg litten.",
-            en: "With “peace, land and bread” Lenin addressed the groups who suffered most from the war.",
-          }
+          de: Frieden, Land und Brot sprachen Soldaten, Bauern und Städter an.
+          en: Peace, land and bread appealed to soldiers, peasants and townspeople.
       - type: true-false
         id: zwei-revolutionen
         text: { de: "Die Bolschewiki stürzten 1917 den Zaren.", en: "The Bolsheviks overthrew the Tsar in 1917." }

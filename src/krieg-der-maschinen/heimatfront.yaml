@@ -128,96 +128,104 @@ blocks:
       - type: multiple-choice
         id: heimat-veraenderung
         text:
-          {
-            de: "Wie veränderte der Krieg das Leben in der Heimat? Wähle alles, was stimmt.",
-            en: "How did the war change life at home? Choose everything that is true.",
-          }
+          de: "Anna schreibt: „Brot gibt es nur auf Marken, ich fülle Granaten.“ Was zeigt ihr Brief über die Heimatfront? Wähle alles, was stimmt."
+          en: "Anna writes: “Bread is only available with coupons, I fill shells.” What does her letter show about the home front? Choose everything that is true."
         options:
           - text:
-              {
-                de: "Frauen arbeiteten in Fabriken und übernahmen Männerarbeit.",
-                en: "Women worked in factories and took over men's work.",
-              }
+              de: Nahrung war knapp und wurde zugeteilt.
+              en: Food was short and was rationed.
             correct: true
-            info: { de: "Ja, weil viele Männer an der Front waren.", en: "Yes, because many men were at the front." }
+            info:
+              de: Ja, deshalb gab es Marken.
+              en: Yes, hence the coupons.
           - text:
-              {
-                de: "Es gab Lebensmittelkarten, weil Nahrung knapp war.",
-                en: "There were ration cards because food was short.",
-              }
+              de: Frauen übernahmen Arbeit in der Rüstungsindustrie.
+              en: Women took over work in the arms industry.
             correct: true
-            info: { de: "Ja, vor allem Brot, Kartoffeln und Fett.", en: "Yes, above all bread, potatoes and fat." }
+            info:
+              de: Ja, weil viele Männer an der Front waren.
+              en: Yes, because many men were at the front.
           - text:
-              {
-                de: "Alle hatten genug zu essen, weil der Krieg weit weg war.",
-                en: "Everyone had enough to eat because the war was far away.",
-              }
+              de: Die Kriegsführung hing von der Arbeit zu Hause ab.
+              en: Fighting depended on work at home.
+            correct: true
+            info:
+              de: Ja, die Front brauchte Nachschub.
+              en: Yes, the front needed supplies.
+          - text:
+              de: Die Löhne stiegen im Krieg, sodass Familien gut zurechtkamen.
+              en: Wages rose in the war, so families coped well.
             correct: false
             info:
-              { de: "Nein, im Winter 1916/17 hungerten viele.", en: "No, in the winter of 1916/17 many went hungry." }
-          - text:
-              {
-                de: "Viele Familien hatten Sorge um Väter, Söhne und Brüder an der Front.",
-                en: "Many families worried about fathers, sons and brothers at the front.",
-              }
-            correct: true
-            info: { de: "Ja, das gehörte zum Alltag.", en: "Yes, that was part of everyday life." }
+              de: Anna schreibt, das Geld reiche kaum.
+              en: Anna writes that money hardly lasts.
         explanation:
-          {
-            de: "Der Krieg bestimmte den ganzen Alltag: Arbeit, Essen und Sorgen.",
-            en: "The war decided the whole of everyday life: work, food and worries.",
-          }
+          de: "Ein Brief zeigt den Alltag: Mangel, neue Arbeit und Sorge um die Familie."
+          en: "A letter shows everyday life: shortage, new work and worry about the family."
       - type: single-choice
         id: warum-hunger
-        text: { de: "Warum fehlte im Deutschen Reich Nahrung?", en: "Why was food short in the German Empire?" }
+        text:
+          de: Warum hungerten im Winter 1916/17 viele Menschen im Deutschen Reich?
+          en: Why did many people in the German Empire go hungry in the winter of 1916/17?
         options:
           - text:
-              {
-                de: "Britische Schiffe sperrten die Meere, und viele Männer fehlten auf den Feldern.",
-                en: "British ships blocked the seas, and many men were missing in the fields.",
-              }
+              de: Eine britische Seeblockade hielt Importe fern, und auf den Feldern fehlten Männer und Dünger.
+              en: A British naval blockade kept imports out, and the fields lacked men and fertiliser.
             correct: true
-            info: { de: "Richtig, beides zusammen.", en: "Right, both together." }
+            info:
+              de: "Richtig: Mehrere Gründe wirkten zusammen."
+              en: "Right: several reasons worked together."
           - text:
-              {
-                de: "Die Bauern wollten ihr Getreide nicht mehr verkaufen und warfen es weg.",
-                en: "The farmers no longer wanted to sell their grain and threw it away.",
-              }
+              de: Das Reich verkaufte sein Getreide an die Entente, um Waffen zu bezahlen.
+              en: The Reich sold its grain to the Entente to pay for weapons.
             correct: false
-            info: { de: "Nein, es gab wirklich zu wenig.", en: "No, there really was too little." }
+            info:
+              de: Es stand im Krieg mit der Entente.
+              en: It was at war with the Entente.
           - text:
-              {
-                de: "Alle Lebensmittel gingen an die Soldaten in Frankreich.",
-                en: "All the food went to the soldiers in France.",
-              }
+              de: Die Soldaten in Frankreich bekamen alle Lebensmittel, sodass nichts übrig blieb.
+              en: The soldiers in France received all the food so nothing was left.
             correct: false
-            info: { de: "Auch die Soldaten bekamen oft zu wenig.", en: "The soldiers, too, often got too little." }
+            info:
+              de: Auch Soldaten bekamen oft zu wenig.
+              en: Soldiers too often got too little.
+          - text:
+              de: Die Bauern lieferten freiwillig weniger ab, weil sie den Krieg ablehnten.
+              en: The farmers voluntarily delivered less because they rejected the war.
+            correct: false
+            info:
+              de: Es fehlten Arbeitskräfte und Dünger.
+              en: Workers and fertiliser were missing.
         explanation:
-          {
-            de: "Die Seeblockade hielt Importe fern, und auf den Feldern fehlten Arbeiter und Dünger.",
-            en: "The naval blockade kept imports out, and the fields lacked workers and fertiliser.",
-          }
+          de: Seeblockade, fehlende Arbeitskräfte und schlechte Ernten wirkten zusammen.
+          en: Naval blockade, missing workers and bad harvests worked together.
       - type: matching
         id: quelle-darstellung
-        text: { de: "Ist es eine Quelle oder eine Darstellung?", en: "Is it a source or a retelling?" }
+        text:
+          de: Ist es eine Quelle aus der Zeit oder eine spätere Darstellung?
+          en: Is it a source from the time or a later retelling?
         pairs:
-          - {
-              left: { de: "Die Rede des Kaisers von 1914", en: "The Kaiser's speech of 1914" },
-              right: { de: "Quelle aus der Zeit", en: "Source from the time" },
-            }
-          - {
-              left:
-                {
-                  de: "Der Text „Das nennt man Burgfrieden“ auf dieser Seite",
-                  en: "The text “This is called Burgfrieden” on this page",
-                },
-              right: { de: "Darstellung von heute", en: "Retelling of today" },
-            }
+          - left:
+              de: Die Rede des Kaisers von 1914
+              en: The Kaiser's speech of 1914
+            right:
+              de: Quelle aus der Zeit
+              en: Source from the time
+          - left:
+              de: Der Satz „Man nennt das Burgfrieden“ auf dieser Seite
+              en: The sentence “This is called Burgfrieden” on this page
+            right:
+              de: Darstellung von heute
+              en: Retelling of today
+          - left:
+              de: Annas Brief auf dieser Seite
+              en: Anna's letter on this page
+            right:
+              de: Nachbau nach echten Briefen
+              en: Rebuilt from real letters
         explanation:
-          {
-            de: "Eine Quelle stammt aus der Zeit selbst. Eine Darstellung erzählt später darüber.",
-            en: "A source comes from the time itself. A retelling talks about it later.",
-          }
+          de: Eine Quelle stammt aus der Zeit. Eine Darstellung berichtet später darüber. Annas Brief ist erfunden und deshalb nur ein Nachbau.
+          en: A source comes from the time. A retelling reports on it later. Anna's letter is invented and therefore only a rebuild.
       - type: true-false
         id: anna-quelle
         text:

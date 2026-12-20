@@ -144,116 +144,108 @@ blocks:
     blocks:
       - type: single-choice
         id: warum-graeben
-        text: { de: "Warum erstarrte die Westfront in Gräben?", en: "Why did the Western Front freeze in trenches?" }
+        text:
+          de: Ein Offizier befiehlt 1915 den Angriff über freies Feld auf einen Graben mit Maschinengewehren. Was ist die wahrscheinlichste Folge?
+          en: An officer orders an attack in 1915 across open ground against a trench with machine guns. What is the most likely result?
         options:
           - text:
-              {
-                de: "Maschinengewehre und Artillerie machten Angriffe über freies Feld sehr verlustreich.",
-                en: "Machine guns and artillery made attacks across open ground very costly.",
-              }
+              de: Sehr hohe Verluste, aber kaum Geländegewinn, weshalb sich beide Seiten eingruben.
+              en: Very high losses but hardly any ground gained, so both sides dug in.
             correct: true
             info:
-              {
-                de: "Richtig. Wer sich eingrub, überlebte eher.",
-                en: "Right. Whoever dug in was more likely to survive.",
-              }
+              de: "Richtig: Die Verteidigung war stärker als der Angriff."
+              en: "Right: defence was stronger than attack."
           - text:
-              {
-                de: "Die Soldaten hatten keine Waffen mehr und warteten auf neue.",
-                en: "The soldiers had no more weapons and waited for new ones.",
-              }
+              de: Der Angriff gelingt leicht, weil Soldaten mit Gewehren schneller sind als Maschinengewehre.
+              en: The attack succeeds easily because soldiers with rifles are faster than machine guns.
             correct: false
             info:
-              {
-                de: "Falsch. Es gab so viele Waffen wie nie zuvor.",
-                en: "Wrong. There were more weapons than ever before.",
-              }
+              de: Maschinengewehre schossen viel schneller.
+              en: Machine guns fired much faster.
           - text:
-              {
-                de: "Beide Seiten hatten mit einem Waffenstillstand begonnen und warteten.",
-                en: "Both sides had begun a ceasefire and were waiting.",
-              }
+              de: Der Gegner zieht sich zurück, weil ein Graben im Winter nicht zu halten ist.
+              en: The enemy withdraws because a trench cannot be held in winter.
             correct: false
-            info: { de: "Falsch. Es wurde weiter heftig gekämpft.", en: "Wrong. The fighting went on fiercely." }
+            info:
+              de: Gräben wurden das ganze Jahr gehalten.
+              en: Trenches were held all year.
+          - text:
+              de: Der Angriff gelingt nur, wenn vorher die Kavallerie die Gräben überreitet.
+              en: The attack only succeeds if cavalry rides over the trenches first.
+            correct: false
+            info:
+              de: Pferde hatten im Maschinengewehrfeuer keine Chance.
+              en: Horses had no chance under machine-gun fire.
         explanation:
-          {
-            de: "Die neuen Waffen waren stärker als der Angriff. Darum grub man sich ein.",
-            en: "The new weapons were stronger than attacks. So people dug in.",
-          }
+          de: Neue Waffen machten den Angriff sehr verlustreich. Darum erstarrte die Front.
+          en: New weapons made attacks very costly. So the front froze.
       - type: matching
         id: perspektiven
         text:
-          {
-            de: "Ordne die Aussage dem Brief zu. Karl ist Soldat im Deutschen Reich, Louis Soldat in Frankreich.",
-            en: "Match the statement to the letter. Karl is a soldier in the German Empire, Louis a soldier in France.",
-          }
+          de: Welcher Brief passt zu welcher Aussage? Achte auf Wortlaut und Ort.
+          en: Which letter fits which statement? Look at the wording and the place.
         pairs:
-          - {
-              left:
-                {
-                  de: "Der Feind liegt keine hundert Schritt entfernt.",
-                  en: "The enemy lies less than a hundred paces away.",
-                },
-              right: { de: Karl, en: Karl },
-            }
-          - {
-              left: { de: "Die Deutschen haben auch kalt.", en: "The Germans are cold too." },
-              right: { de: Louis, en: Louis },
-            }
+          - left:
+              de: „Der Feind liegt keine hundert Schritt entfernt.“
+              en: “The enemy lies less than a hundred paces away.”
+            right:
+              de: Karls Brief
+              en: Karl's letter
+          - left:
+              de: „Hier hat mir jemand gesagt, dass die Deutschen genauso frieren.“
+              en: “Here someone told me that the Germans are just as cold.”
+            right:
+              de: Louis' Brief
+              en: Louis' letter
+          - left:
+              de: „Ich fülle in der Fabrik Granaten.“
+              en: “I fill shells in the factory.”
+            right:
+              de: Annas Brief
+              en: Anna's letter
+        distractors:
+          - de: Der Brief des Kaisers
+            en: The Kaiser's letter
         explanation:
-          {
-            de: "Beide Soldaten litten unter Nässe und Kälte. Die Briefe zeigen zwei Sichten auf dieselbe Front.",
-            en: "Both soldiers suffered from wet and cold. The letters show two views of the same front.",
-          }
+          de: Karl und Louis schreiben von der Front, Anna von zu Hause. Louis sieht im Gegner einen Menschen mit denselben Sorgen.
+          en: Karl and Louis write from the front, Anna from home. Louis sees in the enemy a person with the same worries.
       - type: multiple-choice
         id: industrieller-krieg
         text:
-          {
-            de: "Was machte den Ersten Weltkrieg zu einem industriellen Krieg? Wähle alles, was stimmt.",
-            en: "What made the First World War an industrial war? Choose everything that is true.",
-          }
+          de: Was machte den Ersten Weltkrieg zu einem industriellen Krieg? Wähle alles, was stimmt.
+          en: What made the First World War an industrial war? Choose everything that is true.
         options:
           - text:
-              {
-                de: "Fabriken stellten Granaten und Maschinengewehre in sehr großer Menge her.",
-                en: "Factories made shells and machine guns in very large numbers.",
-              }
+              de: Fabriken lieferten Granaten und Maschinengewehre in so großer Menge, dass Schlachten Tage dauerten.
+              en: Factories supplied shells and machine guns in such quantities that battles lasted days.
             correct: true
-            info: { de: "Ja, das war das Neue.", en: "Yes, that was the new thing." }
+            info:
+              de: Ja, die Masse an Material entschied.
+              en: Yes, the mass of material decided.
           - text:
-              {
-                de: "Eisenbahnen brachten Soldaten und Nachschub schnell an die Front.",
-                en: "Railways brought soldiers and supplies quickly to the front.",
-              }
+              de: Eisenbahnen brachten Soldaten und Nachschub in kurzer Zeit an die Front.
+              en: Railways brought soldiers and supplies to the front in a short time.
             correct: true
-            info: { de: "Ja, ohne Eisenbahn ging nichts.", en: "Yes, nothing worked without the railway." }
+            info:
+              de: Ja, ohne Eisenbahn ging nichts.
+              en: Yes, nothing worked without railways.
           - text:
-              {
-                de: "Die Soldaten kämpften nur mit Schwertern und Pferden.",
-                en: "The soldiers fought only with swords and horses.",
-              }
+              de: Neue Waffen wie Giftgas, Panzer und Flugzeuge wurden im Krieg entwickelt.
+              en: New weapons such as poison gas, tanks and aircraft were developed during the war.
+            correct: true
+            info:
+              de: Ja, Technik veränderte das Kämpfen.
+              en: Yes, technology changed fighting.
+          - text:
+              de: Wer mutiger war, gewann die Schlachten, weil Technik kaum eine Rolle spielte.
+              en: Whoever was braver won the battles because technology hardly mattered.
             correct: false
             info:
-              {
-                de: "Nein. Es gab Pferde, aber Maschinen bestimmten das Kämpfen.",
-                en: "No. There were horses, but machines decided the fighting.",
-              }
-          - text:
-              {
-                de: "Neue Waffen wie Giftgas, Panzer und Flugzeuge kamen hinzu.",
-                en: "New weapons such as poison gas, tanks and aircraft were added.",
-              }
-            correct: true
-            info:
-              {
-                de: "Ja, sie wurden im Verlauf des Krieges neu entwickelt.",
-                en: "Yes, they were newly developed during the war.",
-              }
+              de: Technik und Material spielten die größte Rolle.
+              en: Technology and material mattered most.
         explanation:
-          {
-            de: "Die Industrie lieferte Waffen und Nachschub, Eisenbahnen und neue Technik änderten das Kämpfen.",
-            en: "Industry supplied weapons and supplies, and railways and new technology changed how people fought.",
-          }
+          de: Industrie, Eisenbahn und neue Waffen machten den Krieg zu einem Krieg der Maschinen.
+          en: Industry, railways and new weapons made the war a war of machines.
       - type: true-false
         id: verdun-front
         text:

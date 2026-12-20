@@ -89,29 +89,40 @@ blocks:
       - type: single-choice
         id: denkmal-spur
         text:
-          {
-            de: "Was erfährst du aus einem Kriegerdenkmal in deinem Ort?",
-            en: "What can you learn from a war memorial in your village?",
-          }
+          de: Auf einem Denkmal von 1925 steht „Den Helden unserer Gemeinde“. Was lässt sich daraus schließen?
+          en: A monument from 1925 says “To the heroes of our parish”. What can be concluded from it?
         options:
           - text:
-              {
-                de: "Wie viele Menschen aus dem Ort starben und wie man später an sie erinnern wollte.",
-                en: "How many people from the village died and how they wanted to remember them later.",
-              }
+              de: Man wollte die Toten damals als Opfer für das Vaterland ehren.
+              en: People at the time wanted to honour the dead as a sacrifice for the fatherland.
             correct: true
-            info: { de: "Richtig: Namen und Inschrift zeigen beides.", en: "Right: names and inscription show both." }
-          - text: { de: "Wer den Krieg gewonnen hat und wer schuld war.", en: "Who won the war and who was to blame." }
+            info:
+              de: "Richtig: Die Inschrift zeigt die Haltung der Zeit."
+              en: "Right: the inscription shows the attitude of the time."
+          - text:
+              de: Alle Menschen im Ort dachten 1925 genauso über den Krieg.
+              en: All people in the village thought the same about the war in 1925.
             correct: false
-            info: { de: "Das sagt ein Denkmal in der Regel nicht.", en: "A monument usually does not say that." }
-          - text: { de: "Wie das Wetter im Sommer 1914 war.", en: "What the weather was like in summer 1914." }
+            info:
+              de: Ein Denkmal zeigt die Haltung derer, die es bauten, nicht aller.
+              en: A monument shows the attitude of those who built it, not of all.
+          - text:
+              de: Der Ort war im Krieg besonders erfolgreich und hatte gesiegt.
+              en: The village had been especially successful in the war and had won.
             correct: false
-            info: { de: "Dazu enthält ein Denkmal keine Angaben.", en: "A monument gives no information about that." }
+            info:
+              de: Ein Denkmal sagt nichts über Siege.
+              en: A monument says nothing about victories.
+          - text:
+              de: Die Gemeinde wollte, dass nie wieder ein Krieg geführt wird.
+              en: The parish wanted war never to be waged again.
+            correct: false
+            info:
+              de: Das wäre eher „Mahnung zum Frieden“.
+              en: That would rather be “A warning for peace”.
         explanation:
-          {
-            de: "Ein Denkmal ist eine Spur: Es erzählt von den Toten und vom Blick der Zeit, in der es gebaut wurde.",
-            en: "A monument is a trace: it tells of the dead and of the view of the time in which it was built.",
-          }
+          de: "Ein Denkmal ist eine Spur: Es zeigt, wie die Erbauer erinnern wollten."
+          en: "A monument is a trace: it shows how its builders wanted to remember."
       - type: true-false
         id: gedenktag
         text:
@@ -125,41 +136,40 @@ blocks:
             de: "An diesem Tag trat 1918 der Waffenstillstand in Kraft. In Deutschland ist der Volkstrauertag im November.",
             en: "On this day in 1918 the armistice took effect. In Germany the People's Day of Mourning is in November.",
           }
-      - type: multiple-choice
+      - type: single-choice
         id: heute-suchen
         text:
-          {
-            de: "Du suchst ein Kriegerdenkmal in deinem Ort. Worauf achtest du? Wähle alles, was hilft.",
-            en: "You look for a war memorial in your village. What do you look at? Choose everything that helps.",
-          }
+          de: Du vergleichst zwei Denkmäler in deinem Ort, eins von 1925 und eins von 1990. Woran erkennst du, wie sich das Erinnern verändert hat? Wähle alles, was hilft.
+          en: You compare two monuments in your village, one from 1925 and one from 1990. How can you tell how remembering has changed? Choose everything that helps.
         options:
           - text:
-              {
-                de: "Auf die Inschrift und was sie über den Krieg sagt.",
-                en: "The inscription and what it says about the war.",
-              }
-            correct: true
-            info: { de: "Ja, sie zeigt die Haltung.", en: "Yes, it shows the attitude." }
-          - text:
-              {
-                de: "Auf die Namen und ob viele Familien denselben Namen tragen.",
-                en: "The names and whether many families share the same name.",
-              }
-            correct: true
-            info: { de: "Ja, so siehst du, wen der Krieg traf.", en: "Yes, that shows whom the war hit." }
-          - text: { de: "Auf das Jahr, in dem es gebaut wurde.", en: "The year it was built." }
+              de: Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten.
+              en: Lenin used a situation that war, hunger and discontent had already prepared.
             correct: true
             info:
-              {
-                de: "Ja, es verrät, aus welcher Zeit der Blick stammt.",
-                en: "Yes, it shows which time the view comes from.",
-              }
-          - text: { de: "Nur darauf, aus welchem Stein es besteht.", en: "Only what stone it is made of." }
+              de: "Richtig: Ursachen und Anlass unterscheiden."
+              en: "Right: tell causes and trigger apart."
+          - text:
+              de: Die Revolution kam nur, weil der Zar zu schwach regierte und keine Armee mehr hatte.
+              en: The revolution only came because the Tsar ruled too weakly and no longer had an army.
             correct: false
             info:
-              { de: "Der Stein sagt wenig über die Erinnerung.", en: "The stone says little about the remembering." }
+              de: Die Armee kämpfte, aber Soldaten verweigerten Befehle.
+              en: The army fought, but soldiers refused orders.
+          - text:
+              de: Die Revolution kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten.
+              en: The revolution came because neighbouring states had conquered Russia with money and weapons.
+            correct: false
+            info:
+              de: Das trifft nicht zu.
+              en: That is not true.
+          - text:
+              de: Die Revolution kam, weil Russland den Krieg gewonnen hatte und das Volk mehr Rechte wollte.
+              en: The revolution came because Russia had won the war and the people wanted more rights.
+            correct: false
+            info:
+              de: Russland erlitt Niederlagen.
+              en: Russia suffered defeats.
         explanation:
-          {
-            de: "Inschrift, Namen und Baujahr machen aus dem Stein eine Quelle.",
-            en: "Inscription, names and year turn the stone into a source.",
-          }
+          de: Krieg und Hunger waren Ursachen, die Streiks in Petrograd der Anlass.
+          en: War and hunger were causes, the strikes in Petrograd the trigger.

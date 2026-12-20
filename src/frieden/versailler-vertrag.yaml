@@ -102,37 +102,40 @@ blocks:
       - type: multiple-choice
         id: bestimmungen
         text:
-          {
-            de: "Was legte der Versailler Vertrag fest? Wähle alles, was stimmt.",
-            en: "What did the Treaty of Versailles lay down? Choose everything that is true.",
-          }
+          de: Ein deutscher Politiker liest 1919 den Vertrag. Was stand dort? Wähle alles, was stimmt.
+          en: A German politician reads the treaty in 1919. What did it say? Choose everything that is true.
         options:
           - text:
-              {
-                de: "Das Deutsche Reich verlor Elsass-Lothringen und alle Kolonien.",
-                en: "The German Empire lost Alsace-Lorraine and all its colonies.",
-              }
+              de: Das Reich verliert Elsass-Lothringen und seine Kolonien.
+              en: The Reich loses Alsace-Lorraine and its colonies.
             correct: true
             info:
-              { de: "Ja, auch Gebiete im Osten gingen an Polen.", en: "Yes, areas in the east also went to Poland." }
-          - text: { de: "Das Heer wurde stark begrenzt.", en: "The army was strictly limited." }
-            correct: true
-            info: { de: "Ja, das Heer wurde stark verkleinert.", en: "Yes, the army was made much smaller." }
-          - text: { de: "Das Reich musste Reparationen zahlen.", en: "The Reich had to pay reparations." }
-            correct: true
-            info: { de: "Ja, für die Schäden der Sieger.", en: "Yes, for the victors' damage." }
+              de: Ja, auch Gebiete im Osten gingen an Polen.
+              en: Yes, areas in the east also went to Poland.
           - text:
-              {
-                de: "Das Reich durfte ein neues, größeres Heer aufbauen.",
-                en: "The Reich was allowed to build a new, bigger army.",
-              }
+              de: Das Heer wird auf wenige Soldaten begrenzt, ohne Panzer und Flugzeuge.
+              en: The army is limited to a few soldiers, without tanks and aircraft.
+            correct: true
+            info:
+              de: Ja, das Reich sollte keinen Angriff mehr führen können.
+              en: Yes, the Reich was no longer to be able to attack.
+          - text:
+              de: Das Reich zahlt Reparationen und trägt laut Artikel 231 die Verantwortung für die Schäden.
+              en: The Reich pays reparations and, under Article 231, bears responsibility for the damage.
+            correct: true
+            info:
+              de: Ja, das empfanden viele als besonders ungerecht.
+              en: Yes, many found this especially unfair.
+          - text:
+              de: Das Reich bleibt in den Grenzen von 1914, muss aber Reparationen zahlen.
+              en: The Reich stays within the borders of 1914 but must pay reparations.
             correct: false
-            info: { de: "Nein, das Gegenteil stand im Vertrag.", en: "No, the opposite was in the treaty." }
+            info:
+              de: Es verlor Gebiete.
+              en: It lost territory.
         explanation:
-          {
-            de: "Gebiete, Heer, Geld und Schuld waren die vier großen Punkte.",
-            en: "Territory, army, money and guilt were the four big points.",
-          }
+          de: Gebiete, Heer, Geld und Schuld waren die vier großen Punkte.
+          en: Territory, army, money and guilt were the four big points.
       - type: number
         id: heer-grenze
         text:
@@ -150,59 +153,65 @@ blocks:
           }
       - type: single-choice
         id: warum-ablehnung
-        text: { de: "Warum lehnten viele Deutsche den Vertrag ab?", en: "Why did many Germans reject the treaty?" }
+        text:
+          de: Warum lehnten viele Deutsche den Vertrag ab?
+          en: Why did many Germans reject the treaty?
         options:
           - text:
-              {
-                de: "Sie durften nicht mitverhandeln und sahen im Schuldartikel eine Ungerechtigkeit.",
-                en: "They could not take part in the negotiations and saw the guilt article as unfair.",
-              }
+              de: Sie durften nur schriftlich Einwände schicken und sahen im Schuldartikel eine Ungerechtigkeit.
+              en: They could only send written objections and saw the guilt article as unjust.
             correct: true
-            info: { de: "Richtig, das nannten sie „Diktat“.", en: "Right, they called it a “dictate”." }
+            info:
+              de: Richtig, das nannten sie „Diktat“.
+              en: Right, they called it a “dictate”.
           - text:
-              {
-                de: "Der Vertrag sah vor, dass Deutschland keine Industrie mehr haben durfte.",
-                en: "The treaty provided that Germany might no longer have industry.",
-              }
+              de: Sie wollten die Kolonien behalten, obwohl diese seit Jahren verloren waren.
+              en: They wanted to keep the colonies although these had long been lost.
             correct: false
-            info: { de: "Nein, die Industrie blieb.", en: "No, the industry remained." }
+            info:
+              de: Die Kolonien waren ein Teil, aber nicht der Hauptgrund.
+              en: The colonies were one part, but not the main reason.
           - text:
-              {
-                de: "Deutschland hatte den Krieg gewonnen, aber bekam nichts.",
-                en: "Germany had won the war but got nothing.",
-              }
+              de: Sie glaubten, der Vertrag verlange, dass Deutschland keine Industrie mehr hat.
+              en: They believed the treaty demanded that Germany have no industry any more.
             correct: false
-            info: { de: "Nein, es hatte den Krieg verloren.", en: "No, it had lost the war." }
+            info:
+              de: Die Industrie blieb.
+              en: The industry remained.
+          - text:
+              de: Sie hielten den Vertrag für zu mild, weil Frankreich weniger zahlen musste.
+              en: They thought the treaty too mild because France had to pay less.
+            correct: false
+            info:
+              de: Sie empfanden ihn als zu hart.
+              en: They felt it was too harsh.
         explanation:
-          {
-            de: "Die Ablehnung kam aus dem Gefühl der Ungerechtigkeit und aus der Last durch Gebietsverlust und Zahlungen.",
-            en: "The rejection came from a feeling of injustice and from the burden of lost land and payments.",
-          }
+          de: Die Ablehnung kam aus dem Gefühl der Ungerechtigkeit und aus der Last durch Gebietsverlust und Zahlungen.
+          en: The rejection came from a feeling of injustice and from the burden of lost land and payments.
       - type: matching
         id: sicht-aussage
-        text: { de: "Welche Sicht gehört zu welcher Aussage?", en: "Which view belongs to which statement?" }
+        text:
+          de: Welche Sicht gehört zu welcher Aussage?
+          en: Which view belongs to which statement?
         pairs:
-          - {
-              left:
-                {
-                  de: "„Wir durften nicht mitverhandeln, das ist ein Diktat.“",
-                  en: "“We were not allowed to negotiate, it is a dictate.”",
-                },
-              right: { de: "deutsche Sicht", en: "German view" },
-            }
-          - {
-              left:
-                {
-                  de: "„Unsere Dörfer sind zerstört, wir wollen Ersatz und Sicherheit.“",
-                  en: "“Our villages are destroyed, we want compensation and security.”",
-                },
-              right: { de: "französische Sicht", en: "French view" },
-            }
+          - left:
+              de: „Wir durften nicht mitverhandeln, das ist ein Diktat.“
+              en: “We were not allowed to negotiate, it is a dictate.”
+            right:
+              de: deutsche Sicht
+              en: German view
+          - left:
+              de: „Unsere Dörfer sind zerstört, wir wollen Ersatz und Sicherheit.“
+              en: “Our villages are destroyed, we want compensation and security.”
+            right:
+              de: französische Sicht
+              en: French view
+        distractors:
+          - de: britische Sicht
+            en: British view
         explanation:
-          {
-            de: "Gerecht oder nicht: Das hing davon ab, aus wessen Sicht man schaute.",
-            en: "Fair or not: that depended on whose view you took.",
-          }
+          de: "Gerecht oder nicht: Das hing davon ab, aus wessen Sicht man schaute."
+          en: "Fair or not: that depended on whose view you took."
       - type: single-choice
         id: urteil
         text:

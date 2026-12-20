@@ -71,91 +71,107 @@ blocks:
       - type: multiple-choice
         id: epoche-gruende
         text:
-          {
-            de: "Warum gilt 1917 als Epochenjahr? Wähle alles, was stimmt.",
-            en: "Why does 1917 count as an epoch year? Choose everything that is true.",
-          }
+          de: "Ein Mitschüler sagt: „1917 war das Jahr, in dem der Krieg endete und alles gut wurde.“ Welche Teile seines Satzes stimmen? Wähle alles, was stimmt."
+          en: "A classmate says: “1917 was the year the war ended and everything turned out fine.” Which parts of his sentence are true? Choose everything that is true."
         options:
-          - text: { de: "Die USA traten in den Krieg ein.", en: "The USA entered the war." }
-            correct: true
-            info: { de: "Ja, eine neue Weltmacht griff ein.", en: "Yes, a new world power intervened." }
-          - text: { de: "In Russland begann die Revolution.", en: "The revolution began in Russia." }
+          - text:
+              de: 1917 änderte sich das Kräfteverhältnis, weil die USA eintraten.
+              en: In 1917 the balance of power changed because the USA entered.
             correct: true
             info:
-              {
-                de: "Ja, ein neuer Staat mit einer neuen Idee entstand.",
-                en: "Yes, a new state with a new idea came into being.",
-              }
-          - text: { de: "Der Krieg war zu Ende.", en: "The war was over." }
-            correct: false
-            info: { de: "Nein, er endete erst im November 1918.", en: "No, it only ended in November 1918." }
+              de: Ja, eine neue Weltmacht griff ein.
+              en: Yes, a new world power intervened.
           - text:
-              {
-                de: "Es entstanden zwei große Mächte mit verschiedenen Ideen, die später gegeneinander standen.",
-                en: "Two big powers with different ideas arose, which later stood against each other.",
-              }
+              de: 1917 begann in Russland ein Umbruch, der den Krieg im Osten beendete.
+              en: In 1917 an upheaval began in Russia that ended the war in the east.
             correct: true
-            info: { de: "Ja, das prägte das ganze 20. Jahrhundert.", en: "Yes, that shaped the whole 20th century." }
+            info:
+              de: Ja, 1918 schloss Russland Frieden mit dem Reich.
+              en: Yes, in 1918 Russia made peace with the Reich.
+          - text:
+              de: "Seitdem standen sich zwei Ideen gegenüber: Demokratie und Herrschaft einer Partei."
+              en: "From then on two ideas stood against each other: democracy and rule by one party."
+            correct: true
+            info:
+              de: Ja, das prägte das 20. Jahrhundert.
+              en: Yes, that shaped the 20th century.
+          - text:
+              de: 1917 schlossen die Großmächte Frieden, und der Krieg war beendet.
+              en: In 1917 the great powers made peace, and the war was over.
+            correct: false
+            info:
+              de: Der Waffenstillstand kam erst im November 1918.
+              en: The armistice only came in November 1918.
         explanation:
-          {
-            de: "Das Kriegsende kam erst 1918. 1917 gilt als Wendejahr, weil sich die Kräfteverhältnisse und Ideen in der Welt änderten.",
-            en: "The war ended only in 1918. 1917 counts as a turning point because the balance of power and ideas in the world changed.",
-          }
+          de: "1917 ist ein Wendejahr, kein Endjahr: Die Kräfte und Ideen in der Welt änderten sich."
+          en: "1917 is a turning-point year, not an end year: the forces and ideas in the world changed."
       - type: single-choice
         id: usa-warum
         text:
-          {
-            de: "Warum traten die USA im April 1917 in den Krieg ein?",
-            en: "Why did the USA enter the war in April 1917?",
-          }
+          de: Warum traten die USA im April 1917 in den Krieg ein?
+          en: Why did the USA enter the war in April 1917?
         options:
           - text:
-              {
-                de: "Deutsche U-Boote versenkten auch amerikanische Schiffe, und ein deutsches Telegramm an Mexiko wurde bekannt.",
-                en: "German submarines also sank American ships, and a German telegram to Mexico became known.",
-              }
+              de: Deutsche U-Boote versenkten auch Schiffe mit Amerikanern, und ein deutsches Telegramm an Mexiko wurde bekannt.
+              en: German submarines also sank ships carrying Americans, and a German telegram to Mexico became known.
             correct: true
-            info: { de: "Richtig, das brachte die Stimmung zum Kippen.", en: "Right, that tipped the mood." }
+            info:
+              de: Richtig, das brachte die Stimmung zum Kippen.
+              en: Right, that tipped the mood.
           - text:
-              {
-                de: "Die USA wollten Russland nach der Revolution erobern.",
-                en: "The USA wanted to conquer Russia after the revolution.",
-              }
+              de: Die USA wollten Russland nach der Revolution erobern und seine Rohstoffe nutzen.
+              en: The USA wanted to conquer Russia after the revolution and use its raw materials.
             correct: false
             info:
-              {
-                de: "Nein, es ging um den Krieg gegen das Deutsche Reich.",
-                en: "No, it was about the war against the German Empire.",
-              }
-          - text: { de: "Die USA waren Teil des Dreibunds.", en: "The USA was part of the Triple Alliance." }
+              de: Es ging um den Krieg gegen das Deutsche Reich.
+              en: It was about the war against the German Empire.
+          - text:
+              de: Die USA hatten dem Dreibund vorher Hilfe versprochen und hielten ihr Wort.
+              en: The USA had promised help to the Triple Alliance earlier and kept its word.
             correct: false
-            info: { de: "Nein, der Dreibund war europäisch.", en: "No, the Triple Alliance was European." }
+            info:
+              de: Die USA standen nicht im Dreibund und kämpften gegen das Reich.
+              en: The USA was not in the Triple Alliance and fought against the Reich.
+          - text:
+              de: Die USA wurden von Frankreich angegriffen und mussten sich verteidigen.
+              en: The USA was attacked by France and had to defend itself.
+            correct: false
+            info:
+              de: Frankreich war ein Verbündeter.
+              en: France was an ally.
         explanation:
-          {
-            de: "Der U-Boot-Krieg und das Telegramm an Mexiko änderten die Haltung der USA.",
-            en: "The submarine war and the telegram to Mexico changed the attitude of the USA.",
-          }
+          de: Der uneingeschränkte U-Boot-Krieg und das Telegramm änderten die Haltung der USA.
+          en: The unrestricted submarine war and the telegram changed the attitude of the USA.
       - type: matching
         id: kraefte-ideen
-        text: { de: "Ordne die Idee der Macht zu.", en: "Match the idea to the power." }
+        text:
+          de: Ordne die Idee der Macht zu.
+          en: Match the idea to the power.
         pairs:
-          - {
-              left: { de: "Freie Wahlen und Privateigentum", en: "Free elections and private property" },
-              right: { de: "USA", en: "USA" },
-            }
-          - {
-              left:
-                {
-                  de: "Eine Partei herrscht, Eigentum gehört dem Staat",
-                  en: "One party rules, property belongs to the state",
-                },
-              right: { de: "Sowjetrussland", en: "Soviet Russia" },
-            }
+          - left:
+              de: Freie Wahlen und Privateigentum
+              en: Free elections and private property
+            right:
+              de: USA
+              en: USA
+          - left:
+              de: Eine Partei herrscht, Eigentum gehört dem Staat
+              en: One party rules, property belongs to the state
+            right:
+              de: Sowjetrussland
+              en: Soviet Russia
+          - left:
+              de: Selbstbestimmung der Völker als Grundlage des Friedens
+              en: Self-determination of peoples as the basis of peace
+            right:
+              de: Wilsons Forderung
+              en: Wilson's demand
+        distractors:
+          - de: Forderung des Kaisers
+            en: The Kaiser's demand
         explanation:
-          {
-            de: "Die beiden Ideen standen später im Kalten Krieg gegeneinander.",
-            en: "The two ideas later stood against each other in the Cold War.",
-          }
+          de: Wilson forderte Selbstbestimmung, die USA standen für Demokratie, Sowjetrussland für Herrschaft einer Partei.
+          en: Wilson demanded self-determination, the USA stood for democracy, Soviet Russia for rule by one party.
       - type: true-false
         id: krieg-ende-1917
         text:
