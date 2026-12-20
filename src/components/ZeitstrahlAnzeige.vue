@@ -253,9 +253,11 @@ const eintrag = (e: { name: string; jahr: number }) => `${jahrText(e.jahr, props
 
 .zs-balkenname {
   position: absolute;
-  left: 50%;
+  /* Changed from the template: the name ends at the right edge of the bar, so a bar near the right edge of the beam
+     (1914-1919) does not push the page wider at 360 px. */
+  right: 0;
   top: 50%;
-  transform: translate(-50%, -50%);
+  transform: translateY(-50%);
   white-space: nowrap;
   padding: 0 0.3rem;
   background: var(--page-background);
