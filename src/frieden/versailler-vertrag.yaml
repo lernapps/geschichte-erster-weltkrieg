@@ -222,8 +222,8 @@ blocks:
         options:
           - text:
               {
-                de: "Es kommt auf die Sicht an: Frankreich wollte Sicherheit und Ersatz, Deutschland fühlte sich ungerecht behandelt.",
-                en: "It depends on the view: France wanted security and compensation, Germany felt treated unjustly.",
+                de: "Frankreich wollte Sicherheit und Ersatz, Deutschland sah sich ungerecht behandelt.",
+                en: "France wanted security and compensation, Germany felt treated unjustly.",
               }
             correct: true
             info:
@@ -233,15 +233,15 @@ blocks:
               }
           - text:
               {
-                de: "Der Frieden war gerecht, weil Deutschland den Krieg verloren hatte.",
-                en: "The peace was fair because Germany had lost the war.",
+                de: "Der Frieden war gerecht, weil der Verlierer des Krieges nie mitreden darf.",
+                en: "The peace was fair because the loser of a war never gets a say.",
               }
             correct: false
             info: { de: "Das ist keine Begründung für Gerechtigkeit.", en: "That is not a reason for fairness." }
           - text:
               {
-                de: "Der Frieden war ungerecht, weil nur Frankreich Gebiete bekam.",
-                en: "The peace was unfair because only France gained land.",
+                de: "Der Frieden war ungerecht, weil allein Frankreich vom Krieg profitierte.",
+                en: "The peace was unfair because France alone gained from the war.",
               }
             correct: false
             info:
@@ -251,6 +251,6 @@ blocks:
               }
         explanation:
           {
-            de: "Ein gutes Urteil nennt Gründe und beide Sichten. Wichtig ist, dass du beide Sichten und Gründe nennst.",
-            en: "A good judgement gives reasons and both views. What matters is that you name both views and reasons.",
+            de: "Ein gutes Urteil nennt Gründe und beide Sichten.",
+            en: "A good judgement gives reasons and both views.",
           }
