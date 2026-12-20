@@ -1,0 +1,269 @@
+title: { de: Stellungskrieg und Materialschlacht, en: Trench warfare and attrition }
+description:
+  de: "Warum der Krieg an der Westfront in Gräben erstarrte, und was ein Soldat in einem Brief davon erzählt."
+  en: "Why the war on the Western Front froze in trenches, and what a soldier tells about it in a letter."
+competencies: [stellungskrieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Von Karls Brief, en: From Karl's letter }
+    blocks:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1914, bis: 1918, name: { de: "1914–18", en: "1914–18" } }
+          frueher:
+            - { name: { de: Französische Revolution, en: French Revolution }, jahr: 1789 }
+            - { name: { de: Imperialismus, en: Imperialism }, jahr: 1880 }
+          texte: &zs
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl: Der Krieg der Jahre 1914 bis 1918 liegt in der Neuzeit."
+              en: "Timeline: The war of 1914 to 1918 lies in modern times."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Französische Revolution 1789, Imperialismus um 1880."
+          en: "Timeline: The war of 1914 to 1918 lies late in modern times. Marked before: French Revolution 1789, imperialism about 1880."
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie erlebten Soldaten und Familien den Krieg, und wie erinnern wir uns heute an ihn?**
+
+            Im Sommer 1914 glaubten viele, der Krieg sei bald vorbei. Karl, ein erfundener Soldat, schreibt im Winter 1914 an seine Schwester Anna. Sein Brief stützt sich auf echte Feldpostbriefe.
+          en: |
+            **Key question: How did soldiers and families experience the war, and how do we remember it today?**
+
+            In the summer of 1914 many believed the war would soon be over. Karl, an invented soldier, writes to his sister Anna in the winter of 1914. His letter is based on real field post letters.
+      - type: quote
+        text:
+          de: "Liebe Anna, wir liegen jetzt in einem Graben in Frankreich, bis zu den Knien im Wasser. Der Feind liegt keine hundert Schritt entfernt in seinem Graben. Wer den Kopf hebt, wird beschossen. Nachts zieht der Regen in die Decken. Zu Weihnachten sind wir noch hier. Schick mir bitte Strümpfe. Dein Karl"
+          en: "Dear Anna, we are now lying in a trench in France, knee-deep in water. The enemy lies less than a hundred paces away in his own trench. Anyone who lifts his head is shot at. At night the rain soaks into our blankets. We will still be here at Christmas. Please send me socks. Your Karl"
+        origin:
+          author: { de: "Karl (erfunden, nach Feldpostbriefen)", en: "Karl (invented, based on field post letters)" }
+          work: { de: Feldpostbrief an Anna, en: Field post letter to Anna }
+          year: 1914
+        source: { de: "eigener Text, nach Feldpostbriefen", en: "own text, based on field post letters" }
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+      - type: table
+        caption: { de: "Quellenkärtchen zu Karls Brief", en: "Source card for Karl's letter" }
+        rowHeaders: true
+        rows:
+          - [
+              { de: "**Was?**", en: "**What?**" },
+              {
+                de: "Feldpostbrief (erfunden, nach echten Briefen)",
+                en: "Field post letter (invented, based on real letters)",
+              },
+            ]
+          - [
+              { de: "**Wer?**", en: "**Who?**" },
+              { de: "Karl, Soldat an der Westfront", en: "Karl, a soldier on the Western Front" },
+            ]
+          - [{ de: "**Wann?**", en: "**When?**" }, { de: "Winter 1914", en: "Winter 1914" }]
+          - [{ de: "**Für wen?**", en: "**For whom?**" }, { de: "für seine Schwester Anna", en: "for his sister Anna" }]
+          - [
+              { de: "**Warum?**", en: "**Why?**" },
+              { de: "Er berichtet und bittet um Sachen.", en: "He reports and asks for things." },
+            ]
+          - [
+              { de: "**Überrest oder Tradition?**", en: "**Relic or retelling?**" },
+              {
+                de: "Ein Brief aus der Zeit ist ein Überrest. Dieser hier ist nachgebaut, also eine Darstellung.",
+                en: "A letter from the time is a relic. This one is rebuilt, so it is a retelling.",
+              },
+            ]
+  - type: section
+    id: graben
+    title: { de: Der Graben, en: The trench }
+    blocks:
+      - type: labelled-figure
+        image: images/schuetzengraben.svg
+        alt:
+          de: "Querschnitt durch eine Front. Links ein Graben mit Schützen hinter Sandsäcken (1), davor Stacheldraht (2), in der Mitte der Niemandsland mit einem Granattrichter (3), rechts der gegnerische Graben (4) und ein Unterstand (5) im Boden."
+          en: "Cross-section through a front. On the left a trench with a soldier behind sandbags (1), in front barbed wire (2), in the middle no man's land with a shell crater (3), on the right the enemy trench (4) and a dugout (5) in the ground."
+        caption: { de: "Zeichnung: Querschnitt durch die Front.", en: "Drawing: Cross-section through the front." }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+        labels:
+          - { x: 12, y: 50, text: { de: Schützengraben, en: Trench } }
+          - { x: 28, y: 36, text: { de: Stacheldraht, en: Barbed wire } }
+          - { x: 47, y: 62, text: { de: "Niemandsland mit Granattrichter", en: "No man's land with shell crater" } }
+          - { x: 88, y: 55, text: { de: "Gegnerischer Graben", en: "Enemy trench" } }
+          - { x: 18, y: 78, text: { de: Unterstand, en: Dugout } }
+      - type: text
+        text:
+          de: |
+            An der Westfront verlief ein Netz von Gräben von der Nordsee bis zur Schweiz. Das nennt man **Stellungskrieg**: Die Fronten bewegten sich monatelang kaum. Maschinengewehre und Artillerie machten jeden Angriff über freies Feld sehr gefährlich. Beide Seiten setzten darum immer mehr Material ein: Granaten, Gas, später Panzer und Flugzeuge. Das nennt man **Materialschlacht**. Bei Verdun im Jahr 1916 starben in rund zehn Monaten Hunderttausende Soldaten, und die Front verschob sich kaum.
+          en: |
+            On the Western Front a network of trenches ran from the North Sea to Switzerland. This is called **trench warfare**: the fronts hardly moved for months. Machine guns and artillery made every attack across open ground very dangerous. So both sides used more and more material: shells, gas, later tanks and aircraft. This is called **attrition warfare**. At Verdun in 1916 hundreds of thousands of soldiers died in about ten months, and the front hardly moved.
+      - type: definition
+        term: { de: Stellungskrieg, en: Trench warfare }
+        explanation:
+          {
+            de: "Beide Seiten liegen lange in befestigten Stellungen, und die Front bewegt sich kaum.",
+            en: "Both sides stay in fortified positions for a long time and the front hardly moves.",
+          }
+      - type: definition
+        term: { de: Materialschlacht, en: Attrition battle }
+        explanation:
+          {
+            de: "Eine Schlacht, in der es vor allem auf die Menge an Waffen, Munition und Nachschub ankommt.",
+            en: "A battle that depends above all on the amount of weapons, ammunition and supplies.",
+          }
+      - type: quote
+        text:
+          de: "Cher frère, la boue est partout. Nous avons mangé du pain dur. Le canon ne se tait jamais. Mais ici, quelqu'un m'a dit que les Allemands ont aussi froid que nous. Je pense à notre père. Louis"
+          en: "Dear brother, the mud is everywhere. We ate hard bread. The guns never fall silent. But here someone told me that the Germans are as cold as we are. I think of our father. Louis"
+        origin:
+          author: { de: "Louis (erfunden, nach Feldpostbriefen)", en: "Louis (invented, based on field post letters)" }
+          work:
+            {
+              de: "Brief an seinen Bruder (aus dem Französischen übertragen)",
+              en: "Letter to his brother (translated from the French)",
+            }
+          year: 1915
+        source: { de: "eigener Text, nach Feldpostbriefen", en: "own text, based on field post letters" }
+        licence: CC-BY-4.0
+        author: Oliver Jägle
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: single-choice
+        id: warum-graeben
+        text: { de: "Warum erstarrte die Westfront in Gräben?", en: "Why did the Western Front freeze in trenches?" }
+        options:
+          - text:
+              {
+                de: "Maschinengewehre und Artillerie machten Angriffe über freies Feld sehr verlustreich.",
+                en: "Machine guns and artillery made attacks across open ground very costly.",
+              }
+            correct: true
+            info:
+              {
+                de: "Richtig. Wer sich eingrub, überlebte eher.",
+                en: "Right. Whoever dug in was more likely to survive.",
+              }
+          - text:
+              {
+                de: "Die Soldaten hatten keine Waffen mehr und warteten auf neue.",
+                en: "The soldiers had no more weapons and waited for new ones.",
+              }
+            correct: false
+            info:
+              {
+                de: "Falsch. Es gab so viele Waffen wie nie zuvor.",
+                en: "Wrong. There were more weapons than ever before.",
+              }
+          - text:
+              {
+                de: "Beide Seiten hatten mit einem Waffenstillstand begonnen und warteten.",
+                en: "Both sides had begun a ceasefire and were waiting.",
+              }
+            correct: false
+            info: { de: "Falsch. Es wurde weiter heftig gekämpft.", en: "Wrong. The fighting went on fiercely." }
+        explanation:
+          {
+            de: "Die neuen Waffen waren stärker als der Angriff. Darum grub man sich ein.",
+            en: "The new weapons were stronger than attacks. So people dug in.",
+          }
+      - type: matching
+        id: perspektiven
+        text:
+          {
+            de: "Ordne die Aussage dem Brief zu. Karl ist Soldat im Deutschen Reich, Louis Soldat in Frankreich.",
+            en: "Match the statement to the letter. Karl is a soldier in the German Empire, Louis a soldier in France.",
+          }
+        pairs:
+          - {
+              left:
+                {
+                  de: "Der Feind liegt keine hundert Schritt entfernt.",
+                  en: "The enemy lies less than a hundred paces away.",
+                },
+              right: { de: Karl, en: Karl },
+            }
+          - {
+              left: { de: "Die Deutschen haben auch kalt.", en: "The Germans are cold too." },
+              right: { de: Louis, en: Louis },
+            }
+        explanation:
+          {
+            de: "Beide Soldaten litten unter Nässe und Kälte. Die Briefe zeigen zwei Sichten auf denselben Graben.",
+            en: "Both soldiers suffered from wet and cold. The letters show two views of the same trench.",
+          }
+      - type: multiple-choice
+        id: industrieller-krieg
+        text:
+          {
+            de: "Was machte den Ersten Weltkrieg zu einem industriellen Krieg? Wähle alles, was stimmt.",
+            en: "What made the First World War an industrial war? Choose everything that is true.",
+          }
+        options:
+          - text:
+              {
+                de: "Fabriken stellten Granaten und Maschinengewehre in sehr großer Menge her.",
+                en: "Factories made shells and machine guns in very large numbers.",
+              }
+            correct: true
+            info: { de: "Ja, das war das Neue.", en: "Yes, that was the new thing." }
+          - text:
+              {
+                de: "Eisenbahnen brachten Soldaten und Nachschub schnell an die Front.",
+                en: "Railways brought soldiers and supplies quickly to the front.",
+              }
+            correct: true
+            info: { de: "Ja, ohne Eisenbahn ging nichts.", en: "Yes, nothing worked without the railway." }
+          - text:
+              {
+                de: "Die Soldaten kämpften nur mit Schwertern und Pferden.",
+                en: "The soldiers fought only with swords and horses.",
+              }
+            correct: false
+            info:
+              {
+                de: "Nein. Es gab Pferde, aber Maschinen bestimmten das Kämpfen.",
+                en: "No. There were horses, but machines decided the fighting.",
+              }
+          - text:
+              {
+                de: "Neue Waffen wie Giftgas, Panzer und Flugzeuge kamen hinzu.",
+                en: "New weapons such as poison gas, tanks and aircraft were added.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ja, sie wurden im Verlauf des Krieges neu entwickelt.",
+                en: "Yes, they were newly developed during the war.",
+              }
+        explanation:
+          {
+            de: "Die Industrie lieferte Waffen und Nachschub, Eisenbahnen und neue Technik änderten das Kämpfen.",
+            en: "Industry supplied weapons and supplies, and railways and new technology changed how people fought.",
+          }
+      - type: true-false
+        id: verdun-front
+        text:
+          {
+            de: "Bei Verdun 1916 verschob sich die Front kaum, obwohl Hunderttausende Soldaten starben.",
+            en: "At Verdun in 1916 the front hardly moved, although hundreds of thousands of soldiers died.",
+          }
+        answer: true
+        explanation:
+          {
+            de: "Das ist das Bild der Materialschlacht: sehr hohe Verluste, sehr wenig Geländegewinn.",
+            en: "This is the picture of an attrition battle: very high losses, very little ground gained.",
+          }

@@ -1,0 +1,17 @@
+title: { de: Das brauchst du hier, en: What you need here }
+recap: [geschichte/sozialismus-und-kommunismus, geschichte/was-ist-eine-revolution]
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon?
+
+        **Sozialismus und Kommunismus**: Ich kann erklären, was Marx und Engels im Kommunistischen Manifest forderten und was Sozialismus und Kommunismus bedeuten. Kurz gesagt: Sie wollten, dass Fabriken und Land allen gehören und nicht wenigen Besitzern.
+
+        **Was ist eine Revolution?**: Ich kann erklären, was eine Revolution ist, und Ursachen, Anlass und Folgen einer Revolution unterscheiden. Kurz gesagt: Eine Revolution stürzt die bestehende Ordnung, oft schnell und mit Gewalt.
+      en: |
+        Can you do this already?
+
+        **Socialism and communism**: I can explain what Marx and Engels demanded in the Communist Manifesto and what socialism and communism mean. In short: they wanted factories and land to belong to everyone and not to a few owners.
+
+        **What is a revolution?**: I can explain what a revolution is and tell causes, trigger and results of a revolution apart. In short: a revolution overthrows the existing order, often quickly and with violence.

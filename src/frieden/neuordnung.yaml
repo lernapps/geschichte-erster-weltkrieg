@@ -1,0 +1,229 @@
+title: { de: Europa wird neu geordnet, en: Europe is reshaped }
+description:
+  de: "Die Karte von 1914 neben der von 1919 und der Völkerbund."
+  en: "The map of 1914 beside the map of 1919 and the League of Nations."
+competencies: [neuordnung-europas-1919]
+blocks:
+  - type: section
+    id: karte
+    title: { de: Zwei Karten von Europa, en: Two maps of Europe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: War der Frieden von 1919 gerecht?**
+
+            Vier große Reiche gab es 1914 nicht mehr: das Deutsche Reich als Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich. Schalte zwischen den beiden Ständen um und sieh, was neu ist.
+          en: |
+            **Key question: Was the peace of 1919 fair?**
+
+            Four large empires no longer existed in 1914: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire. Switch between the two stages and see what is new.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: weltkrieg-gebiete }
+          orte: { data: weltkrieg-orte }
+          start: vorher
+          staende:
+            - id: vorher
+              name: { de: "1914", en: "1914" }
+              gebiete:
+                [
+                  andere,
+                  deutsches-reich,
+                  oesterreich-ungarn,
+                  italien,
+                  frankreich,
+                  grossbritannien,
+                  russland,
+                  serbien,
+                  belgien,
+                ]
+              orte: [berlin, wien, sarajevo]
+              satz:
+                de: "1914: Das Deutsche Reich, Österreich-Ungarn und Russland sind große Reiche. Es gibt noch keinen Staat Polen."
+                en: "1914: The German Empire, Austria-Hungary and Russia are large empires. There is no state of Poland yet."
+            - id: nachher
+              name: { de: "1919", en: "1919" }
+              gebiete:
+                [
+                  andere-1919,
+                  deutschland,
+                  elsass-lothringen,
+                  oesterreich,
+                  ungarn,
+                  tschechoslowakei,
+                  polen,
+                  jugoslawien,
+                  rumaenien,
+                  italien-1919,
+                  sowjetrussland,
+                  estland,
+                  lettland,
+                  litauen,
+                  frankreich,
+                  grossbritannien,
+                  belgien,
+                ]
+              orte: [berlin, versailles, warschau, danzig]
+              satz:
+                de: "1919: Polen, die Tschechoslowakei und das Königreich der Serben, Kroaten und Slowenen sind neue Staaten. Österreich und Ungarn sind getrennt. Estland, Lettland und Litauen sind selbstständig. Elsass-Lothringen gehört wieder zu Frankreich."
+                en: "1919: Poland, Czechoslovakia and the Kingdom of Serbs, Croats and Slovenes are new states. Austria and Hungary are separate. Estonia, Latvia and Lithuania are independent. Alsace-Lorraine belongs to France again."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Karte von Europa 1914 und 1919.", en: "Map of Europe in 1914 and 1919." }
+        nojs:
+          de: "Karte von Europa. 1914: Deutsches Reich, Österreich-Ungarn und Russland als große Reiche. 1919: neue Staaten Polen, Tschechoslowakei, Königreich der Serben, Kroaten und Slowenen, Österreich, Ungarn, Estland, Lettland, Litauen, Sowjetrussland. Elsass-Lothringen ist wieder französisch."
+          en: "Map of Europe. 1914: German Empire, Austria-Hungary and Russia as large empires. 1919: new states Poland, Czechoslovakia, Kingdom of Serbs, Croats and Slovenes, Austria, Hungary, Estonia, Latvia, Lithuania, Soviet Russia. Alsace-Lorraine is French again."
+      - type: note
+        title: { de: "Zur Karte", en: "About the map" }
+        blocks:
+          - type: text
+            text:
+              de: "Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet, grob und ohne Gewähr. Danzig und das Memelgebiet sind nicht gefärbt, weil sie eine Sonderstellung hatten. Das ist eine Darstellung."
+              en: "The areas are drawn from today's borders and our own border lines, roughly and without guarantee. Danzig and the Memel area are not coloured because they had a special status. This is a retelling."
+  - type: section
+    id: voelkerbund
+    title: { de: Neue Staaten und der Völkerbund, en: New states and the League of Nations }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Pariser Friedensverträge ordneten Europa neu. Es gab mehrere Verträge, für jeden Verlierer einen: Versailles für das Deutsche Reich, Saint-Germain für Österreich, Trianon für Ungarn. Der amerikanische Präsident Wilson wollte, dass Völker selbst entscheiden, zu welchem Staat sie gehören (**Selbstbestimmung**). Das gelang nur zum Teil: In vielen neuen Staaten lebten Minderheiten, die zu einem anderen Volk gehörten. Das führte zu neuem Streit.
+
+            Der **Völkerbund** wurde 1920 in Genf gegründet. Staaten sollten dort Streit durch Verhandeln lösen. Die USA traten nicht bei, und das Deutsche Reich durfte erst 1926 beitreten. So blieb der Völkerbund schwach.
+          en: |
+            The Paris peace treaties reshaped Europe. There were several treaties, one for each loser: Versailles for the German Empire, Saint-Germain for Austria, Trianon for Hungary. The American president Wilson wanted peoples to decide for themselves which state they belong to (**self-determination**). This only partly succeeded: in many new states lived minorities who belonged to another people. That led to new quarrels.
+
+            The **League of Nations** was founded in Geneva in 1920. States were to settle quarrels there by negotiation. The USA did not join, and the German Empire could only join in 1926. So the League stayed weak.
+      - type: definition
+        term: { de: Völkerbund, en: League of Nations }
+        explanation:
+          {
+            de: "Ein Zusammenschluss von Staaten, der Kriege durch Verhandeln verhindern sollte. Er wurde 1920 gegründet.",
+            en: "An association of states meant to prevent wars through negotiation. It was founded in 1920.",
+          }
+      - type: definition
+        term: { de: Minderheit, en: Minority }
+        explanation:
+          {
+            de: "Menschen, die in einem Staat leben, aber zu einem anderen Volk gehören als die Mehrheit.",
+            en: "People who live in a state but belong to a different people than the majority.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: neue-staaten
+        text:
+          {
+            de: "Welche Staaten gab es 1919 neu? Wähle alles, was stimmt.",
+            en: "Which states were new in 1919? Choose everything that is true.",
+          }
+        options:
+          - text: { de: Polen, en: Poland }
+            correct: true
+            info: { de: "Ja, aus Gebieten dreier früherer Reiche.", en: "Yes, from areas of three former empires." }
+          - text: { de: Tschechoslowakei, en: Czechoslovakia }
+            correct: true
+            info: { de: "Ja, aus Teilen von Österreich-Ungarn.", en: "Yes, from parts of Austria-Hungary." }
+          - text: { de: Frankreich, en: France }
+            correct: false
+            info: { de: "Nein, Frankreich gab es schon 1914.", en: "No, France already existed in 1914." }
+          - text: { de: Estland, en: Estonia }
+            correct: true
+            info: { de: "Ja, aus dem Russischen Reich.", en: "Yes, from the Russian Empire." }
+        explanation:
+          {
+            de: "Aus den zerfallenen Reichen entstanden viele neue Staaten.",
+            en: "Many new states arose from the collapsed empires.",
+          }
+      - type: single-choice
+        id: voelkerbund-zweck
+        text: { de: "Wozu wurde der Völkerbund gegründet?", en: "What was the League of Nations founded for?" }
+        options:
+          - text:
+              {
+                de: "Streit zwischen Staaten sollte durch Verhandeln gelöst werden, damit es keinen Krieg gibt.",
+                en: "Quarrels between states were to be settled by negotiation so that there would be no war.",
+              }
+            correct: true
+            info: { de: "Richtig.", en: "Right." }
+          - text:
+              { de: "Er sollte eine neue Armee für Europa aufstellen.", en: "It was to raise a new army for Europe." }
+            correct: false
+            info: { de: "Nein, es ging um Verhandlungen.", en: "No, it was about negotiations." }
+          - text:
+              {
+                de: "Er sollte die Kolonien an die Sieger verteilen.",
+                en: "It was to give the colonies to the victors.",
+              }
+            correct: false
+            info: { de: "Das war nicht sein Zweck.", en: "That was not its purpose." }
+        explanation:
+          {
+            de: "Der Völkerbund sollte den Frieden sichern. Weil wichtige Staaten fehlten, blieb er schwach.",
+            en: "The League was meant to keep the peace. Because important states were missing, it stayed weak.",
+          }
+      - type: true-false
+        id: selbstbestimmung
+        text:
+          {
+            de: "In den neuen Staaten von 1919 lebten alle Menschen mit ihrem eigenen Volk zusammen.",
+            en: "In the new states of 1919 all people lived together with their own people.",
+          }
+        answer: false
+        explanation:
+          {
+            de: "Die Völker waren in Europa gemischt. In vielen Staaten gab es Minderheiten, und das führte zu Streit.",
+            en: "Peoples were mixed in Europe. Many states had minorities, and that led to quarrels.",
+          }
+      - type: single-choice
+        id: heute
+        text:
+          {
+            de: "Was erinnert heute noch an die Ordnung von 1919?",
+            en: "What still reminds us of the order of 1919 today?",
+          }
+        options:
+          - text:
+              {
+                de: "Viele Staaten wie Polen oder Tschechien gibt es seitdem, und die UNO ist eine Nachfolgerin des Völkerbunds.",
+                en: "Many states such as Poland or the Czech lands have existed since then, and the UN is a successor to the League.",
+              }
+            correct: true
+            info: { de: "Ja, das sind bleibende Spuren.", en: "Yes, those are lasting traces." }
+          - text:
+              {
+                de: "Nichts, alle Grenzen von 1919 gibt es nicht mehr.",
+                en: "Nothing, none of the borders of 1919 exist any more.",
+              }
+            correct: false
+            info:
+              {
+                de: "Doch, manche Grenzen und Staaten gibt es noch.",
+                en: "In fact, some borders and states still exist.",
+              }
+          - text:
+              {
+                de: "Der Völkerbund besteht heute noch unverändert.",
+                en: "The League of Nations still exists unchanged today.",
+              }
+            correct: false
+            info: { de: "Er wurde 1946 aufgelöst.", en: "It was dissolved in 1946." }
+        explanation:
+          {
+            de: "Der Gegenwartsbezug: Die Idee, Streit zwischen Staaten durch eine gemeinsame Organisation zu lösen, lebt in den Vereinten Nationen weiter.",
+            en: "The link to today: the idea of settling quarrels between states through a common organisation lives on in the United Nations.",
+          }

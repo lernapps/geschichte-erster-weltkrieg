@@ -1,0 +1,165 @@
+title: { de: Erinnerung an den Ersten Weltkrieg, en: Remembering the First World War }
+description:
+  de: "Ein Kriegerdenkmal als Spur lesen: wie früher und heute an die Toten erinnert wird."
+  en: "Reading a war memorial as a trace: how the dead were and are remembered."
+competencies: [erinnerung-an-den-ersten-weltkrieg]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Ein Denkmal im Ort, en: A monument in the village }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie erinnern wir uns heute an den Krieg?**
+
+            Fast jeder Ort in Deutschland, Frankreich und Großbritannien hat ein Denkmal für die Toten des Ersten Weltkriegs. Meist stehen Namen darauf. Ein Denkmal ist eine **Spur**: Es zeigt nicht nur den Krieg, sondern auch, wie Menschen danach an ihn erinnern wollten. Hier siehst du eine Zeichnung eines solchen Denkmals.
+          en: |
+            **Key question: How do we remember the war today?**
+
+            Almost every village in Germany, France and Britain has a memorial to the dead of the First World War. Usually names are on it. A monument is a **trace**: it shows not only the war but also how people afterwards wanted to remember it. Here you see a drawing of such a monument.
+      - type: labelled-figure
+        image: images/kriegerdenkmal.svg
+        alt:
+          de: "Zeichnung eines Denkmals: ein Steinpfeiler auf Stufen. Oben ein Kreuz (1), darunter ein Feld für die Inschrift (2), darunter eine Tafel mit vielen Zeilen für Namen (3), unten ein Kranz aus Zweigen mit roter Schleife (4), die Stufen (5)."
+          en: "Drawing of a monument: a stone pillar on steps. At the top a cross (1), below it a panel for the inscription (2), below that a plaque with many lines for names (3), at the bottom a wreath of branches with a red ribbon (4), the steps (5)."
+        caption:
+          {
+            de: "Zeichnung: ein Kriegerdenkmal, wie es in vielen Orten steht.",
+            en: "Drawing: a war memorial such as stands in many villages.",
+          }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC-BY-4.0
+        labels:
+          - { x: 50, y: 11, text: { de: Kreuz, en: Cross } }
+          - { x: 50, y: 29, text: { de: Inschrift, en: Inscription } }
+          - { x: 50, y: 52, text: { de: Namenstafel, en: Name plaque } }
+          - { x: 50, y: 80, text: { de: "Kranz zum Gedenken", en: "Memorial wreath" } }
+          - { x: 85, y: 78, text: { de: Stufen, en: Steps } }
+      - type: text
+        text:
+          de: |
+            In den 1920er Jahren schrieb man oft „Den Helden“ auf solche Steine. Das sagte: Der Tod war ein Opfer für das Vaterland. Nach dem Zweiten Weltkrieg ersetzte man vielerorts die Inschrift. Heute steht oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“ dort. Jedes Jahr im November gibt es den **Volkstrauertag**, an dem man der Toten gedenkt. In Frankreich und Großbritannien ist der 11. November ein Gedenktag, weil an diesem Tag 1918 die Waffen schwiegen.
+          en: |
+            In the 1920s people often wrote “To the heroes” on such stones. That said: the death was a sacrifice for the fatherland. After the Second World War many places replaced the inscription. Today it often says “A warning for peace” or “To the victims of war and violence”. Every year in November there is the **People's Day of Mourning** (Volkstrauertag), when people remember the dead. In France and Britain 11 November is a day of remembrance because on that day in 1918 the guns fell silent.
+      - type: definition
+        term: { de: Denkmal, en: Monument }
+        explanation:
+          {
+            de: "Ein Bauwerk oder Stein, der an Menschen oder Ereignisse erinnern soll.",
+            en: "A structure or stone meant to remember people or events.",
+          }
+      - type: definition
+        term: { de: Volkstrauertag, en: People's Day of Mourning }
+        explanation:
+          {
+            de: "Ein Gedenktag im November, an dem in Deutschland an die Toten von Krieg und Gewalt erinnert wird.",
+            en: "A day of remembrance in November on which Germany remembers the dead of war and violence.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: matching
+        id: inschrift-haltung
+        text: { de: "Welche Haltung zeigt die Inschrift?", en: "Which attitude does the inscription show?" }
+        pairs:
+          - {
+              left: { de: "„Den Helden unserer Gemeinde“", en: "“To the heroes of our parish”" },
+              right:
+                {
+                  de: "Sie ehrt den Tod als Opfer fürs Vaterland.",
+                  en: "It honours death as a sacrifice for the fatherland.",
+                },
+            }
+          - {
+              left: { de: "„Mahnung zum Frieden“", en: "“A warning for peace”" },
+              right: { de: "Sie warnt davor, wieder Krieg zu führen.", en: "It warns against waging war again." },
+            }
+          - {
+              left: { de: "„Den Opfern von Krieg und Gewalt“", en: "“To the victims of war and violence”" },
+              right: { de: "Sie erinnert an alle, die gelitten haben.", en: "It remembers all who suffered." },
+            }
+        explanation:
+          {
+            de: "Dieselbe Art von Denkmal kann sehr Verschiedenes sagen. Die Inschrift verrät, wie die Zeit auf den Krieg blickte.",
+            en: "The same kind of monument can say very different things. The inscription shows how the time looked at the war.",
+          }
+      - type: single-choice
+        id: denkmal-spur
+        text:
+          {
+            de: "Was erfährst du aus einem Kriegerdenkmal in deinem Ort?",
+            en: "What can you learn from a war memorial in your village?",
+          }
+        options:
+          - text:
+              {
+                de: "Wie viele Menschen aus dem Ort starben und wie man später an sie erinnern wollte.",
+                en: "How many people from the village died and how they wanted to remember them later.",
+              }
+            correct: true
+            info: { de: "Richtig: Namen und Inschrift zeigen beides.", en: "Right: names and inscription show both." }
+          - text: { de: "Wer den Krieg gewonnen hat und wer schuld war.", en: "Who won the war and who was to blame." }
+            correct: false
+            info: { de: "Das sagt ein Denkmal in der Regel nicht.", en: "A monument usually does not say that." }
+          - text: { de: "Wie das Wetter im Sommer 1914 war.", en: "What the weather was like in summer 1914." }
+            correct: false
+            info: { de: "Dazu enthält ein Denkmal keine Angaben.", en: "A monument gives no information about that." }
+        explanation:
+          {
+            de: "Ein Denkmal ist eine Spur: Es erzählt von den Toten und vom Blick der Zeit, in der es gebaut wurde.",
+            en: "A monument is a trace: it tells of the dead and of the view of the time in which it was built.",
+          }
+      - type: true-false
+        id: gedenktag
+        text:
+          {
+            de: "In Frankreich und Großbritannien erinnert man am 11. November daran, dass 1918 die Waffen schwiegen.",
+            en: "In France and Britain people remember on 11 November that the guns fell silent in 1918.",
+          }
+        answer: true
+        explanation:
+          {
+            de: "An diesem Tag trat 1918 der Waffenstillstand in Kraft. In Deutschland ist der Volkstrauertag im November.",
+            en: "On this day in 1918 the armistice took effect. In Germany the People's Day of Mourning is in November.",
+          }
+      - type: multiple-choice
+        id: heute-suchen
+        text:
+          {
+            de: "Du suchst ein Kriegerdenkmal in deinem Ort. Worauf achtest du? Wähle alles, was hilft.",
+            en: "You look for a war memorial in your village. What do you look at? Choose everything that helps.",
+          }
+        options:
+          - text:
+              {
+                de: "Auf die Inschrift und was sie über den Krieg sagt.",
+                en: "The inscription and what it says about the war.",
+              }
+            correct: true
+            info: { de: "Ja, sie zeigt die Haltung.", en: "Yes, it shows the attitude." }
+          - text:
+              {
+                de: "Auf die Namen und ob viele Familien denselben Namen tragen.",
+                en: "The names and whether many families share the same name.",
+              }
+            correct: true
+            info: { de: "Ja, so siehst du, wen der Krieg traf.", en: "Yes, that shows whom the war hit." }
+          - text: { de: "Auf das Jahr, in dem es gebaut wurde.", en: "The year it was built." }
+            correct: true
+            info:
+              {
+                de: "Ja, es verrät, aus welcher Zeit der Blick stammt.",
+                en: "Yes, it shows which time the view comes from.",
+              }
+          - text: { de: "Nur darauf, aus welchem Stein es besteht.", en: "Only what stone it is made of." }
+            correct: false
+            info:
+              { de: "Der Stein sagt wenig über die Erinnerung.", en: "The stone says little about the remembering." }
+        explanation:
+          {
+            de: "Inschrift, Namen und Baujahr machen aus dem Stein eine Quelle.",
+            en: "Inscription, names and year turn the stone into a source.",
+          }

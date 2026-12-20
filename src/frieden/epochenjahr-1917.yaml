@@ -1,0 +1,171 @@
+title: { de: 1917 als Epochenjahr, en: 1917 as a turning point }
+description:
+  de: "Warum 1917 als Wendejahr gilt: der Kriegseintritt der USA und die Revolution in Russland."
+  en: "Why 1917 counts as a turning point: the USA enters the war and the revolution in Russia."
+competencies: [epochenjahr-1917]
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Zwei Ereignisse, en: Two events }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum war 1917 ein Wendejahr?**
+
+            Ein **Epochenjahr** ist ein Jahr, nach dem vieles anders ist als davor. 1917 gilt als eines. Zwei Ereignisse veränderten die Welt.
+
+            **Erstens:** Im April 1917 traten die USA in den Krieg ein, auf der Seite der Entente. Das Deutsche Reich hatte Schiffe versenkt, auch amerikanische, und ein deutsches Telegramm an Mexiko wurde bekannt. Die USA brachten viele Soldaten und viel Material.
+
+            **Zweitens:** In Russland begann die Revolution. Im Jahr danach stieg Russland aus dem Krieg aus.
+          en: |
+            **Key question: Why was 1917 a turning point?**
+
+            An **epoch year** is a year after which many things are different from before. 1917 counts as one. Two events changed the world.
+
+            **First:** In April 1917 the USA entered the war on the side of the Entente. The German Empire had sunk ships, American ones too, and a German telegram to Mexico became known. The USA brought many soldiers and a great deal of material.
+
+            **Second:** The revolution began in Russia. The year after, Russia left the war.
+      - type: table
+        caption: { de: "Zwei Mächte, zwei Ideen", en: "Two powers, two ideas" }
+        header:
+          [
+            { de: Merkmal, en: Feature },
+            { de: "USA unter Wilson", en: "USA under Wilson" },
+            { de: "Russland unter Lenin", en: "Russia under Lenin" },
+          ]
+        rows:
+          - [
+              { de: "Staatsform", en: "Form of state" },
+              { de: "Demokratie, freie Wahlen", en: "Democracy, free elections" },
+              { de: "Herrschaft einer Partei", en: "Rule of one party" },
+            ]
+          - [
+              { de: "Wirtschaft", en: "Economy" },
+              { de: "Privateigentum", en: "Private property" },
+              { de: "Eigentum gehört dem Staat", en: "Property belongs to the state" },
+            ]
+          - [
+              { de: "Ziel", en: "Aim" },
+              { de: "Frieden durch Selbstbestimmung der Völker", en: "Peace through self-determination of peoples" },
+              { de: "Weltweite Revolution der Arbeiter", en: "Worldwide revolution of workers" },
+            ]
+      - type: definition
+        term: { de: Epochenjahr, en: Epoch year }
+        explanation:
+          {
+            de: "Ein Jahr, in dem sich so viel ändert, dass man danach von einer neuen Zeit spricht.",
+            en: "A year in which so much changes that people afterwards speak of a new time.",
+          }
+      - type: definition
+        term: { de: Selbstbestimmung, en: Self-determination }
+        explanation:
+          {
+            de: "Ein Volk entscheidet selbst, zu welchem Staat es gehören will.",
+            en: "A people decides for itself which state it wants to belong to.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: epoche-gruende
+        text:
+          {
+            de: "Warum gilt 1917 als Epochenjahr? Wähle alles, was stimmt.",
+            en: "Why does 1917 count as an epoch year? Choose everything that is true.",
+          }
+        options:
+          - text: { de: "Die USA traten in den Krieg ein.", en: "The USA entered the war." }
+            correct: true
+            info: { de: "Ja, eine neue Weltmacht griff ein.", en: "Yes, a new world power intervened." }
+          - text: { de: "In Russland begann die Revolution.", en: "The revolution began in Russia." }
+            correct: true
+            info:
+              {
+                de: "Ja, ein neuer Staat mit einer neuen Idee entstand.",
+                en: "Yes, a new state with a new idea came into being.",
+              }
+          - text: { de: "Der Krieg war zu Ende.", en: "The war was over." }
+            correct: false
+            info: { de: "Nein, er endete erst im November 1918.", en: "No, it only ended in November 1918." }
+          - text:
+              {
+                de: "Es entstanden zwei große Mächte mit verschiedenen Ideen, die später gegeneinander standen.",
+                en: "Two big powers with different ideas arose, which later stood against each other.",
+              }
+            correct: true
+            info: { de: "Ja, das prägte das ganze 20. Jahrhundert.", en: "Yes, that shaped the whole 20th century." }
+        explanation:
+          {
+            de: "Das Kriegsende kam erst 1918. 1917 gilt als Wendejahr, weil sich die Kräfteverhältnisse und Ideen in der Welt änderten.",
+            en: "The war ended only in 1918. 1917 counts as a turning point because the balance of power and ideas in the world changed.",
+          }
+      - type: single-choice
+        id: usa-warum
+        text:
+          {
+            de: "Warum traten die USA im April 1917 in den Krieg ein?",
+            en: "Why did the USA enter the war in April 1917?",
+          }
+        options:
+          - text:
+              {
+                de: "Deutsche U-Boote versenkten auch amerikanische Schiffe, und ein deutsches Telegramm an Mexiko wurde bekannt.",
+                en: "German submarines also sank American ships, and a German telegram to Mexico became known.",
+              }
+            correct: true
+            info: { de: "Richtig, das brachte die Stimmung zum Kippen.", en: "Right, that tipped the mood." }
+          - text:
+              {
+                de: "Die USA wollten Russland nach der Revolution erobern.",
+                en: "The USA wanted to conquer Russia after the revolution.",
+              }
+            correct: false
+            info:
+              {
+                de: "Nein, es ging um den Krieg gegen das Deutsche Reich.",
+                en: "No, it was about the war against the German Empire.",
+              }
+          - text: { de: "Die USA waren Teil des Dreibunds.", en: "The USA was part of the Triple Alliance." }
+            correct: false
+            info: { de: "Nein, der Dreibund war europäisch.", en: "No, the Triple Alliance was European." }
+        explanation:
+          {
+            de: "Der U-Boot-Krieg und das Telegramm an Mexiko änderten die Haltung der USA.",
+            en: "The submarine war and the telegram to Mexico changed the attitude of the USA.",
+          }
+      - type: matching
+        id: kraefte-ideen
+        text: { de: "Ordne die Idee der Macht zu.", en: "Match the idea to the power." }
+        pairs:
+          - {
+              left: { de: "Freie Wahlen und Privateigentum", en: "Free elections and private property" },
+              right: { de: "USA", en: "USA" },
+            }
+          - {
+              left:
+                {
+                  de: "Eine Partei herrscht, Eigentum gehört dem Staat",
+                  en: "One party rules, property belongs to the state",
+                },
+              right: { de: "Sowjetrussland", en: "Soviet Russia" },
+            }
+        explanation:
+          {
+            de: "Die beiden Ideen standen später im Kalten Krieg gegeneinander.",
+            en: "The two ideas later stood against each other in the Cold War.",
+          }
+      - type: true-false
+        id: krieg-ende-1917
+        text:
+          {
+            de: "1917 war das Jahr, in dem der Erste Weltkrieg endete.",
+            en: "1917 was the year in which the First World War ended.",
+          }
+        answer: false
+        explanation:
+          {
+            de: "Der Krieg endete im November 1918 mit dem Waffenstillstand. 1917 ist ein Wendejahr, kein Endjahr.",
+            en: "The war ended in November 1918 with the armistice. 1917 is a turning-point year, not an end year.",
+          }
