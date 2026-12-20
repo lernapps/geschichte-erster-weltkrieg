@@ -115,6 +115,10 @@ blocks:
         source: "https://commons.wikimedia.org/wiki/File:Feldpostkarte_1._Weltkrieg,_Kamerad.jpg"
         author: "Verlag Karl Voegels, Berlin"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: "Auch in Deutschland warb man mit Plakaten für Geld: Ein Plakat von 1917 zeigt ein großes Schwert über einer Landschaft und ruft dazu auf, Kriegsanleihe zu zeichnen. Du findest es in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2004665880/)."
+          en: "In Germany, too, posters asked people for money: a poster of 1917 shows a large sword above a landscape and calls on people to subscribe to war bonds. You can find it in the [Library of Congress collection](https://www.loc.gov/pictures/item/2004665880/)."
       - type: definition
         term: { de: Heimatfront, en: Home front }
         explanation:

@@ -104,6 +104,10 @@ blocks:
         licence: gemeinfrei
       - type: text
         text:
+          de: "Im März 1917 zog eine riesige Menge mit Soldaten, Fahnen und einer Blaskapelle durch Petrograd, zur Trauerfeier für die Opfer der Februarrevolution. Ein Banner trägt die Aufschrift „Land und Freiheit“. Das Foto findest du in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2002697943/)."
+          en: "In March 1917 a huge crowd with soldiers, flags and a brass band marched through Petrograd for the funeral of the victims of the February Revolution. One banner reads “Land and Freedom”. You can find the photo in the [Library of Congress collection](https://www.loc.gov/pictures/item/2002697943/)."
+      - type: text
+        text:
           de: "Die **Bolschewiki** waren eine Partei, die sich auf Marx berief. Sie versprachen Frieden, Land für die Bauern und Brot für die Städte. Weil die Übergangsregierung den Krieg weiterführte, verlor sie Rückhalt. Nach der Machtübernahme entstand eine Regierung, die keine Opposition duldete."
           en: "The **Bolsheviks** were a party that appealed to Marx. They promised peace, land for the peasants and bread for the cities. Because the provisional government continued the war it lost support. After taking power they formed a government that tolerated no opposition."
       - type: definition
