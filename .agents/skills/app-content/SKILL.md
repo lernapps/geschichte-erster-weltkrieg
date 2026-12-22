@@ -20,21 +20,25 @@ Exercise ids are on each page (section `uebung`).
 
 ## Content structure
 
-Each content page: section `einstieg` (first page of a chapter starts with `ZeitstrahlAnzeige`, then a bold "Leitfrage"), material sections (source as `quote` plus `table` Quellenkärtchen, drawings as `figure`/`labelled-figure`, maps with `KarteAnzeige`), section `uebung` with 3-5 exercises. Definitions only once per app (glossary). Recap pages have text only.
+Each content page: section `einstieg` (first page of a chapter starts with `ZeitstrahlAnzeige`, then a bold "Leitfrage"), material sections (source as `quote` plus `table` Quellenkärtchen, drawings as `figure`/`labelled-figure`, maps with `KarteAnzeige`), section `uebung` with 3-6 exercises. Every page has a `scope` (tutor) and `src/app.yaml` has `scope.out`. The last page of each chapter area that ends a story with several groups (`julikrise`, `erinnerung`, `neuordnung`) has one open task with sample answer. Definitions only once per app (glossary). Recap pages have text only.
 
 ## Terminology
 
 "Dreibund", "Entente", "Anlass" and "Ursache" (not "Schuld" for causes), "Heimatfront", "Stellungskrieg". No grade level in texts. Addressed with "du" / "you". Violence factual, no graphic images.
 
+Language (epic Nachtrag 6): short clear sentences, say how statements connect and what moved each group; one idea per paragraph; a sentence with the question before every table, map and timeline; "Darstellung" only next to a source. Same names everywhere: "Deutschland" (not "Deutsches Reich"), "Österreich-Ungarn", "Großbritannien". No internal notes (such as "unchecked") in learner texts.
+
 ## Exercise patterns
 
-`matching` (camp, perspective, source/retelling), `ordering` without any number in the options (Julikrise, Russia 1917), `single-choice`/`multiple-choice` (cause, judgement with reasons), `true-false`, `number` (ultimatum 48 hours, army 100000). Judgement exercises accept an answer that names both views.
+`matching` (camp, perspective, source/retelling), `ordering` without any number in the options (Julikrise, Russia 1917), `single-choice`/`multiple-choice` (cause, judgement with reasons), `true-false`, `number` (ultimatum 48 hours, army 100000). The app does not shuffle choice options: vary the position of the correct one, including first. After rewriting exercises, check that question, options and feedback belong together. Judgement exercises accept an answer that names both views.
 
 ## Figures
 
-Historical images are originals (photos, painting, cartoon, poster, field post card) in `src/images/*.jpg`, delivered with `nachweis.yaml` (branch `vorgaben`, `bilder/geschichte-erster-weltkrieg/`), shown as `figure` with source, author, licence; they are captioned as source or retelling. Own SVGs only for schemas: `buendnisse-1914`, `kriegsbeginn-1914`, `schuetzengraben` (cross-section); no text in the SVGs, labels via `labelled-figure`. Missing originals (ration card, war memorial, no man's land, German poster, Petrograd) are described in text only. Maps: `src/data/europa-grundkarte.yaml` (copy from the G-02 template, Natural Earth) and `weltkrieg-gebiete.yaml`/`weltkrieg-orte.yaml`: areas built from today's country borders plus own cut lines (rough, marked as a drawing). Pattern 1 = Central Powers/losers, 2 = Entente/winners, 3 = neutral/other, 4 = new states, 5 = Soviet Russia. Components `ZeitstrahlAnzeige` and `KarteAnzeige` are copies from the epic's G-01/G-02 (origin in file head). Short bar name on the timeline (years only) because of the known overflow at the right edge.
+Historical images are originals (photos, painting, cartoon, poster, field post card) in `src/images/*.jpg`, delivered with `nachweis.yaml` (branch `vorgaben`, `bilder/geschichte-erster-weltkrieg/`), shown as `figure` with source, author, licence; they are captioned as source or retelling. Own SVGs only for schemas: `buendnisse-1914`, `kriegsbeginn-1914`, `schuetzengraben` (cross-section); no text in the SVGs, labels via `labelled-figure`. Missing originals (ration card, war memorial, no man's land, German poster, Petrograd) are described in text only. Maps: `src/data/europa-grundkarte.yaml` (copy from the G-02 template, Natural Earth) and `weltkrieg-gebiete.yaml`/`weltkrieg-orte.yaml`: areas built from today's country borders plus own cut lines (rough, marked as a drawing). Pattern 1 = Central Powers/losers, 2 = Entente/winners, 3 = neutral/other, 4 = new states, 5 = Soviet Russia. Components `ZeitstrahlAnzeige` and `KarteAnzeige` are copies from the epic's G-01/G-02 (origin in file head). The timeline takes `texte.ausschnitt`.
 
 ## Sources
+
+The wording of the Kaiser quote (August 1914) is the commonly handed-down one, not checked against an original.
 
 Letters of Karl, Anna and Louis are invented ("erfunden"), based on field post letters; they are retellings. Real words only from public-domain sources: Wilhelm II, speech from the throne 4 Aug 1914; Scheidemann 12 May 1919 (shortened). Facts: LeMO (DHM), bpb, Lernlandkarte. Unchecked: exact map borders, number of casualties (not given).
 
@@ -50,4 +54,4 @@ Letters of Karl, Anna and Louis are invented ("erfunden"), based on field post l
 - `matching`: the right-hand entries must be unique; use distinct answers, not repeated camp names.
 - `table`: header cells and row-header cells must not be empty and need `{ de, en }` maps.
 - `quote` and `figure` with `image` need `source`, `author` and `licence`; the image path is `images/<name>.svg`.
-- The timeline component's bar name must be short (years only), else it overflows at the right edge.
+- Never rewrite exercises with a regex script across files: it once mixed up options of different exercises.

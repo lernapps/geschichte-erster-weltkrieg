@@ -1,5 +1,10 @@
 title: { de: Das brauchst du hier, en: What you need here }
 recap: [geschichte/sozialismus-und-kommunismus, geschichte/was-ist-eine-revolution]
+scope:
+  de: |
+    Wiederholung: Marx und Engels forderten im Kommunistischen Manifest, dass Fabriken und Land allen gehören. Eine Revolution stürzt die bestehende Ordnung, oft schnell und mit Gewalt. Ursachen, Anlass und Folgen werden unterschieden.
+  en: |
+    Recap: in the Communist Manifesto Marx and Engels demanded that factories and land belong to everyone. A revolution overthrows the existing order, often quickly and with violence. Causes, trigger and results are told apart.
 blocks:
   - type: text
     text:

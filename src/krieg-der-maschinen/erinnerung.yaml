@@ -1,8 +1,9 @@
 title: { de: Erinnerung an den Ersten Weltkrieg, en: Remembering the First World War }
 description:
-  de: "Ein Kriegerdenkmal als Spur lesen: wie früher und heute an die Toten erinnert wird."
+  de: "Ein Kriegerdenkmal als Spur lesen: wie man früher an die Toten erinnerte und wie man es heute tut."
   en: "Reading a war memorial as a trace: how the dead were and are remembered."
 competencies: [erinnerung-an-den-ersten-weltkrieg]
+scope: "Die Seite erklärt, wie an den Ersten Weltkrieg erinnert wird. In vielen Orten in Deutschland, Frankreich und Großbritannien stehen Denkmäler mit Namen von Toten. Familien hatten Angehörige verloren, die oft weit weg begraben waren, und wollten einen Ort zum Trauern; viele wollten dem Tod auch einen Sinn geben. Ein Denkmal ist eine Spur: Es zeigt, wie seine Erbauer erinnern wollten, nicht wie alle dachten. In den 1920er Jahren stand oft „Den Helden“ darauf (Tod als Opfer für das Vaterland). Nach dem Zweiten Weltkrieg wurden Inschriften vielerorts ergänzt oder ersetzt, weil viele nun vor Krieg warnen wollten („Mahnung zum Frieden“, „Den Opfern von Krieg und Gewalt“). Der Volkstrauertag im November und der 11. November (Waffenstillstand 1918) sind Gedenktage. Beim Vergleichen helfen Inschrift, Baujahr und die Frage, an wen erinnert wird. Die offene Aufgabe fasst die Lage von Soldaten und Familien und ihre Gründe zum Durchhalten und zum Streiken zusammen."
 blocks:
   - type: section
     id: einstieg
@@ -13,17 +14,29 @@ blocks:
           de: |
             **Leitfrage: Wie erinnern wir uns heute an den Krieg?**
 
-            Fast jeder Ort in Deutschland, Frankreich und Großbritannien hat ein Denkmal für die Toten des Ersten Weltkriegs. Meist stehen Namen darauf. Ein Denkmal ist eine **Spur**: Es zeigt nicht nur den Krieg, sondern auch, wie Menschen danach an ihn erinnern wollten. Suche in deinem Ort oder auf dem Friedhof ein solches Denkmal und lies die Inschrift.
+            In fast jedem Ort in Deutschland, Frankreich und Großbritannien steht ein **Denkmal** für die Toten des Ersten Weltkriegs, oft mit ihren Namen. Die Familien hatten Söhne, Väter und Brüder verloren. Viele Tote lagen weit weg begraben. Deshalb wollten die Menschen zu Hause einen Ort zum Trauern haben.
+
+            Ein Denkmal ist eine **Spur**: Es erinnert an den Krieg und zeigt zugleich, wie die Menschen danach an ihn erinnern wollten. Suche in deinem Ort oder auf dem Friedhof ein solches Denkmal und lies die **Inschrift**, also den Text darauf.
           en: |
             **Key question: How do we remember the war today?**
 
-            Almost every village in Germany, France and Britain has a memorial to the dead of the First World War. Usually names are on it. A monument is a **trace**: it shows not only the war but also how people afterwards wanted to remember it. Look for such a monument in your village or at the cemetery and read its inscription.
+            Almost every village in Germany, France and Britain has a **monument** to the dead of the First World War, often with their names. Families had lost sons, fathers and brothers. Many of the dead were buried far away. So people at home wanted a place to mourn.
+
+            A monument is a **trace**: it recalls the war and also shows how people afterwards wanted to remember it. Look for such a monument in your village or at the cemetery and read its **inscription**, that is, the words on it.
       - type: text
         text:
           de: |
-            In den 1920er Jahren schrieb man oft „Den Helden“ auf solche Steine. Das sagte: Der Tod war ein Opfer für das Vaterland. Nach dem Zweiten Weltkrieg ergänzte oder ersetzte man vielerorts die Inschrift. Heute steht oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“ dort. Jedes Jahr im November gibt es den **Volkstrauertag**, an dem man der Toten gedenkt. In Frankreich und Großbritannien ist der 11. November ein Gedenktag, weil an diesem Tag 1918 die Waffen schwiegen.
+            **Was steht auf den Steinen?** In den 1920er Jahren schrieb man oft „Den Helden“ darauf. Damit sagte man: Die Soldaten haben ihr Leben für das Vaterland geopfert. Viele wollten so glauben, dass der Tod einen Sinn hatte.
+
+            **Ein neuer Blick.** Von 1939 bis 1945 folgte der Zweite Weltkrieg. Danach wollten viele vor Krieg warnen. Deshalb ergänzte oder ersetzte man vielerorts die Inschrift. Heute steht dort oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“.
+
+            **Gedenktage.** In Deutschland denkt man jedes Jahr im November am **Volkstrauertag** an die Toten. In Frankreich und Großbritannien ist der 11. November ein Gedenktag, weil an diesem Tag 1918 die Waffen schwiegen.
           en: |
-            In the 1920s people often wrote “To the heroes” on such stones. That said: the death was a sacrifice for the fatherland. After the Second World War many places added to or replaced the inscription. Today it often says “A warning for peace” or “To the victims of war and violence”. Every year in November there is the **People's Day of Mourning** (Volkstrauertag), when people remember the dead. In France and Britain 11 November is a day of remembrance because on that day in 1918 the guns fell silent.
+            **What is written on the stones?** In the 1920s people often wrote “To the heroes” on them. In this way they said: the soldiers gave their lives for the fatherland. Many wanted to believe that the death had a meaning.
+
+            **A new view.** The Second World War followed from 1939 to 1945. Afterwards many people wanted to warn against war. So in many places the inscription was added to or replaced. Today it often says “A warning for peace” or “To the victims of war and violence”.
+
+            **Days of remembrance.** In Germany people remember the dead every November on the **People's Day of Mourning** (Volkstrauertag). In France and Britain 11 November is a day of remembrance, because on that day in 1918 the guns fell silent.
       - type: definition
         term: { de: Denkmal, en: Monument }
         explanation:
@@ -44,7 +57,11 @@ blocks:
     blocks:
       - type: matching
         id: inschrift-haltung
-        text: { de: "Welche Haltung zeigt die Inschrift?", en: "Which attitude does the inscription show?" }
+        text:
+          {
+            de: "Die Inschriften stehen auf Denkmälern für Kriegstote. Was wollen sie sagen?",
+            en: "These inscriptions are on monuments to the war dead. What do they want to say?",
+          }
         pairs:
           - {
               left: { de: "„Den Helden unserer Gemeinde“", en: "“To the heroes of our parish”" },
@@ -64,8 +81,8 @@ blocks:
             }
         explanation:
           {
-            de: "Dieselbe Art von Denkmal kann sehr Verschiedenes sagen. Die Inschrift verrät, wie die Zeit auf den Krieg blickte.",
-            en: "The same kind of monument can say very different things. The inscription shows how the time looked at the war.",
+            de: "Denkmäler können sehr Verschiedenes sagen. Die Inschrift verrät, wie die Menschen damals auf den Krieg blickten.",
+            en: "Monuments can say very different things. The inscription shows how people at that time looked at the war.",
           }
       - type: single-choice
         id: denkmal-spur
@@ -74,33 +91,33 @@ blocks:
           en: A monument from 1925 says “To the heroes of our parish”. What can be concluded from it?
         options:
           - text:
-              de: Man wollte die Toten damals als Opfer für das Vaterland ehren.
-              en: People at the time wanted to honour the dead as a sacrifice for the fatherland.
+              de: Alle Menschen im Ort dachten 1925 genau dasselbe über den Krieg.
+              en: All the people in the village thought exactly the same about the war.
+            correct: false
+            info:
+              de: Ein Denkmal zeigt die Haltung derer, die es bauten, nicht die aller.
+              en: A monument shows the attitude of those who built it, not of everyone.
+          - text:
+              de: Der Ort war im Krieg besonders erfolgreich und gehörte zu den Siegern.
+              en: The village had been especially successful and belonged to the winners.
+            correct: false
+            info:
+              de: Die Inschrift ehrt die Toten, sie sagt nichts über einen Sieg.
+              en: The inscription honours the dead and says nothing about a victory.
+          - text:
+              de: Die Gemeinde wollte davor warnen, jemals wieder einen Krieg zu führen.
+              en: The parish wanted to warn people never to wage a war ever again.
+            correct: false
+            info:
+              de: Dazu würde eher „Mahnung zum Frieden“ passen.
+              en: “A warning for peace” would fit that better.
+          - text:
+              de: Die Erbauer wollten die Toten als Menschen ehren, die sich für ihr Land opferten.
+              en: The builders wanted to honour the dead as people who gave their lives for their country.
             correct: true
             info:
-              de: "Richtig: Die Inschrift zeigt die Haltung der Zeit."
-              en: "Right: the inscription shows the attitude of the time."
-          - text:
-              de: Alle Menschen im Ort dachten 1925 genauso über den Krieg.
-              en: All people in the village thought the same about the war in 1925.
-            correct: false
-            info:
-              de: Ein Denkmal zeigt die Haltung derer, die es bauten, nicht aller.
-              en: A monument shows the attitude of those who built it, not of all.
-          - text:
-              de: Der Ort war im Krieg besonders erfolgreich und hatte gesiegt.
-              en: The village had been especially successful in the war and had won.
-            correct: false
-            info:
-              de: Ein Denkmal sagt nichts über Siege.
-              en: A monument says nothing about victories.
-          - text:
-              de: Die Gemeinde wollte, dass nie wieder ein Krieg geführt wird.
-              en: The parish wanted war never to be waged again.
-            correct: false
-            info:
-              de: Das wäre eher „Mahnung zum Frieden“.
-              en: That would rather be “A warning for peace”.
+              de: "Richtig: Die Inschrift zeigt die Haltung der Erbauer."
+              en: "Right: the inscription shows the attitude of the builders."
         explanation:
           de: "Ein Denkmal ist eine Spur: Es zeigt, wie die Erbauer erinnern wollten."
           en: "A monument is a trace: it shows how its builders wanted to remember."
@@ -117,40 +134,71 @@ blocks:
             de: "An diesem Tag trat 1918 der Waffenstillstand in Kraft. In Deutschland ist der Volkstrauertag im November.",
             en: "On this day in 1918 the armistice took effect. In Germany the People's Day of Mourning is in November.",
           }
-      - type: single-choice
+      - type: multiple-choice
         id: heute-suchen
         text:
-          de: Du vergleichst zwei Denkmäler in deinem Ort, eins von 1925 und eins von 1990. Woran erkennst du, wie sich das Erinnern verändert hat? Wähle alles, was hilft.
-          en: You compare two monuments in your village, one from 1925 and one from 1990. How can you tell how remembering has changed? Choose everything that helps.
+          de: Du vergleichst zwei Kriegerdenkmäler, eins von 1925 und eins von 1990. Woran erkennst du, wie sich das Erinnern verändert hat? Wähle alles, was hilft.
+          en: You compare two war monuments, one from 1925 and one from 1990. How can you tell how remembering has changed? Choose everything that helps.
         options:
           - text:
-              de: Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten.
-              en: Lenin used a situation that war, hunger and discontent had already prepared.
+              de: An den Inschriften und daran, was sie über den Tod im Krieg sagen.
+              en: From the inscriptions and what they say about death in war.
             correct: true
             info:
-              de: "Richtig: Ursachen und Anlass unterscheiden."
-              en: "Right: tell causes and trigger apart."
+              de: Ja, die Inschrift zeigt die Haltung der Erbauer.
+              en: Yes, the inscription shows the attitude of the builders.
           - text:
-              de: Die Revolution kam nur, weil der Zar zu schwach regierte und keine Armee mehr hatte.
-              en: The revolution only came because the Tsar ruled too weakly and no longer had an army.
+              de: An den Steinen und daran, wie hart und wie teuer sie jeweils sind.
+              en: From the stones and how hard and how expensive each of them is.
             correct: false
             info:
-              de: Die Armee kämpfte, aber Soldaten verweigerten Befehle.
-              en: The army fought, but soldiers refused orders.
+              de: Der Stein sagt wenig darüber, wie man erinnern wollte.
+              en: The stone says little about how people wanted to remember.
           - text:
-              de: Die Revolution kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten.
-              en: The revolution came because neighbouring states had conquered Russia with money and weapons.
-            correct: false
+              de: Daran, an wen sie erinnern, etwa nur an Soldaten oder an alle Opfer.
+              en: From whom they remember, for example only soldiers or all victims.
+            correct: true
             info:
-              de: Das trifft nicht zu.
-              en: That is not true.
+              de: Ja, das zeigt, wessen Leid man sehen wollte.
+              en: Yes, that shows whose suffering people wanted to see.
           - text:
-              de: Die Revolution kam, weil Russland den Krieg gewonnen hatte und das Volk mehr Rechte wollte.
-              en: The revolution came because Russia had won the war and the people wanted more rights.
-            correct: false
+              de: An den Baujahren und daran, was die Menschen davor erlebt hatten.
+              en: From the years they were built and what people had lived through before.
+            correct: true
             info:
-              de: Russland erlitt Niederlagen.
-              en: Russia suffered defeats.
+              de: Ja, der Zweite Weltkrieg veränderte den Blick vieler Menschen.
+              en: Yes, the Second World War changed how many people saw things.
         explanation:
-          de: Krieg und Hunger waren Ursachen, die Streiks in Petrograd der Anlass.
-          en: War and hunger were causes, the strikes in Petrograd the trigger.
+          de: Inschrift, Baujahr und die Frage, an wen erinnert wird, machen aus dem Stein eine Quelle.
+          en: The inscription, the year and the question of who is remembered turn the stone into a source.
+      - type: open-task
+        id: lage-und-gruende
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage der Soldaten an der Front und der Familien zu Hause im Ersten Weltkrieg war und was die Menschen dazu brachte, lange durchzuhalten und später oft zu streiken.
+          en: Describe in your own words what the situation of the soldiers at the front and of the families at home was like in the First World War, and what made people keep going for a long time and later often go on strike.
+        points:
+          - text:
+              de: Ich beschreibe die Lage der Soldaten, zum Beispiel Gräben, Nässe und ständige Lebensgefahr.
+              en: I describe the soldiers' situation, for example trenches, wet and constant danger to life.
+            source: /krieg-der-maschinen/stellungskrieg/#graben
+          - text:
+              de: Ich nenne Gründe, warum die Soldaten blieben, etwa Befehle und Strafen, ihr Land oder ihre Kameraden.
+              en: I give reasons why the soldiers stayed, such as orders and punishment, their country or their comrades.
+            source: /krieg-der-maschinen/stellungskrieg/#graben
+          - text:
+              de: Ich beschreibe die Lage zu Hause, zum Beispiel Hunger und neue Arbeit für Frauen.
+              en: I describe the situation at home, for example hunger and new work for women.
+            source: /krieg-der-maschinen/heimatfront/#heimat
+          - text:
+              de: Ich erkläre, warum die Menschen zu Hause weitermachten und warum viele später streikten.
+              en: I explain why people at home carried on and why many later went on strike.
+            source: /krieg-der-maschinen/heimatfront/#heimat
+        solution:
+          de: |
+            An der Westfront lagen die Soldaten in nassen, schlammigen Gräben. Sie waren ständig in Lebensgefahr, und die Front bewegte sich kaum. Trotzdem blieben sie, weil sie Befehle befolgen mussten und Flucht hart bestraft wurde. Viele glaubten auch, dass sie ihr Land verteidigen, und wollten ihre Kameraden nicht im Stich lassen.
+
+            Zu Hause herrschte Hunger, weil britische Schiffe die Seewege sperrten und auf den Feldern Männer und Dünger fehlten. Viele Frauen übernahmen die Arbeit der Männer, weil die Familien Geld und die Soldaten Waffen brauchten. Viele hielten durch, weil sie an ihre Angehörigen an der Front dachten und glaubten, ihr Land müsse sich verteidigen. Als der Krieg immer länger dauerte, wuchsen Hunger und Erschöpfung. Deshalb streikten viele: Sie wollten genug zu essen und Frieden.
+          en: |
+            On the Western Front the soldiers lay in wet, muddy trenches. Their lives were constantly in danger, and the front hardly moved. Still they stayed, because they had to obey orders and running away was harshly punished. Many also believed they were defending their country and did not want to let their comrades down.
+
+            At home there was hunger, because British ships closed the sea routes and the fields lacked men and fertiliser. Many women took over the men's work, because families needed money and soldiers needed weapons. Many kept going because they thought of their relatives at the front and believed their country had to defend itself. As the war went on and on, hunger and exhaustion grew. So many went on strike: they wanted enough to eat and peace.

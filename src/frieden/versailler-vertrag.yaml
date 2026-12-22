@@ -3,6 +3,11 @@ description:
   de: "Was im Vertrag von 1919 stand und warum viele Deutsche ihn ablehnten, aus deutscher und französischer Sicht."
   en: "What the treaty of 1919 said and why many Germans rejected it, from German and French views."
 competencies: [versailler-vertrag]
+scope:
+  de: |
+    Die Seite erklärt den Versailler Vertrag. Waffenstillstand am 11. November 1918; Deutschland durfte nicht mitverhandeln und unterschrieb am 28. Juni 1919 unter Druck. Bestimmungen: Gebiete abgetreten (Elsass-Lothringen, Teile von Posen und Westpreußen, Nordschleswig, Eupen-Malmedy; Danzig und Saargebiet unter den Völkerbund; Kolonien verloren), Heer höchstens 100 000 Soldaten ohne Panzer, Flugzeuge und Wehrpflicht, Reparationen, Artikel 231. Deutsche Sicht: Diktat, ungerecht, viele glaubten, Deutschland habe sich nur verteidigt. Französische Sicht: zerstörter Norden, Ersatz und Sicherheit vor einem neuen Angriff. Ob zu hart oder zu mild, wird bis heute verschieden beurteilt. Der Brief von Louis ist erfunden.
+  en: |
+    The page explains the Treaty of Versailles. Armistice on 11 November 1918; Germany was not allowed to negotiate and signed under pressure on 28 June 1919. Terms: territory given up (Alsace-Lorraine, parts of Posen and West Prussia, North Schleswig, Eupen-Malmedy; Danzig and the Saar under the League of Nations; colonies lost), army of at most 100,000 soldiers without tanks, aircraft or conscription, reparations, Article 231. German view: a dictate, unfair, many believed Germany had only defended itself. French view: the north destroyed, payment and security against another attack. Whether it was too harsh or too mild is still judged differently. Louis's letter is invented.
 blocks:
   - type: section
     id: einstieg
@@ -13,11 +18,19 @@ blocks:
           de: |
             **Leitfrage: War der Frieden von 1919 gerecht?**
 
-            Am 11. November 1918 schwiegen die Waffen: Das Deutsche Reich unterschrieb einen Waffenstillstand. Danach verhandelten die Sieger in Paris über den Frieden. Das Deutsche Reich durfte nicht mitverhandeln, nur schriftliche Einwände schicken. Am 28. Juni 1919 musste es im Schloss von Versailles den **Versailler Vertrag** unterschreiben.
+            Deutschland und seine Verbündeten konnten den Krieg nicht mehr gewinnen. Deshalb unterschrieb Deutschland am 11. November 1918 einen **Waffenstillstand**: Die Kämpfe hörten auf.
+
+            Danach berieten die Sieger in Paris über den Frieden. Deutschland durfte nicht mitverhandeln, sondern nur schriftlich Einwände schicken. Am 28. Juni 1919 unterschrieb es im Schloss von Versailles den **Versailler Vertrag**. Es tat das unter Druck, weil die Sieger sonst weitergekämpft hätten.
           en: |
             **Key question: Was the peace of 1919 fair?**
 
-            On 11 November 1918 the guns fell silent: the German Empire signed an armistice. Afterwards the victors negotiated the peace in Paris. The German Empire was not allowed to take part, only to send written objections. On 28 June 1919 it had to sign the **Treaty of Versailles** in the palace of Versailles.
+            Germany and its allies could no longer win the war. That is why Germany signed an **armistice** on 11 November 1918: the fighting stopped.
+
+            Afterwards the victors discussed the peace in Paris. Germany was not allowed to negotiate, only to send written objections. On 28 June 1919 it signed the **Treaty of Versailles** in the palace of Versailles. It did so under pressure, because otherwise the victors would have gone on fighting.
+      - type: text
+        text:
+          de: "Was musste Deutschland laut dem Vertrag abgeben, leisten und anerkennen? Die Tabelle zeigt die wichtigsten Bestimmungen. Reparationen sind Zahlungen für Kriegsschäden. Wehrpflicht heißt, dass Männer Soldat werden müssen. Der Völkerbund war ein neuer Bund von Staaten."
+          en: "What did Germany have to give up, pay and accept under the treaty? The table shows the main terms. Reparations are payments for war damage. Conscription means that men have to become soldiers. The League of Nations was a new association of states."
       - type: table
         caption: { de: "Die wichtigsten Bestimmungen", en: "The main terms" }
         header: [{ de: Bestimmung, en: Term }, { de: Inhalt, en: Content }]
@@ -39,15 +52,15 @@ blocks:
           - [
               { de: Geld, en: Money },
               {
-                de: "Reparationen: Das Reich muss die Schäden der Sieger bezahlen. Die Höhe wurde später festgelegt.",
-                en: "Reparations: the Reich must pay for the victors' damage. The amount was set later.",
+                de: "Reparationen: Deutschland muss für die Schäden der Sieger bezahlen. Wie viel, wurde später festgelegt.",
+                en: "Reparations: Germany must pay for the victors' damage. How much was decided later.",
               },
             ]
           - [
               { de: Schuld, en: Guilt },
               {
-                de: "Artikel 231: Das Deutsche Reich und seine Verbündeten tragen die Verantwortung für alle Schäden des Krieges.",
-                en: "Article 231: the German Empire and its allies bear responsibility for all damage caused by the war.",
+                de: "Artikel 231: Deutschland und seine Verbündeten tragen die Verantwortung für alle Schäden des Krieges.",
+                en: "Article 231: Germany and its allies bear responsibility for all damage caused by the war.",
               },
             ]
       - type: figure
@@ -59,8 +72,8 @@ blocks:
           }
         caption:
           {
-            de: "Gemälde von William Orpen: Die Unterzeichnung des Friedens im Spiegelsaal von Versailles am 28. Juni 1919. Ein Gemälde ist eine Darstellung des Malers, kein Foto.",
-            en: "Painting by William Orpen: The signing of the peace in the Hall of Mirrors at Versailles on 28 June 1919. A painting is the painter's picture, not a photograph.",
+            de: "Gemälde von William Orpen: Die Unterzeichnung des Friedens im Spiegelsaal von Versailles am 28. Juni 1919. Es ist kein Foto: Der Maler entschied selbst, was man sieht und wie es wirkt.",
+            en: "Painting by William Orpen: The signing of the peace in the Hall of Mirrors at Versailles on 28 June 1919. It is not a photograph: the painter decided what you see and how it looks.",
           }
         source: "https://commons.wikimedia.org/wiki/File:William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg"
         author: "William Orpen"
@@ -69,6 +82,10 @@ blocks:
     id: sichten
     title: { de: Zwei Sichten, en: Two views }
     blocks:
+      - type: text
+        text:
+          de: "**Die deutsche Sicht:** Wie klang die Ablehnung in Deutschland? Philipp Scheidemann führte damals die Regierung. Er wollte den Vertrag nicht unterschreiben, weil er ihn für unerträglich hielt. Er verglich ihn mit Fesseln."
+          en: "**The German view:** What did rejection sound like in Germany? Philipp Scheidemann was head of the government at the time. He did not want to sign the treaty because he thought it unbearable. He compared it to chains."
       - type: quote
         text:
           de: "Welche Hand müßte nicht verdorren, die sich und uns in diese Fesseln legt?"
@@ -79,10 +96,14 @@ blocks:
           year: 1919
         source: { de: "Rede am 12. Mai 1919 in Berlin, gekürzt", en: "Speech on 12 May 1919 in Berlin, shortened" }
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "**Die französische Sicht:** Warum wollten viele Franzosen harte Bedingungen? Der folgende Brief ist erfunden. Er zeigt, wie ein französischer Soldat denken konnte."
+          en: "**The French view:** Why did many French people want harsh terms? The following letter is invented. It shows how a French soldier might have thought."
       - type: quote
         text:
-          de: "Lieber Bruder, bei uns im Norden sind die Dörfer zerstört, und die Felder sind voller Granaten. Wir wollen nie wieder, dass die Deutschen uns angreifen. Wer soll das alles bezahlen? Wir sagen: die, die den Krieg begonnen haben. Louis"
-          en: "Dear brother, in our north the villages are destroyed and the fields are full of shells. We never want the Germans to attack us again. Who is to pay for all of this? We say: those who started the war. Louis"
+          de: "Lieber Bruder, bei uns im Norden sind die Dörfer zerstört, und auf den Feldern liegen überall Granaten. Die Deutschen sollen uns nie wieder angreifen können. Und wer soll das alles bezahlen? Wir sagen: die, die den Krieg begonnen haben. Louis"
+          en: "Dear brother, in our north the villages are destroyed and there are shells all over the fields. The Germans must never be able to attack us again. And who is to pay for all of this? We say: those who started the war. Louis"
         origin:
           author: { de: "Louis (erfunden, nach Stimmen der Zeit)", en: "Louis (invented, based on voices of the time)" }
           work: { de: "Brief (aus dem Französischen übertragen)", en: "Letter (translated from the French)" }
@@ -108,9 +129,17 @@ blocks:
       - type: text
         text:
           de: |
-            Viele Deutsche nannten den Vertrag ein **Diktat**, weil sie nicht mitverhandeln durften. Sie fanden den Schuldartikel ungerecht. In Frankreich waren im Norden Städte und Dörfer zerstört. Viele Franzosen wollten Sicherheit und Ersatz für die Schäden. Beide Sichten gab es. Ob der Vertrag zu hart oder zu mild war, beurteilen Historiker bis heute verschieden.
+            **Warum lehnten viele Deutsche den Vertrag ab?** Sie nannten ihn ein **Diktat**, weil sie nicht mitverhandeln durften. Den Schuldartikel 231 fanden sie ungerecht, denn viele glaubten, Deutschland habe sich nur verteidigt. Außerdem belasteten sie die verlorenen Gebiete und die Zahlungen.
+
+            **Warum wollten viele Franzosen so harte Bedingungen?** Im Norden Frankreichs waren Städte und Dörfer zerstört. Deshalb wollten sie Ersatz für die Schäden. Sie fürchteten auch einen neuen Angriff und wollten Deutschland deshalb schwächen.
+
+            **War der Vertrag gerecht?** Die Antwort hing davon ab, wen man fragte. Ob er zu hart oder zu mild war, beurteilen Historikerinnen und Historiker bis heute verschieden.
           en: |
-            Many Germans called the treaty a **dictate** because they had not been allowed to negotiate. They found the guilt article unfair. In France cities and villages in the north were destroyed. Many French people wanted security and payment for the damage. Both views existed. Whether the treaty was too harsh or too mild, historians still judge differently.
+            **Why did many Germans reject the treaty?** They called it a **dictate** because they had not been allowed to negotiate. They found the guilt clause, Article 231, unfair, because many believed Germany had only defended itself. The lost territory and the payments also weighed on them.
+
+            **Why did many French people want such harsh terms?** In the north of France towns and villages were destroyed. So they wanted payment for the damage. They also feared another attack and therefore wanted to weaken Germany.
+
+            **Was the treaty fair?** The answer depended on whom you asked. Historians still disagree about whether it was too harsh or too mild.
       - type: definition
         term: { de: Reparationen, en: Reparations }
         explanation:
@@ -132,97 +161,97 @@ blocks:
       - type: multiple-choice
         id: bestimmungen
         text:
-          de: Ein deutscher Politiker liest 1919 den Vertrag. Was stand dort? Wähle alles, was stimmt.
-          en: A German politician reads the treaty in 1919. What did it say? Choose everything that is true.
+          de: Ein deutscher Politiker liest 1919 den Versailler Vertrag. Was steht darin? Wähle alles, was stimmt.
+          en: A German politician reads the Treaty of Versailles in 1919. What does it say? Choose everything that is true.
         options:
           - text:
-              de: Das Reich verliert Elsass-Lothringen und seine Kolonien.
-              en: The Reich loses Alsace-Lorraine and its colonies.
-            correct: true
-            info:
-              de: Ja, auch Gebiete im Osten gingen an Polen.
-              en: Yes, areas in the east also went to Poland.
-          - text:
-              de: Das Heer wird auf wenige Soldaten begrenzt, ohne Panzer und Flugzeuge.
-              en: The army is limited to a few soldiers, without tanks and aircraft.
-            correct: true
-            info:
-              de: Ja, das Reich sollte keinen Angriff mehr führen können.
-              en: Yes, the Reich was no longer to be able to attack.
-          - text:
-              de: Das Reich zahlt Reparationen und trägt laut Artikel 231 die Verantwortung für die Schäden.
-              en: The Reich pays reparations and, under Article 231, bears responsibility for the damage.
-            correct: true
-            info:
-              de: Ja, das empfanden viele als besonders ungerecht.
-              en: Yes, many found this especially unfair.
-          - text:
-              de: Das Reich bleibt in den Grenzen von 1914, muss aber Reparationen zahlen.
-              en: The Reich stays within the borders of 1914 but must pay reparations.
+              de: "Deutschland behält die Grenzen von 1914, muss aber Reparationen zahlen."
+              en: "Germany keeps the borders of 1914 but must pay reparations."
             correct: false
             info:
-              de: Es verlor Gebiete.
-              en: It lost territory.
+              de: "Deutschland verlor Gebiete."
+              en: "Germany lost territory."
+          - text:
+              de: "Deutschland verliert Elsass-Lothringen und alle seine Kolonien."
+              en: "Germany loses Alsace-Lorraine and all its colonies."
+            correct: true
+            info:
+              de: "Ja, und im Osten gingen Gebiete an Polen."
+              en: "Yes, and in the east areas went to Poland."
+          - text:
+              de: "Das Heer wird stark verkleinert und darf keine Panzer und Flugzeuge haben."
+              en: "The army is made much smaller and may not have tanks or aircraft."
+            correct: true
+            info:
+              de: "Ja, Deutschland sollte nicht mehr angreifen können."
+              en: "Yes, Germany was no longer to be able to attack."
+          - text:
+              de: "Deutschland zahlt Reparationen und trägt Verantwortung für die Schäden."
+              en: "Germany pays reparations and bears responsibility for the damage."
+            correct: true
+            info:
+              de: "Ja, den Schuldartikel empfanden viele als besonders ungerecht."
+              en: "Yes, many found the guilt clause especially unfair."
         explanation:
-          de: Gebiete, Heer, Geld und Schuld waren die vier großen Punkte.
-          en: Territory, army, money and guilt were the four big points.
+          de: Der Vertrag regelte vor allem vier Dinge, nämlich Gebiete, Heer, Geld und Verantwortung.
+          en: The treaty settled four main things, namely territory, army, money and responsibility.
       - type: number
         id: heer-grenze
         text:
           {
-            de: "Wie viele Soldaten durfte das deutsche Heer nach dem Vertrag höchstens haben?",
-            en: "At most how many soldiers could the German army have under the treaty?",
+            de: "Wie viele Soldaten durfte das deutsche Heer nach dem Versailler Vertrag höchstens haben?",
+            en: "At most how many soldiers could the German army have under the Treaty of Versailles?",
           }
         answer: 100000
         tolerance: 0
         unit: { de: Soldaten, en: soldiers }
         explanation:
           {
-            de: "Erlaubt waren 100 000 Soldaten, ohne Panzer und Flugzeuge. Vor dem Krieg waren es viele mehr.",
-            en: "100,000 soldiers were allowed, without tanks and aircraft. Before the war there were many more.",
+            de: "Erlaubt waren nur 100 000 Soldaten, ohne Panzer und Flugzeuge, weil Deutschland niemanden mehr angreifen können sollte.",
+            en: "Only 100,000 soldiers were allowed, without tanks and aircraft, because Germany was no longer to be able to attack anyone.",
           }
       - type: single-choice
         id: warum-ablehnung
         text:
-          de: Warum lehnten viele Deutsche den Vertrag ab?
-          en: Why did many Germans reject the treaty?
+          de: Warum lehnten viele Deutsche den Versailler Vertrag ab?
+          en: Why did many Germans reject the Treaty of Versailles?
         options:
           - text:
-              de: Sie durften nur schriftlich Einwände schicken und sahen im Schuldartikel eine Ungerechtigkeit.
-              en: They could only send written objections and saw the guilt article as unjust.
+              de: "Sie wollten vor allem die Kolonien behalten, weil dort die meisten Deutschen lebten."
+              en: "Above all they wanted to keep the colonies because most Germans lived there."
+            correct: false
+            info:
+              de: "Die meisten Deutschen lebten nicht in den Kolonien."
+              en: "Most Germans did not live in the colonies."
+          - text:
+              de: "Sie glaubten, der Vertrag verbiete Deutschland künftig jede Industrie."
+              en: "They believed the treaty banned Germany from having any industry in future."
+            correct: false
+            info:
+              de: "Ein Verbot der Industrie stand nicht im Vertrag."
+              en: "The treaty did not ban industry."
+          - text:
+              de: "Sie durften nicht mitverhandeln und sollten die Verantwortung für die Schäden tragen."
+              en: "They were not allowed to negotiate and were to bear responsibility for the damage."
             correct: true
             info:
-              de: Richtig, das nannten sie „Diktat“.
-              en: Right, they called it a “dictate”.
+              de: "Richtig: Deshalb sprachen viele von einem Diktat."
+              en: "Right: that is why many called it a dictate."
           - text:
-              de: Sie wollten die Kolonien behalten, obwohl diese seit Jahren verloren waren.
-              en: They wanted to keep the colonies although these had long been lost.
+              de: "Sie hielten ihn für zu mild, weil Frankreich kaum Ersatz für Schäden bekam."
+              en: "They thought it too mild because France got hardly any payment for damage."
             correct: false
             info:
-              de: Die Kolonien waren ein Teil, aber nicht der Hauptgrund.
-              en: The colonies were one part, but not the main reason.
-          - text:
-              de: Sie glaubten, der Vertrag verlange, dass Deutschland keine Industrie mehr hat.
-              en: They believed the treaty demanded that Germany have no industry any more.
-            correct: false
-            info:
-              de: Die Industrie blieb.
-              en: The industry remained.
-          - text:
-              de: Sie hielten den Vertrag für zu mild, weil Frankreich weniger zahlen musste.
-              en: They thought the treaty too mild because France had to pay less.
-            correct: false
-            info:
-              de: Sie empfanden ihn als zu hart.
-              en: They felt it was too harsh.
+              de: "Die meisten Deutschen fanden den Vertrag zu hart, und Frankreich sollte Ersatz bekommen."
+              en: "Most Germans found the treaty too harsh, and France was to receive payment."
         explanation:
-          de: Die Ablehnung kam aus dem Gefühl der Ungerechtigkeit und aus der Last durch Gebietsverlust und Zahlungen.
-          en: The rejection came from a feeling of injustice and from the burden of lost land and payments.
+          de: Viele fühlten sich ungerecht behandelt. Dazu kam die Last durch verlorene Gebiete und Zahlungen.
+          en: Many felt they had been treated unfairly. On top of that came the burden of lost land and payments.
       - type: matching
         id: sicht-aussage
         text:
-          de: Welche Sicht gehört zu welcher Aussage?
-          en: Which view belongs to which statement?
+          de: 1919 wird über den Versailler Vertrag gestritten. Aus welcher Sicht spricht jemand? Ordne zu.
+          en: In 1919 people argue about the Treaty of Versailles. From whose view is each person speaking? Match them.
         pairs:
           - left:
               de: „Wir durften nicht mitverhandeln, das ist ein Diktat.“
@@ -240,47 +269,39 @@ blocks:
           - de: britische Sicht
             en: British view
         explanation:
-          de: "Gerecht oder nicht: Das hing davon ab, aus wessen Sicht man schaute."
-          en: "Fair or not: that depended on whose view you took."
+          de: "Wer verhandeln wollte und nicht durfte, war Deutschland. Die zerstörten Dörfer lagen in Frankreich."
+          en: "It was Germany that was not allowed to negotiate. The destroyed villages were in France."
       - type: single-choice
         id: urteil
         text:
           {
-            de: "Dein Urteil: War der Frieden von 1919 gerecht? Welche Antwort begründet am besten?",
-            en: "Your judgement: Was the peace of 1919 fair? Which answer gives the best reason?",
+            de: "War der Versailler Vertrag gerecht? Welches Urteil ist am besten begründet?",
+            en: "Was the Treaty of Versailles fair? Which judgement is best supported?",
           }
         options:
           - text:
-              {
-                de: "Frankreich wollte Sicherheit und Ersatz, Deutschland sah sich ungerecht behandelt.",
-                en: "France wanted security and compensation, Germany felt treated unjustly.",
-              }
+              de: "Er war gerecht, denn wer einen Krieg verliert, darf über den Frieden nie mitreden."
+              en: "It was fair, because whoever loses a war never gets a say in the peace."
+            correct: false
+            info:
+              de: "Das ist nur eine Behauptung. Sie erklärt nicht, was daran gerecht sein soll."
+              en: "That is only a claim. It does not explain what is fair about it."
+          - text:
+              de: "Teils: Frankreichs Schäden verlangten Ersatz, doch Deutschland durfte nicht mitreden."
+              en: "Partly: France's damage called for payment, but Germany had no say."
             correct: true
             info:
-              {
-                de: "Gut: Das Urteil nennt beide Sichten und begründet.",
-                en: "Good: the judgement names both views and gives a reason.",
-              }
+              de: "Gut begründet: Das Urteil wägt beide Sichten ab."
+              en: "Well supported: the judgement weighs up both views."
           - text:
-              {
-                de: "Der Frieden war gerecht, weil der Verlierer des Krieges nie mitreden darf.",
-                en: "The peace was fair because the loser of a war never gets a say.",
-              }
-            correct: false
-            info: { de: "Das ist keine Begründung für Gerechtigkeit.", en: "That is not a reason for fairness." }
-          - text:
-              {
-                de: "Der Frieden war ungerecht, weil allein Frankreich vom Krieg profitierte.",
-                en: "The peace was unfair because France alone gained from the war.",
-              }
+              de: "Er war ungerecht, denn allein Frankreich bekam durch den Vertrag neue Gebiete."
+              en: "It was unfair, because France alone gained new land through the treaty."
             correct: false
             info:
-              {
-                de: "Das stimmt nicht: Auch Polen und andere bekamen Gebiete.",
-                en: "That is not true: Poland and others also gained land.",
-              }
+              de: "Das stimmt nicht: Auch Polen und andere Staaten bekamen Gebiete."
+              en: "That is not true: Poland and other states also gained land."
         explanation:
           {
-            de: "Ein gutes Urteil nennt Gründe und beide Sichten.",
-            en: "A good judgement gives reasons and both views.",
+            de: "Ein gutes Urteil stützt sich auf Tatsachen und berücksichtigt, was beide Seiten erlebt hatten.",
+            en: "A good judgement rests on facts and considers what both sides had been through.",
           }

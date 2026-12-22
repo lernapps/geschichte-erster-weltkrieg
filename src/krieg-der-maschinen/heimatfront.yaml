@@ -1,8 +1,9 @@
 title: { de: Die Heimatfront, en: The home front }
 description:
-  de: "Wie der Krieg das Leben zu Hause veränderte: Hunger, Lebensmittelkarten und Frauenarbeit."
+  de: "Wie der Krieg das Leben in der Heimat veränderte: Hunger, Lebensmittelkarten und Frauenarbeit."
   en: "How the war changed life at home: hunger, ration cards and women's work."
 competencies: [krieg-und-zivilbevoelkerung]
+scope: "Die Seite erklärt die Heimatfront: Auch die Menschen zu Hause trugen den Krieg. Großbritannien sperrte mit Schiffen die Seewege (Seeblockade), um Deutschland zum Aufgeben zu zwingen; auf den Feldern fehlten Männer und Dünger. Seit 1915 gab es Lebensmittelkarten, im Winter 1916/17 hungerten viele (Steckrüben). Frauen übernahmen Männerarbeit in Fabriken, Straßenbahnen und auf dem Hof, weil Männer fehlten und die Familien Geld brauchten. Familien hielten durch aus Sorge um die Soldaten und weil viele an die Verteidigung des Landes glaubten. Plakate warben für Kriegsdienst und Kriegsanleihen, weil die Regierungen Soldaten und Geld brauchten. Der Kaiser rief 1914 zur Einigkeit auf (Burgfrieden); die Parteien stritten vorerst nicht, weil die meisten glaubten, Deutschland müsse sich verteidigen. Mit Hunger und Erschöpfung wuchs der Streit, viele streikten und wollten Frieden. Quelle aus der Zeit und spätere Darstellung werden unterschieden; Annas Brief ist erfunden und nachgebaut."
 blocks:
   - type: section
     id: einstieg
@@ -13,15 +14,15 @@ blocks:
           de: |
             **Leitfrage: Wie erlebten Soldaten und Familien den Krieg?**
 
-            Der Krieg fand nicht nur an der Front statt. Auch zu Hause bestimmte er den Alltag. Anna, Karls erfundene Schwester, antwortet ihm im Winter 1916. Ihr Brief stützt sich auf echte Briefe aus dieser Zeit.
+            Den Krieg erlebten nicht nur die Soldaten an der Front. Auch in der **Heimat**, also zu Hause, veränderte er den Alltag. Wie, zeigt ein Brief. Karls Schwester Anna antwortet ihm im Winter 1916. Anna ist erfunden, aber ihr Brief stützt sich auf echte Briefe aus dieser Zeit.
           en: |
             **Key question: How did soldiers and families experience the war?**
 
-            The war did not only happen at the front. At home, too, it decided everyday life. Anna, Karl's invented sister, answers him in the winter of 1916. Her letter is based on real letters of the time.
+            Soldiers at the front were not the only ones who experienced the war. At home, on the **home front**, it changed everyday life too. A letter shows how. Karl's sister Anna answers him in the winter of 1916. Anna is invented, but her letter is based on real letters of the time.
       - type: quote
         text:
-          de: "Lieber Karl, Brot gibt es nur noch auf Marken, und das Brot ist trocken und schmeckt nach Kartoffeln. Fleisch haben wir seit Wochen nicht gesehen. Wir essen Steckrüben, morgens, mittags und abends. Ich arbeite jetzt in der Fabrik und fülle Granaten. Das Geld reicht kaum. Die Kinder weinen vor Hunger. Wann kommst du heim? Deine Anna"
-          en: "Dear Karl, bread is only available with ration coupons now, and the bread is dry and tastes of potatoes. We have not seen meat for weeks. We eat swedes in the morning, at noon and in the evening. I work in the factory now, filling shells. The money hardly lasts. The children cry from hunger. When are you coming home? Your Anna"
+          de: "Lieber Karl, Brot bekommen wir nur noch auf Marken. Es ist trocken und schmeckt nach Kartoffeln. Fleisch haben wir seit Wochen nicht gesehen. Wir essen Steckrüben, morgens, mittags und abends. Ich arbeite jetzt in der Fabrik und fülle Granaten. Das Geld reicht kaum. Die Kinder weinen vor Hunger. Wann kommst du heim? Deine Anna"
+          en: "Dear Karl, we can only get bread with ration coupons now. It is dry and tastes of potatoes. We have not seen meat for weeks. We eat swedes in the morning, at noon and in the evening. I work in the factory now, filling shells. The money hardly lasts. The children cry from hunger. When are you coming home? Your Anna"
         origin:
           author: { de: "Anna (erfunden, nach Briefen der Zeit)", en: "Anna (invented, based on letters of the time)" }
           work: { de: Brief an Karl, en: Letter to Karl }
@@ -29,6 +30,10 @@ blocks:
         source: { de: "eigener Text, nach Briefen der Zeit", en: "own text, based on letters of the time" }
         licence: CC-BY-4.0
         author: Oliver Jägle
+      - type: text
+        text:
+          de: "Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Annas Brief? **Steckrüben**, von denen Anna schreibt, sind ein Gemüse, das man sonst oft an Tiere verfütterte."
+          en: "The source card answers the question: what kind of text is Anna's letter? **Swedes**, which Anna writes about, are a vegetable that was often fed to animals."
       - type: table
         caption: { de: "Quellenkärtchen zu Annas Brief", en: "Source card for Anna's letter" }
         rowHeaders: true
@@ -49,15 +54,15 @@ blocks:
           - [
               { de: "**Warum?**", en: "**Why?**" },
               {
-                de: "Sie erzählt, wie es zu Hause ist, und fragt nach ihm.",
-                en: "She tells how things are at home and asks about him.",
+                de: "Sie will ihm vom Alltag erzählen und wissen, wann er heimkommt.",
+                en: "She wants to tell him about daily life and to know when he is coming home.",
               },
             ]
           - [
               { de: "**Überrest oder Tradition?**", en: "**Relic or retelling?**" },
               {
-                de: "Nachgebaut, also eine Darstellung. Echte Briefe wären Überreste.",
-                en: "Rebuilt, so a retelling. Real letters would be relics.",
+                de: "Annas Brief ist nachgebaut, also eine Darstellung. Ein echter Brief wäre ein Überrest.",
+                en: "Anna's letter is rebuilt, so it is a retelling. A real letter would be a relic.",
               },
             ]
   - type: section
@@ -67,9 +72,19 @@ blocks:
       - type: text
         text:
           de: |
-            Großbritannien sperrte mit seinen Schiffen die Meere. Dadurch kam kaum Nahrung nach Deutschland, und es fehlten auch viele Männer auf den Feldern. Seit 1915 gab es **Lebensmittelkarten**. Im Winter 1916/17 hungerten viele, weil die Kartoffeln schlecht geraten waren und es fast nur Steckrüben gab. Frauen übernahmen die Arbeit der Männer, in Fabriken, Straßenbahnen und auf dem Hof. Zu Kriegsbeginn hatte der Kaiser gesagt, er kenne keine Parteien mehr, nur noch Deutsche. Später stritt man wieder, und viele streikten.
+            **Warum gab es so wenig zu essen?** Großbritannien wollte, dass Deutschland aufgibt. Deshalb sperrten britische Schiffe die Seewege. Das nennt man **Seeblockade**. So kam kaum noch Nahrung aus dem Ausland an. Gleichzeitig fehlten auf den Feldern Männer und Dünger.
+
+            **Hunger.** Seit 1915 gab es **Lebensmittelkarten**, damit die knappe Nahrung verteilt werden konnte. Im Winter 1916/17 war die Kartoffelernte schlecht. Viele hungerten und aßen fast nur Steckrüben.
+
+            **Frauenarbeit.** Die Männer waren an der Front, doch die Arbeit blieb. Die Armee brauchte Waffen, und die Familien brauchten Geld. Deshalb arbeiteten viele Frauen in Fabriken, bei der Straßenbahn und auf dem Hof. Viele hielten durch, weil sie an ihre Männer und Söhne an der Front dachten und glaubten, ihr Land müsse sich verteidigen.
           en: |
-            Britain blocked the seas with its ships. As a result hardly any food reached Germany, and many men were missing in the fields. From 1915 there were **ration cards**. In the winter of 1916/17 many went hungry because the potato harvest was bad and there were almost only swedes. Women took over the men's work, in factories, trams and on farms. At the start of the war the Kaiser had said that he knew no parties any more, only Germans. Later people quarrelled again, and many went on strike.
+            **Why was there so little to eat?** Britain wanted Germany to give up. So British ships closed the sea routes. This is called a **naval blockade**. Hardly any food arrived from abroad any more. At the same time, the fields lacked men and fertiliser.
+
+            **Hunger.** From 1915 there were **ration cards**, so that the scarce food could be shared out. In the winter of 1916/17 the potato harvest was bad. Many people went hungry and ate almost nothing but swedes.
+
+            **Women's work.** The men were at the front, but the work was still there. The army needed weapons, and families needed money. So many women worked in factories, on the trams and on farms. Many kept going because they were thinking of their husbands and sons at the front and believed their country had to defend itself.
+
+            The photo shows one of these new jobs.
       - type: figure
         image: images/strassenbahnschaffnerinnen-bordeaux-1916.jpg
         alt:
@@ -79,12 +94,16 @@ blocks:
           }
         caption:
           {
-            de: "Foto: Frauen als Straßenbahnschaffnerinnen in Bordeaux (Frankreich), 1916. In allen Krieg führenden Ländern übernahmen Frauen Männerarbeit.",
-            en: "Photo: Women as tram conductors in Bordeaux (France), 1916. In all warring countries women took over men's work.",
+            de: "Foto: Frauen arbeiten als Schaffnerinnen bei der Straßenbahn in Bordeaux (Frankreich), 1916. In allen Ländern, die Krieg führten, übernahmen Frauen Arbeit von Männern.",
+            en: "Photo: Women work as tram conductors in Bordeaux (France), 1916. In all countries at war, women took over men's work.",
           }
         source: "https://commons.wikimedia.org/wiki/File:A_Bordeaux,_les_femmes_conductrices_de_Tramway_-_btv1b90448843.jpg"
         author: "Agence de presse Meurisse (Gallica/BnF)"
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Wie brachten die Regierungen die Menschen dazu mitzumachen? Sie brauchten immer mehr Soldaten und viel Geld. Deshalb warben sie mit Plakaten. Solche Werbung für eine Meinung oder ein Ziel heißt **Propaganda**."
+          en: "How did governments get people to take part? They needed more and more soldiers and a lot of money. So they used posters. Such advertising for an opinion or a goal is called **propaganda**."
       - type: figure
         image: images/plakat-john-bull-1915.jpg
         alt:
@@ -94,12 +113,16 @@ blocks:
           }
         caption:
           {
-            de: "Britisches Werbeplakat „Who's absent? Is it you?“ (Wer fehlt? Bist du es?), um 1915. Plakate wie dieses sollten Männer zum Kriegsdienst bewegen. Auch in Deutschland gab es solche Propaganda.",
-            en: "British recruiting poster “Who's absent? Is it you?”, about 1915. Posters like this were meant to move men to join up. There was such propaganda in Germany too.",
+            de: "Britisches Werbeplakat „Who's absent? Is it you?“ (Wer fehlt? Bist du es?), um 1915. Das Plakat sollte Männer dazu bringen, Soldat zu werden.",
+            en: "British recruiting poster “Who's absent? Is it you?”, about 1915. The poster was meant to make men join the army.",
           }
         source: "https://commons.wikimedia.org/wiki/File:John_Bull_-_World_War_I_recruiting_poster.jpeg"
         author: "unbekannt (Parliamentary Recruiting Committee, London)"
         licence: gemeinfrei
+      - type: text
+        text:
+          de: "Auch Postkarten zeigten den Krieg. Wie stellten sie den Tod eines Soldaten dar?"
+          en: "Postcards showed the war too. How did they present the death of a soldier?"
       - type: figure
         image: images/feldpostkarte-kamerad.jpg
         alt:
@@ -109,7 +132,7 @@ blocks:
           }
         caption:
           {
-            de: "Feldpostkarte „Ich hatt' einen Kameraden“ (nach einem bekannten Lied), um 1915. Solche gedruckten Karten verschickten Soldaten und Familien.",
+            de: "Feldpostkarte „Ich hatt' einen Kameraden“ (nach einem bekannten Lied), um 1915. Soldaten und Familien verschickten solche gedruckten Karten.",
             en: "Field post card “Ich hatt' einen Kameraden” (after a well-known song), about 1915. Soldiers and families sent such printed cards.",
           }
         source: "https://commons.wikimedia.org/wiki/File:Feldpostkarte_1._Weltkrieg,_Kamerad.jpg"
@@ -117,8 +140,8 @@ blocks:
         licence: CC0-1.0
       - type: text
         text:
-          de: "Auch in Deutschland warb man mit Plakaten für Geld: Ein Plakat von 1917 zeigt ein großes Schwert über einer Landschaft und ruft dazu auf, Kriegsanleihe zu zeichnen. Du findest es in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2004665880/)."
-          en: "In Germany, too, posters asked people for money: a poster of 1917 shows a large sword above a landscape and calls on people to subscribe to war bonds. You can find it in the [Library of Congress collection](https://www.loc.gov/pictures/item/2004665880/)."
+          de: "Auch in Deutschland gab es Propaganda. Ein Plakat von 1917 zeigt ein großes Schwert über einer Landschaft. Es fordert die Menschen auf, **Kriegsanleihen** zu kaufen: Sie sollten dem Staat Geld für den Krieg leihen. Du findest das Plakat in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2004665880/)."
+          en: "There was propaganda in Germany too. A poster of 1917 shows a large sword above a landscape. It calls on people to buy **war bonds**: they were to lend the state money for the war. You can find the poster in the [Library of Congress collection](https://www.loc.gov/pictures/item/2004665880/)."
       - type: definition
         term: { de: Heimatfront, en: Home front }
         explanation:
@@ -133,6 +156,10 @@ blocks:
             de: "Eine Karte mit Marken. Sie legt fest, wie viel von einer Ware ein Mensch kaufen darf.",
             en: "A card with coupons. It sets how much of a good a person may buy.",
           }
+      - type: text
+        text:
+          de: "Hielten die Menschen in Deutschland zusammen? Zu Kriegsbeginn wünschte sich Kaiser Wilhelm II. genau das, denn für den Krieg brauchte er die Unterstützung aller."
+          en: "Did people in Germany stick together? At the start of the war Kaiser Wilhelm II wanted exactly that, because he needed everyone's support for the war."
       - type: quote
         text:
           de: "Ich kenne keine Parteien mehr, ich kenne nur noch Deutsche."
@@ -141,16 +168,12 @@ blocks:
           author: { de: "Kaiser Wilhelm II.", en: "Kaiser Wilhelm II" }
           work: { de: Rede des Kaisers, en: Speech of the Kaiser }
           year: 1914
-        source:
-          {
-            de: "Rede des Kaisers in Berlin, August 1914 (Wortlaut nach der gängigen Überlieferung)",
-            en: "Speech of the Kaiser in Berlin, August 1914 (wording as commonly handed down)",
-          }
+        source: { de: "Rede des Kaisers in Berlin, August 1914", en: "Speech of the Kaiser in Berlin, August 1914" }
         licence: gemeinfrei
       - type: text
         text:
-          de: "Darstellung (heute): Man nennt das den „Burgfrieden“. Die Parteien versprachen, im Krieg nicht zu streiten. Je länger der Krieg dauerte, desto weniger hielt der Burgfrieden."
-          en: "Retelling (today): This is called the “truce within the walls” (Burgfrieden). The parties promised not to quarrel during the war. The longer the war lasted, the less the truce held."
+          de: "Darstellung (heute): Man nennt das den „Burgfrieden“. Die Parteien versprachen, im Krieg nicht zu streiten, weil die meisten glaubten, Deutschland müsse sich verteidigen. Doch der Krieg dauerte, und Hunger und Erschöpfung wuchsen. Deshalb gab es wieder Streit. Viele Menschen **streikten**, legten also die Arbeit nieder, weil sie genug zu essen und Frieden wollten."
+          en: "Retelling (today): This is called the “truce within the walls” (Burgfrieden). The parties promised not to quarrel during the war, because most of them believed Germany had to defend itself. But the war went on, and hunger and exhaustion grew. So the quarrels returned. Many people **went on strike**, that is, they stopped working, because they wanted enough to eat and peace."
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -158,77 +181,77 @@ blocks:
       - type: multiple-choice
         id: heimat-veraenderung
         text:
-          de: "Anna schreibt: „Brot gibt es nur auf Marken, ich fülle Granaten.“ Was zeigt ihr Brief über die Heimatfront? Wähle alles, was stimmt."
-          en: "Anna writes: “Bread is only available with coupons, I fill shells.” What does her letter show about the home front? Choose everything that is true."
+          de: "Die erfundene Anna schreibt 1916 aus Deutschland: „Brot bekommen wir nur noch auf Marken.“ Und: „Ich arbeite jetzt in der Fabrik und fülle Granaten.“ Was zeigt das über die Heimatfront? Wähle alles, was stimmt."
+          en: "The invented Anna writes from Germany in 1916: “We can only get bread with ration coupons now.” And: “I work in the factory now, filling shells.” What does this show about the home front? Choose everything that is true."
         options:
           - text:
-              de: Nahrung war knapp und wurde zugeteilt.
-              en: Food was short and was rationed.
+              de: Die Löhne stiegen so stark, dass Familien gut zurechtkamen.
+              en: Wages rose so much that families managed well.
+            correct: false
+            info:
+              de: Anna schreibt, dass das Geld kaum reicht.
+              en: Anna writes that the money hardly lasts.
+          - text:
+              de: Nahrung war so knapp, dass man sie zuteilen musste.
+              en: Food was so short that it had to be rationed.
             correct: true
             info:
               de: Ja, deshalb gab es Marken.
-              en: Yes, hence the coupons.
+              en: Yes, that is why there were coupons.
           - text:
-              de: Frauen übernahmen Arbeit in der Rüstungsindustrie.
-              en: Women took over work in the arms industry.
+              de: Frauen arbeiteten in Fabriken, die Waffen herstellten.
+              en: Women worked in factories that made weapons.
             correct: true
             info:
               de: Ja, weil viele Männer an der Front waren.
               en: Yes, because many men were at the front.
           - text:
-              de: Die Kriegsführung hing von der Arbeit zu Hause ab.
-              en: Fighting depended on work at home.
+              de: Die Soldaten brauchten die Arbeit der Menschen zu Hause.
+              en: The soldiers depended on the work of people at home.
             correct: true
             info:
-              de: Ja, die Front brauchte Nachschub.
-              en: Yes, the front needed supplies.
-          - text:
-              de: Die Löhne stiegen im Krieg, sodass Familien gut zurechtkamen.
-              en: Wages rose in the war, so families coped well.
-            correct: false
-            info:
-              de: Anna schreibt, das Geld reiche kaum.
-              en: Anna writes that money hardly lasts.
+              de: Ja, die Front brauchte Nachschub wie Granaten.
+              en: Yes, the front needed supplies such as shells.
         explanation:
-          de: "Ein Brief zeigt den Alltag: Mangel, neue Arbeit und Sorge um die Familie."
-          en: "A letter shows everyday life: shortage, new work and worry about the family."
+          de: "Ein Brief zeigt den Alltag: wenig Essen, neue Arbeit und Sorge um die Familie."
+          en: "A letter shows everyday life: little food, new work and worry about the family."
       - type: single-choice
         id: warum-hunger
         text:
-          de: Warum hungerten im Winter 1916/17 viele Menschen im Deutschen Reich?
-          en: Why did many people in the German Empire go hungry in the winter of 1916/17?
+          de: Warum hungerten im Winter 1916/17 viele Menschen in Deutschland?
+          en: Why did many people in Germany go hungry in the winter of 1916/17?
         options:
           - text:
-              de: Eine britische Seeblockade hielt Importe fern, und auf den Feldern fehlten Männer und Dünger.
-              en: A British naval blockade kept imports out, and the fields lacked men and fertiliser.
+              de: Deutschland verkaufte sein Getreide an die Entente, also an seine Gegner, um Waffen zu bezahlen.
+              en: Germany sold its grain to the Entente, that is, to its enemies, in order to pay for weapons.
+            correct: false
+            info:
+              de: Deutschland führte Krieg gegen die Entente und handelte nicht mit ihr.
+              en: Germany was at war with the Entente and did not trade with it.
+          - text:
+              de: Britische Schiffe sperrten die Seewege, und auf den Feldern fehlten Männer und Dünger.
+              en: British ships closed the sea routes, and the fields lacked both men and fertiliser.
             correct: true
             info:
               de: "Richtig: Mehrere Gründe wirkten zusammen."
               en: "Right: several reasons worked together."
           - text:
-              de: Das Reich verkaufte sein Getreide an die Entente, um Waffen zu bezahlen.
-              en: The Reich sold its grain to the Entente to pay for weapons.
-            correct: false
-            info:
-              de: Es stand im Krieg mit der Entente.
-              en: It was at war with the Entente.
-          - text:
-              de: Die Soldaten in Frankreich bekamen alle Lebensmittel, sodass nichts übrig blieb.
-              en: The soldiers in France received all the food so nothing was left.
+              de: Die Soldaten in Frankreich bekamen alle Lebensmittel, sodass zu Hause nichts übrig blieb.
+              en: The soldiers in France received all of the food, so that nothing at all was left at home.
             correct: false
             info:
               de: Auch Soldaten bekamen oft zu wenig.
-              en: Soldiers too often got too little.
+              en: Soldiers often got too little as well.
           - text:
-              de: Die Bauern lieferten freiwillig weniger ab, weil sie den Krieg ablehnten.
-              en: The farmers voluntarily delivered less because they rejected the war.
+              de: Die Bauern gaben freiwillig weniger Essen ab, weil sie den Krieg von Anfang an ablehnten.
+              en: The farmers chose to hand over less food because they had rejected the war from the start.
             correct: false
             info:
-              de: Es fehlten Arbeitskräfte und Dünger.
-              en: Workers and fertiliser were missing.
+              de: Es fehlten vor allem Arbeitskräfte und Dünger.
+              en: Above all, workers and fertiliser were missing.
         explanation:
-          de: Seeblockade, fehlende Arbeitskräfte und schlechte Ernten wirkten zusammen.
-          en: Naval blockade, missing workers and bad harvests worked together.
+          de: Die Seeblockade, fehlende Arbeitskräfte und schlechte Ernten führten zusammen zum Hunger.
+          en: Together, the naval blockade, missing workers and bad harvests led to hunger.
       - type: matching
         id: quelle-darstellung
         text:
@@ -254,7 +277,7 @@ blocks:
               de: Nachbau nach echten Briefen
               en: Rebuilt from real letters
         explanation:
-          de: Eine Quelle stammt aus der Zeit. Eine Darstellung berichtet später darüber. Annas Brief ist erfunden und deshalb nur ein Nachbau.
+          de: Eine Quelle stammt aus der Zeit. Eine Darstellung berichtet erst später darüber. Annas Brief ist erfunden und deshalb nur ein Nachbau.
           en: A source comes from the time. A retelling reports on it later. Anna's letter is invented and therefore only a rebuild.
       - type: true-false
         id: anna-quelle

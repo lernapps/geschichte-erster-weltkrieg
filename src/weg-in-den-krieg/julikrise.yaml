@@ -1,6 +1,6 @@
 title: { de: Die Julikrise 1914, en: The July Crisis of 1914 }
 description:
-  de: "Vom Attentat in Sarajevo bis zur Kriegserklärung: Wie aus einem Anlass ein Weltkrieg wurde."
+  de: "Vom Attentat in Sarajevo bis zu den Kriegserklärungen: Wie aus einem Anlass ein Weltkrieg wurde."
   en: "From the assassination in Sarajevo to the declarations of war: how one event became a world war."
 competencies: [julikrise-1914]
 blocks:
@@ -13,11 +13,19 @@ blocks:
           de: |
             **Leitfrage: Warum begann 1914 ein Krieg in ganz Europa, und wo hätte man ihn noch aufhalten können?**
 
-            Am 28. Juni 1914 erschoss in Sarajevo ein junger Serbe den österreichischen Thronfolger Franz Ferdinand und seine Frau Sophie. Das war der **Anlass**. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien und Nationalstolz. Was danach in fünf Wochen geschah, nennt man die **Julikrise**.
-          en: |
-            **Key question: Why did a war across the whole of Europe begin in 1914, and where could it still have been stopped?**
+            **Die Lage.** Europas Großmächte, die besonders starken Staaten, standen sich in zwei Lagern gegenüber. Im **Dreibund** waren Deutschland, Österreich-Ungarn und Italien, in der **Entente** Frankreich, Russland und Großbritannien. Sie misstrauten einander und rüsteten um die Wette auf.
 
-            On 28 June 1914 a young Serb shot the Austrian heir to the throne, Franz Ferdinand, and his wife Sophie in Sarajevo. That was the **trigger**. The **causes** lay deeper: alliances, the arms race, quarrels over colonies and national pride. What happened in the next five weeks is called the **July Crisis**.
+            **Das Attentat.** Am 28. Juni 1914 erschoss ein junger Serbe in Sarajevo Franz Ferdinand und seine Frau Sophie. Franz Ferdinand war der Thronfolger: Er sollte Kaiser von Österreich-Ungarn werden. Die Stadt Sarajevo gehörte damals zu Österreich-Ungarn.
+
+            **Anlass und Ursachen.** Die Schüsse waren der **Anlass**, sie lösten die Krise aus. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien (beherrschte Gebiete in fernen Ländern) und übersteigerter Nationalstolz. Die fünf Wochen nach dem Attentat nennt man die **Julikrise**.
+          en: |
+            **Key question: Why did war break out across the whole of Europe in 1914, and where could people still have stopped it?**
+
+            **The situation.** Europe's great powers, the especially strong states, faced each other in two camps. The **Triple Alliance** was Germany, Austria-Hungary and Italy; the **Entente** was France, Russia and Britain. They distrusted each other and raced to build up weapons.
+
+            **The assassination.** On 28 June 1914 a young Serb shot Franz Ferdinand and his wife Sophie in Sarajevo. Franz Ferdinand was the heir to the throne: he was to become emperor of Austria-Hungary. The city of Sarajevo then belonged to Austria-Hungary.
+
+            **Trigger and causes.** The shots were the **trigger**: they set off the crisis. The **causes** lay deeper: alliances, the arms race, quarrels over colonies (ruled areas in distant lands) and exaggerated national pride. The five weeks after the assassination are called the **July Crisis**.
       - type: figure
         image: images/sarajevo-festnahme-1914.jpg
         alt:
@@ -27,8 +35,8 @@ blocks:
           }
         caption:
           {
-            de: "Foto: Eine Festnahme in Sarajevo am 28. Juni 1914. Oft wird sie mit dem Attentäter in Verbindung gebracht. Forschende halten es für möglich, dass ein unbeteiligter Zuschauer festgenommen wurde.",
-            en: "Photo: An arrest in Sarajevo on 28 June 1914. It is often linked to the assassin. Researchers think it possible that an uninvolved bystander was arrested.",
+            de: "Foto: eine Festnahme in Sarajevo am 28. Juni 1914. Oft heißt es, das Bild zeige den Attentäter. Forschende halten es aber für möglich, dass die Polizei einen unbeteiligten Zuschauer abführte.",
+            en: "Photo: an arrest in Sarajevo on 28 June 1914. People often say it shows the assassin. But researchers think the police may have led away an uninvolved bystander.",
           }
         source: "https://commons.wikimedia.org/wiki/File:Ferdinand_Behr_arrested_in_Sarajevo_1914.jpg"
         author: "unbekannt"
@@ -49,12 +57,12 @@ blocks:
           }
   - type: section
     id: telegramme
-    title: { de: Die Krise in Telegrammen, en: The crisis in telegrams }
+    title: { de: Die Krise Schritt für Schritt, en: The crisis step by step }
     blocks:
       - type: text
         text:
-          de: "Die Regierungen schrieben sich Telegramme und Noten. Hier steht, was sie taten und was sie sich sagten, nacherzählt in eigenen Worten (Darstellung, keine Originaltexte)."
-          en: "The governments sent each other telegrams and notes. Here is what they did and said, retold in our own words (a retelling, not the original texts)."
+          de: "Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Der Zeitstrahl erzählt die wichtigsten Schritte in unseren Worten."
+          en: "How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The timeline tells the most important steps in our own words."
       - type: timeline
         events:
           - {
@@ -62,8 +70,8 @@ blocks:
               title: { de: "Blankoscheck", en: "Blank cheque" },
               text:
                 {
-                  de: "Das Deutsche Reich verspricht Österreich-Ungarn Hilfe, was auch immer es gegen Serbien tut.",
-                  en: "The German Empire promises Austria-Hungary help, whatever it does against Serbia.",
+                  de: "Deutschland verspricht Österreich-Ungarn Hilfe, egal, was es gegen Serbien tut. Ein „Blankoscheck“ ist ein Scheck, in den der andere jede Summe eintragen darf.",
+                  en: "Germany promises Austria-Hungary help, whatever it does against Serbia. A “blank cheque” is a cheque where the other person may fill in any amount.",
                 },
             }
           - {
@@ -71,8 +79,8 @@ blocks:
               title: { de: "Ultimatum", en: "Ultimatum" },
               text:
                 {
-                  de: "Österreich-Ungarn stellt Serbien eine Frist von 48 Stunden mit sehr harten Forderungen.",
-                  en: "Austria-Hungary gives Serbia 48 hours to meet very harsh demands.",
+                  de: "Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat 48 Stunden Zeit. Eine solche letzte Forderung mit Frist heißt Ultimatum.",
+                  en: "Austria-Hungary makes very harsh demands of Serbia. Serbia has 48 hours. Such a final demand with a deadline is called an ultimatum.",
                 },
             }
           - {
@@ -80,8 +88,8 @@ blocks:
               title: { de: "Serbiens Antwort", en: "Serbia's answer" },
               text:
                 {
-                  de: "Serbien nimmt fast alles an. Österreich-Ungarn ist nicht zufrieden.",
-                  en: "Serbia accepts almost everything. Austria-Hungary is not satisfied.",
+                  de: "Serbien nimmt fast alle Forderungen an. Trotzdem ist Österreich-Ungarn nicht zufrieden.",
+                  en: "Serbia accepts almost all the demands. Still, Austria-Hungary is not satisfied.",
                 },
             }
           - {
@@ -95,17 +103,17 @@ blocks:
               title: { de: "Russland mobilisiert", en: "Russia mobilises" },
               text:
                 {
-                  de: "Russland ruft seine Soldaten zusammen, um Serbien zu helfen. Der Zar und der deutsche Kaiser schreiben sich noch Telegramme, doch die Heere sind schon unterwegs.",
-                  en: "Russia calls up its soldiers to help Serbia. The Tsar and the German Kaiser still exchange telegrams, but the armies are already on the move.",
+                  de: "Russland ruft seine Soldaten zusammen, um Serbien zu helfen. Das heißt Mobilmachung. Der Zar, Russlands Kaiser, und der deutsche Kaiser schreiben sich noch Telegramme. Doch die Heere sammeln sich schon.",
+                  en: "Russia calls up its soldiers to help Serbia. This is called mobilisation. The Tsar, Russia's emperor, and the German Kaiser still exchange telegrams. But the armies are already gathering.",
                 },
             }
           - {
               date: "1914-08-01",
-              title: { de: "Das Reich erklärt Russland den Krieg", en: "The Reich declares war on Russia" },
+              title: { de: "Deutschland erklärt Russland den Krieg", en: "Germany declares war on Russia" },
               text:
                 {
-                  de: "Nach Russlands Mobilmachung erklärt das Deutsche Reich Russland den Krieg, zwei Tage später Frankreich.",
-                  en: "After Russia's mobilisation the German Empire declares war on Russia, and two days later on France.",
+                  de: "Weil Russland mobilisiert, erklärt Deutschland ihm den Krieg, zwei Tage später auch Russlands Partner Frankreich.",
+                  en: "Because Russia mobilises, Germany declares war on it, and two days later also on Russia's partner France.",
                 },
             }
           - {
@@ -113,10 +121,14 @@ blocks:
               title: { de: "Einmarsch in Belgien", en: "Invasion of Belgium" },
               text:
                 {
-                  de: "Deutsche Truppen marschieren in das neutrale Belgien ein. Großbritannien erklärt dem Deutschen Reich den Krieg.",
-                  en: "German troops march into neutral Belgium. Britain declares war on the German Empire.",
+                  de: "Deutsche Truppen marschieren in Belgien ein, obwohl das Land neutral ist, also zu keinem Lager gehört. Deshalb erklärt Großbritannien Deutschland den Krieg.",
+                  en: "German troops march into Belgium, although the country is neutral and belongs to neither camp. So Britain declares war on Germany.",
                 },
             }
+      - type: text
+        text:
+          de: "Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt es als Kette."
+          en: "How did the crisis jump from city to city? The drawing shows it as a chain."
       - type: figure
         image: images/kriegsbeginn-1914.svg
         alt:
@@ -126,12 +138,46 @@ blocks:
           }
         caption:
           {
-            de: "Zeichnung: Wie ein Funke nach dem anderen die Hauptstädte erreichte.",
-            en: "Drawing: How one spark after another reached the capitals.",
+            de: "Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen.",
+            en: "Drawing: Like a spark, the crisis reached one capital after another.",
           }
         source: { de: eigene Zeichnung, en: own drawing }
         author: Oliver Jägle
         licence: CC-BY-4.0
+  - type: section
+    id: motive
+    title: { de: Was die Regierungen antrieb, en: What drove the governments }
+    blocks:
+      - type: text
+        text:
+          de: |
+            Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
+
+            **Österreich-Ungarn wollte Serbien schwächen.** In diesem Reich lebten viele Völker, auch Serben. Die Regierung fürchtete, Serbien könnte sie aufhetzen und das Reich zerbrechen. Deshalb wollte sie nach dem Attentat hart durchgreifen.
+
+            **Deutschland wollte seinen Partner halten.** Österreich-Ungarn war sein wichtigster Verbündeter. Die deutsche Regierung fühlte sich von Feinden umringt und fürchtete, Russland werde immer stärker. Manche meinten: lieber jetzt Krieg als später. Im Krieg wollte die Führung Frankreich schnell besiegen, bevor Russland bereit war. Deshalb schickte sie ihre Truppen durch Belgien.
+
+            **Russland wollte Serbien beistehen.** Russen und Serben sahen sich als verwandte Völker. Außerdem wollte der Zar seinen Einfluss in Südosteuropa nicht verlieren.
+
+            **Frankreich wollte nicht allein sein.** Es hatte 1871 das Gebiet Elsass-Lothringen an Deutschland verloren und fürchtete den starken Nachbarn. Deshalb hielt es zu Russland.
+
+            **Großbritannien wollte keinen übermächtigen Staat in Europa.** Es hatte Belgien versprochen, dessen Neutralität zu schützen. Der deutsche Einmarsch gab deshalb den Ausschlag.
+
+            **Und die Menschen?** Viele jubelten, andere hatten Angst. Viele glaubten, sie müssten ihr Land verteidigen und der Krieg werde bald vorbei sein.
+          en: |
+            Why did no government stop the crisis? Each had its own worries and aims.
+
+            **Austria-Hungary wanted to weaken Serbia.** Many peoples lived in this empire, including Serbs. The government feared that Serbia might stir them up and the empire would break apart. So after the assassination it wanted to strike hard.
+
+            **Germany wanted to keep its partner.** Austria-Hungary was its most important ally. The German government felt surrounded by enemies and feared that Russia was getting stronger and stronger. Some thought: better war now than later. In the war the leaders wanted to defeat France quickly, before Russia was ready. So they sent their troops through Belgium.
+
+            **Russia wanted to stand by Serbia.** Russians and Serbs saw each other as related peoples. The Tsar also did not want to lose his influence in south-eastern Europe.
+
+            **France did not want to be alone.** In 1871 it had lost the region of Alsace-Lorraine to Germany, and it feared its strong neighbour. So it stood by Russia.
+
+            **Britain did not want one state to dominate Europe.** It had promised to protect Belgium's neutrality. So the German invasion tipped the balance.
+
+            **And the people?** Many cheered, others were afraid. Many believed they had to defend their country and that the war would soon be over.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -140,8 +186,8 @@ blocks:
         id: julikrise-reihenfolge
         text:
           {
-            de: "Bringe die Schritte der Julikrise in die richtige Reihenfolge, vom frühesten zum spätesten.",
-            en: "Put the steps of the July Crisis in the right order, from earliest to latest.",
+            de: "Was geschah in der Julikrise zuerst? Ordne die Schritte vom frühesten zum spätesten.",
+            en: "What happened first in the July Crisis? Put the steps in order, from earliest to latest.",
           }
         items:
           - { de: "Schüsse auf den Thronfolger in Sarajevo", en: "Shots at the heir to the throne in Sarajevo" }
@@ -161,13 +207,6 @@ blocks:
           en: "A classmate says: “The First World War only began because shots were fired in Sarajevo.” Which answer is right?"
         options:
           - text:
-              de: Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen.
-              en: The shot was the trigger, but alliances and the arms race were deeper causes.
-            correct: true
-            info:
-              de: "Richtig: Anlass und Ursachen sind verschieden."
-              en: "Right: trigger and causes are different things."
-          - text:
               de: Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass.
               en: The shot was the cause, and alliances and the arms race were only the trigger.
             correct: false
@@ -181,6 +220,13 @@ blocks:
             info:
               de: Die Krise entstand erst nach dem Attentat.
               en: The crisis only arose after the assassination.
+          - text:
+              de: Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen.
+              en: The shot was the trigger, but alliances and the arms race were deeper causes.
+            correct: true
+            info:
+              de: "Richtig: Anlass und Ursachen sind verschieden."
+              en: "Right: trigger and causes are different things."
           - text:
               de: Der Schuss war die einzige Ursache, denn ohne ihn hätte es nie Krieg gegeben.
               en: The shot was the only cause, for without it there would never have been war.
@@ -198,33 +244,33 @@ blocks:
           en: "You judge: at which points could governments still have stopped the war? Choose everything that fits."
         options:
           - text:
-              de: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.
-              en: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.
-            correct: true
-            info:
-              de: Ja, es gab eine Brücke, die nicht genutzt wurde.
-              en: Yes, there was a bridge that was not used.
-          - text:
-              de: Das Deutsche Reich rät Österreich-Ungarn zur Zurückhaltung, statt Hilfe zu versprechen.
-              en: The German Empire advises Austria-Hungary to hold back instead of promising help.
-            correct: true
-            info:
-              de: Ja, der „Blankoscheck“ nahm die Sorge vor Folgen.
-              en: Yes, the “blank cheque” removed the worry about consequences.
-          - text:
-              de: Russland wartet mit der Mobilmachung, solange noch verhandelt wird.
-              en: Russia waits with mobilisation as long as talks are still going on.
-            correct: true
-            info:
-              de: Ja, doch keiner wollte zu spät kommen.
-              en: Yes, but nobody wanted to be too late.
-          - text:
               de: Die USA greifen schon im Juli 1914 ein und zwingen die Großmächte zum Frieden.
               en: The USA steps in as early as July 1914 and forces the great powers to make peace.
             correct: false
             info:
               de: Die USA hielten sich bis 1917 aus dem Krieg heraus.
               en: The USA stayed out of the war until 1917.
+          - text:
+              de: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.
+              en: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.
+            correct: true
+            info:
+              de: Ja, eine Einigung war nah, doch die Regierung nutzte sie nicht.
+              en: Yes, an agreement was close, but the government did not use it.
+          - text:
+              de: Deutschland rät Österreich-Ungarn zur Zurückhaltung, statt ihm Hilfe zu versprechen.
+              en: Germany advises Austria-Hungary to hold back instead of promising it help.
+            correct: true
+            info:
+              de: Ja, mit dem „Blankoscheck“ fühlte sich Österreich-Ungarn sicher genug für den Krieg.
+              en: Yes, with the “blank cheque” Austria-Hungary felt safe enough to go to war.
+          - text:
+              de: Russland wartet mit dem Zusammenrufen seiner Soldaten, solange noch verhandelt wird.
+              en: Russia waits to call up its soldiers as long as talks are still going on.
+            correct: true
+            info:
+              de: Ja, aber Russland wollte bei einem Angriff nicht zu spät bereit sein.
+              en: Yes, but Russia did not want to be ready too late in case of an attack.
         explanation:
           de: Es gab mehrere Gelegenheiten. Der Krieg war nicht unausweichlich.
           en: There were several chances. The war was not unavoidable.
@@ -240,19 +286,55 @@ blocks:
         unit: { de: Stunden, en: hours }
         explanation:
           {
-            de: "Die Frist betrug zwei Tage, also 48 Stunden. Sie war sehr kurz und sollte Serbien keine Zeit zum Verhandeln lassen.",
-            en: "The deadline was two days, so 48 hours. It was very short and meant to leave Serbia no time to negotiate.",
+            de: "Serbien hatte zwei Tage, also 48 Stunden. Die Frist war sehr kurz, weil Serbien keine Zeit zum Verhandeln haben sollte.",
+            en: "Serbia had two days, so 48 hours. The deadline was very short because Serbia was not meant to have time to negotiate.",
           }
       - type: true-false
         id: einmarsch-belgien
         text:
           {
-            de: "Großbritannien erklärte dem Deutschen Reich den Krieg, nachdem deutsche Truppen in das neutrale Belgien einmarschiert waren.",
-            en: "Britain declared war on the German Empire after German troops had marched into neutral Belgium.",
+            de: "Großbritannien erklärte Deutschland den Krieg, nachdem deutsche Truppen in das neutrale Belgien einmarschiert waren.",
+            en: "Britain declared war on Germany after German troops had marched into neutral Belgium.",
           }
         answer: true
         explanation:
           {
-            de: "Großbritannien hatte die Neutralität Belgiens garantiert. Der Einmarsch am 4. August 1914 war für die britische Regierung der Grund, in den Krieg zu ziehen.",
-            en: "Britain had guaranteed Belgium's neutrality. The invasion on 4 August 1914 was the reason for the British government to go to war.",
+            de: "Großbritannien hatte versprochen, Belgiens Neutralität zu schützen. Deshalb war der Einmarsch am 4. August 1914 für die britische Regierung der Grund, in den Krieg zu ziehen.",
+            en: "Britain had promised to protect Belgium's neutrality. So the invasion on 4 August 1914 was the British government's reason for going to war.",
           }
+      - type: open-task
+        id: julikrise-erklaeren
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage im Sommer 1914 war und was die Regierungen dazu brachte, in den Krieg zu ziehen.
+          en: Describe in your own words what the situation was like in summer 1914 and what made the governments go to war.
+        points:
+          - text:
+              de: "Ich habe die Lage beschrieben: zwei Lager, Misstrauen, Wettrüsten und das Attentat in Sarajevo."
+              en: "I have described the situation: two camps, distrust, an arms race and the assassination in Sarajevo."
+            source: /weg-in-den-krieg/julikrise/#einstieg
+          - text:
+              de: Ich habe erklärt, was Österreich-Ungarn und Deutschland antrieb.
+              en: I have explained what drove Austria-Hungary and Germany.
+            source: /weg-in-den-krieg/julikrise/#motive
+          - text:
+              de: Ich habe erklärt, was Russland, Frankreich und Großbritannien antrieb.
+              en: I have explained what drove Russia, France and Britain.
+            source: /weg-in-den-krieg/julikrise/#motive
+          - text:
+              de: Ich habe in ganzen Sätzen geschrieben und die Gründe mit „weil“ oder „deshalb“ verbunden.
+              en: I have written in full sentences and linked the reasons with “because” or “so”.
+            kind: form
+        solution:
+          de: |
+            Im Sommer 1914 standen sich zwei Lager gegenüber. Die Großmächte misstrauten einander und rüsteten um die Wette. Dann erschoss ein junger Serbe den Thronfolger von Österreich-Ungarn.
+
+            Österreich-Ungarn wollte Serbien schwächen, weil es um den Zusammenhalt seines Reiches fürchtete. Deutschland half, weil es seinen wichtigsten Partner behalten wollte und sich von Feinden umringt fühlte. Russland wollte Serbien beistehen und seinen Einfluss behalten. Frankreich hielt zu Russland, weil es Deutschland fürchtete. Großbritannien griff ein, als Deutschland in das neutrale Belgien einmarschierte, weil es keinen übermächtigen Staat in Europa wollte.
+          en: |
+            In summer 1914 two camps faced each other. The great powers distrusted each other and raced to arm. Then a young Serb shot the heir to the throne of Austria-Hungary.
+
+            Austria-Hungary wanted to weaken Serbia because it feared for the unity of its empire. Germany helped because it wanted to keep its most important partner and felt surrounded by enemies. Russia wanted to stand by Serbia and keep its influence. France stood by Russia because it feared Germany. Britain stepped in when Germany marched into neutral Belgium, because it did not want one state to dominate Europe.
+scope:
+  de: |
+    Die Seite erklärt die Julikrise 1914. Das Attentat auf den Thronfolger Franz Ferdinand am 28. Juni in Sarajevo war der Anlass; Ursachen waren Bündnisse (Dreibund, Entente), Wettrüsten, Streit um Kolonien und Nationalstolz. Schritte: deutsches Hilfsversprechen an Österreich-Ungarn, Ultimatum an Serbien (48 Stunden), Antwort Serbiens, Kriegserklärung an Serbien, russische Mobilmachung, deutsche Kriegserklärungen an Russland und Frankreich, Einmarsch in Belgien, britische Kriegserklärung. Motive: Österreich-Ungarn fürchtete um sein Vielvölkerreich; Deutschland wollte seinen Partner halten, fühlte sich umringt und fürchtete Russlands wachsende Stärke; Russland wollte Serbien beistehen; Frankreich fürchtete Deutschland und hielt zu Russland; Großbritannien wollte keine Vormacht in Europa und schützte Belgiens Neutralität. Viele Menschen jubelten, andere hatten Angst. Der Krieg war nicht unausweichlich.
+  en: |
+    The page explains the July Crisis of 1914. The assassination of the heir to the throne Franz Ferdinand in Sarajevo on 28 June was the trigger; the causes were alliances (Triple Alliance, Entente), the arms race, quarrels over colonies and national pride. Steps: Germany's promise of help to Austria-Hungary, the ultimatum to Serbia (48 hours), Serbia's answer, the declaration of war on Serbia, Russia's mobilisation, Germany's declarations of war on Russia and France, the invasion of Belgium, Britain's declaration of war. Motives: Austria-Hungary feared for its empire of many peoples; Germany wanted to keep its partner, felt surrounded and feared Russia's growing strength; Russia wanted to stand by Serbia; France feared Germany and stood by Russia; Britain did not want one power to dominate Europe and protected Belgium's neutrality. Many people cheered, others were afraid. The war was not unavoidable.

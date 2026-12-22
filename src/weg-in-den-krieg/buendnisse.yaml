@@ -1,7 +1,7 @@
 title: { de: Bündnisse und Wettrüsten, en: Alliances and the arms race }
 description:
   de: "Wie Bündnisse und Wettrüsten Europa vor 1914 in zwei Lager spalteten, mit der Karte von 1914."
-  en: "How alliances and the arms race split Europe into two camps before 1914, with the map of 1914."
+  en: "How alliances and an arms race split Europe into two camps before 1914, with a map of 1914."
 competencies: [buendnisse-und-wettruesten]
 blocks:
   - type: section
@@ -18,6 +18,7 @@ blocks:
             - { name: { de: Französische Revolution, en: French Revolution }, jahr: 1789 }
             - { name: { de: Imperialismus, en: Imperialism }, jahr: 1880 }
           texte: &zs
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
@@ -41,15 +42,23 @@ blocks:
           de: |
             **Leitfrage: Warum begann 1914 ein Krieg in ganz Europa, und wo hätte man ihn noch aufhalten können?**
 
-            Im Sommer 1914 gab es in Europa sechs Großmächte. Sie misstrauten einander. Jede suchte Verbündete und rüstete auf. Auf der Karte siehst du, wer zu wem hielt.
-          en: |
-            **Key question: Why did a war across the whole of Europe begin in 1914, and where could it still have been stopped?**
+            Im Sommer 1914 gab es in Europa sechs **Großmächte**, also besonders starke Staaten: Deutschland, Österreich-Ungarn, Italien, Frankreich, Russland und Großbritannien.
 
-            In the summer of 1914 there were six great powers in Europe. They distrusted each other. Each looked for allies and built up its weapons. The map shows who stood with whom.
+            Sie misstrauten einander. Jede fürchtete, im Streit allein dazustehen. Deshalb suchte jede Verbündete und kaufte mehr Waffen.
+          en: |
+            **Key question: Why did war break out across the whole of Europe in 1914, and where could people still have stopped it?**
+
+            In the summer of 1914 there were six **great powers** in Europe, that is, especially strong states: Germany, Austria-Hungary, Italy, France, Russia and Britain.
+
+            They distrusted each other. Each feared standing alone in a quarrel. So each one looked for allies and bought more weapons.
   - type: section
     id: karte
     title: { de: Europa im Sommer 1914, en: Europe in summer 1914 }
     blocks:
+      - type: text
+        text:
+          de: "Wer hielt zu wem? Die Karte zeigt es für den Sommer 1914 und für den August 1914, als der Krieg begann. Zwei Namen brauchst du dafür: Der **Dreibund** und die **Entente** (sprich: Ongtongt) waren die beiden Lager."
+          en: "Who stood with whom? The map shows it for the summer of 1914 and for August 1914, when the war began. You need two names for this: the **Triple Alliance** and the **Entente** were the two camps."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -74,8 +83,8 @@ blocks:
                 ]
               orte: [berlin, wien, paris, london, sarajevo]
               satz:
-                de: "Sommer 1914: Deutsches Reich, Österreich-Ungarn und Italien bilden den Dreibund. Frankreich, Großbritannien und Russland sind die Entente. Belgien ist neutral."
-                en: "Summer 1914: The German Empire, Austria-Hungary and Italy form the Triple Alliance. France, Britain and Russia are the Entente. Belgium is neutral."
+                de: "Sommer 1914: Deutschland, Österreich-Ungarn und Italien bilden den Dreibund. Frankreich, Großbritannien und Russland bilden die Entente. Belgien ist neutral, es will also zu keinem Lager gehören."
+                en: "Summer 1914: Germany, Austria-Hungary and Italy form the Triple Alliance. France, Britain and Russia form the Entente. Belgium is neutral, which means it wants to belong to neither camp."
             - id: krieg
               name: { de: "August 1914", en: "August 1914" }
               gebiete:
@@ -92,8 +101,8 @@ blocks:
                 ]
               orte: [berlin, wien, paris, london, sarajevo]
               satz:
-                de: "August 1914: Italien bleibt neutral. Deutschland marschiert durch Belgien. Belgien, Frankreich, Großbritannien, Russland und Serbien stehen gegen Deutschland und Österreich-Ungarn."
-                en: "August 1914: Italy stays neutral. Germany marches through Belgium. Belgium, France, Britain, Russia and Serbia stand against Germany and Austria-Hungary."
+                de: "August 1914: Italien bleibt neutral und kämpft nicht mit. Deutschland marschiert durch Belgien. Deshalb stehen nun Belgien, Frankreich, Großbritannien, Russland und Serbien gegen Deutschland und Österreich-Ungarn."
+                en: "August 1914: Italy stays neutral and does not fight. Germany marches through Belgium. So Belgium, France, Britain, Russia and Serbia now stand against Germany and Austria-Hungary."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
@@ -107,24 +116,28 @@ blocks:
               }
             karte: { de: "Karte von Europa 1914.", en: "Map of Europe in 1914." }
         nojs:
-          de: "Karte von Europa. Sommer 1914: Dreibund aus Deutschem Reich, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen."
-          en: "Map of Europe. Summer 1914: Triple Alliance of the German Empire, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded."
+          de: "Karte von Europa. Sommer 1914: Dreibund aus Deutschland, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen."
+          en: "Map of Europe. Summer 1914: Triple Alliance of Germany, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded."
       - type: note
         title: { de: "Zur Karte", en: "About the map" }
         blocks:
           - type: text
             text:
-              de: "Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet, grob und ohne Gewähr. Das ist eine Darstellung, keine Quelle."
-              en: "The areas are drawn from today's borders and our own border lines, roughly and without guarantee. This is a drawing, not a source."
+              de: "Wir haben die Karte selbst gezeichnet, nach heutigen Landesgrenzen und eigenen Linien. Die Grenzen stimmen deshalb nur grob."
+              en: "We drew the map ourselves, using today's borders and our own lines. So the borders are only rough."
   - type: section
     id: ketten
     title: { de: Bündnisse als Ketten, en: Alliances as chains }
     blocks:
+      - type: text
+        text:
+          de: "Wer musste wem helfen? Die Zeichnung zeigt, welche Staaten ein Versprechen verband."
+          en: "Who had to help whom? The drawing shows which states were linked by a promise."
       - type: labelled-figure
         image: images/buendnisse-1914.svg
         alt:
-          de: "Zwei Dreiecke aus Kreisen. Links in Rot der Dreibund mit D (Deutsches Reich), Ö (Österreich-Ungarn) und I (Italien), alle drei mit durchgezogenen Linien verbunden. Rechts in Blau die Entente mit F (Frankreich), R (Russland) und GB (Großbritannien). F und R sind mit einer durchgezogenen Linie verbunden, GB mit F und R nur mit gepunkteten Linien."
-          en: "Two triangles of circles. On the left in red the Triple Alliance with D (German Empire), Ö (Austria-Hungary) and I (Italy), all three joined by solid lines. On the right in blue the Entente with F (France), R (Russia) and GB (Britain). F and R are joined by a solid line, GB to F and R only by dotted lines."
+          de: "Zwei Dreiecke aus Kreisen. Links in Rot der Dreibund mit D (Deutschland), Ö (Österreich-Ungarn) und I (Italien), alle drei mit durchgezogenen Linien verbunden. Rechts in Blau die Entente mit F (Frankreich), R (Russland) und GB (Großbritannien). F und R sind mit einer durchgezogenen Linie verbunden, GB mit F und R nur mit gepunkteten Linien."
+          en: "Two triangles of circles. On the left in red the Triple Alliance with D (Germany), Ö (Austria-Hungary) and I (Italy), all three joined by solid lines. On the right in blue the Entente with F (France), R (Russia) and GB (Britain). F and R are joined by a solid line, GB to F and R only by dotted lines."
         caption:
           de: "Zeichnung: Die Bündnisse von 1914. Durchgezogen heißt: feste Beistandspflicht. Gepunktet heißt: Verständigung ohne feste Pflicht."
           en: "Drawing: The alliances of 1914. Solid means a firm duty to help. Dotted means an understanding without a firm duty."
@@ -132,7 +145,7 @@ blocks:
         author: Oliver Jägle
         licence: CC-BY-4.0
         labels:
-          - { marker: D, x: 15, y: 25, text: { de: Deutsches Reich, en: German Empire } }
+          - { marker: D, x: 15, y: 25, text: { de: Deutschland, en: Germany } }
           - { marker: "Ö", x: 35, y: 25, text: { de: Österreich-Ungarn, en: Austria-Hungary } }
           - { marker: I, x: 25, y: 64, text: { de: Italien, en: Italy } }
           - { marker: F, x: 65.5, y: 25, text: { de: Frankreich, en: France } }
@@ -141,9 +154,25 @@ blocks:
       - type: text
         text:
           de: |
-            Der **Dreibund** (seit 1882) und die **Entente** (Frankreich und Russland 1892, mit Großbritannien 1904 und 1907) waren **Bündnisse**: Wer einen Partner angriff, bekam es mit allen zu tun. Zugleich gab es ein **Wettrüsten**: Das Deutsche Reich baute eine große Kriegsflotte und Großbritannien baute noch mehr Schiffe. Alle Großmächte vergrößerten ihre Heere.
+            **Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen.
+
+            **Die Antwort darauf.** Frankreich und Russland fürchteten das starke Deutschland. Deshalb verbündeten sie sich 1892. Großbritannien einigte sich 1904 mit Frankreich und 1907 mit Russland, auch weil ihm die neue deutsche Flotte Sorgen machte. Zusammen hießen die drei die **Entente**.
+
+            **Die Folge.** Wer einen Staat angriff, musste damit rechnen, dass dessen Partner halfen. So konnte aus einem kleinen Streit ein großer Krieg werden.
+
+            **Das Wettrüsten.** Deutschland baute eine große Kriegsflotte, weil es als Weltmacht gelten wollte. Großbritannien ist eine Insel und brauchte seine Schiffe zum Schutz. Deshalb baute es noch mehr. Auch die Heere der Großmächte wuchsen, denn keine wollte schwächer sein als die anderen.
+
+            Wie sahen Menschen damals diesen Wettlauf? Das zeigt die Karikatur, eine gezeichnete Kritik mit Übertreibung.
           en: |
-            The **Triple Alliance** (since 1882) and the **Entente** (France and Russia in 1892, with Britain in 1904 and 1907) were **alliances**: whoever attacked one partner had to deal with all of them. At the same time there was an **arms race**: the German Empire built a large war fleet and Britain built even more ships. All the great powers made their armies bigger.
+            **Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. This way Germany did not want to stand alone.
+
+            **The answer to it.** France and Russia feared strong Germany. So they became allies in 1892. Britain reached agreements with France in 1904 and with Russia in 1907, partly because the new German fleet worried it. Together the three were called the **Entente**.
+
+            **The result.** Whoever attacked a state had to expect its partners to help. So a small quarrel could become a big war.
+
+            **The arms race.** Germany built a large war fleet because it wanted to count as a world power. Britain is an island and needed its ships for protection. So it built even more. The armies of the great powers grew too, because none wanted to be weaker than the others.
+
+            How did people at the time see this race? The cartoon shows it: a drawn criticism that exaggerates.
       - type: figure
         image: images/karikatur-no-limit-1909.jpg
         alt:
@@ -153,8 +182,8 @@ blocks:
           }
         caption:
           {
-            de: "Karikatur „No Limit“ (Kein Limit), amerikanische Zeitschrift Puck, 1909: Die Mächte pokern mit Kriegsschiffen. Das ist eine Quelle, die zeigt, wie Zeitgenossen das Flottenwettrüsten sahen.",
-            en: "Cartoon “No Limit”, American magazine Puck, 1909: The powers gamble with warships. It is a source that shows how contemporaries saw the naval arms race.",
+            de: "Karikatur „No Limit“ (Kein Limit) aus der amerikanischen Zeitschrift Puck, 1909: Die Mächte pokern mit Kriegsschiffen. Das Bild ist eine Quelle. Es zeigt, wie Menschen damals den Wettlauf der Flotten sahen.",
+            en: "Cartoon “No Limit” from the American magazine Puck, 1909: The powers play poker with warships. The picture is a source. It shows how people at the time saw the naval race.",
           }
         source: "https://commons.wikimedia.org/wiki/File:Naval-race-1909.jpg"
         author: "Louis M. Glackens (Puck)"
@@ -170,8 +199,8 @@ blocks:
         term: { de: Wettrüsten, en: Arms race }
         explanation:
           {
-            de: "Mehrere Staaten kaufen oder bauen immer mehr Waffen, weil jeder nicht schwächer sein will als der andere.",
-            en: "Several states buy or build more and more weapons because none wants to be weaker than the others.",
+            de: "Staaten kaufen oder bauen immer mehr Waffen, weil keiner schwächer sein will als die anderen.",
+            en: "States buy or build more and more weapons because none wants to be weaker than the others.",
           }
       - type: definition
         term: { de: Großmacht, en: Great power }
@@ -188,17 +217,13 @@ blocks:
         id: bund-zuordnen
         text:
           {
-            de: "Ordne zu: Welche Staaten gehörten zu welchem Lager, und was ist ein Wettrüsten?",
+            de: "Ordne zu: Welche Staaten gehörten zu welchem Lager, und was bedeutet Wettrüsten?",
             en: "Match: which states belonged to which camp, and what is an arms race?",
           }
         pairs:
           - {
               left: { de: Dreibund, en: Triple Alliance },
-              right:
-                {
-                  de: "Deutsches Reich, Österreich-Ungarn und Italien",
-                  en: "German Empire, Austria-Hungary and Italy",
-                },
+              right: { de: "Deutschland, Österreich-Ungarn und Italien", en: "Germany, Austria-Hungary and Italy" },
             }
           - {
               left: { de: Entente, en: Entente },
@@ -216,58 +241,58 @@ blocks:
           - { de: "Ein Vertrag, der alle Kriege in Europa verbietet", en: "A treaty that forbids all wars in Europe" }
         explanation:
           {
-            de: "Der Dreibund verband das Deutsche Reich, Österreich-Ungarn und Italien. Frankreich, Russland und Großbritannien standen in der Entente. Beim Wettrüsten steigert jede Seite ihre Rüstung, weil sie der anderen misstraut.",
-            en: "The Triple Alliance joined the German Empire, Austria-Hungary and Italy. France, Russia and Britain stood in the Entente. In an arms race each side increases its weapons because it distrusts the other.",
+            de: "Im Dreibund waren Deutschland, Österreich-Ungarn und Italien. Frankreich, Russland und Großbritannien bildeten die Entente. Beim Wettrüsten kauft jede Seite mehr Waffen, weil sie der anderen misstraut.",
+            en: "Germany, Austria-Hungary and Italy were in the Triple Alliance. France, Russia and Britain formed the Entente. In an arms race each side gets more weapons because it distrusts the other.",
           }
       - type: single-choice
         id: kettenreaktion
         text:
-          de: Serbien wird von Österreich-Ungarn bedroht, und Russland hat Serbien Hilfe versprochen. Welche Folge ist wegen der Bündnisse von 1914 am wahrscheinlichsten?
-          en: Serbia is threatened by Austria-Hungary, and Russia has promised Serbia help. Which result is most likely because of the alliances of 1914?
+          de: "1914 bedroht Österreich-Ungarn Serbien, und Russland hat Serbien Hilfe versprochen. Was konnte wegen der Bündnisse am ehesten folgen?"
+          en: "In 1914 Austria-Hungary threatens Serbia, and Russia has promised Serbia help. What was most likely to follow because of the alliances?"
         options:
           - text:
-              de: Eine britische Seeblockade hielt Importe fern, und auf den Feldern fehlten Männer und Dünger.
-              en: A British naval blockade kept imports out, and the fields lacked men and fertiliser.
+              de: Nur Österreich-Ungarn und Russland kämpfen, weil Serbien die anderen Mächte nicht betrifft.
+              en: Only Austria-Hungary and Russia fight, because Serbia does not concern the other powers.
+            correct: false
+            info:
+              de: Beide Staaten hatten Verbündete. Überlege, wer ihnen beistehen wollte.
+              en: Both states had allies. Think about who wanted to stand by them.
+          - text:
+              de: Auch Deutschland und Frankreich werden hineingezogen, weil sie zu ihren Partnern halten.
+              en: Germany and France are drawn in as well, because they stand by their partners.
             correct: true
             info:
-              de: "Richtig: Mehrere Gründe wirkten zusammen."
-              en: "Right: several reasons worked together."
+              de: "Richtig: Deutschland hielt zu Österreich-Ungarn, Frankreich zu Russland."
+              en: "Right: Germany stood by Austria-Hungary, and France by Russia."
           - text:
-              de: Das Reich verkaufte sein Getreide an die Entente, um Waffen zu bezahlen.
-              en: The Reich sold its grain to the Entente to pay for weapons.
+              de: Die Verbündeten beider Seiten bleiben zu Hause und zwingen die Gegner zu Gesprächen.
+              en: The allies on both sides stay at home and force the opponents to talk.
             correct: false
             info:
-              de: Es stand im Krieg mit der Entente.
-              en: It was at war with the Entente.
+              de: Die Bündnisse waren Versprechen zu helfen, nicht zu vermitteln.
+              en: The alliances were promises to help, not to mediate.
           - text:
-              de: Die Soldaten in Frankreich bekamen alle Lebensmittel, sodass nichts übrig blieb.
-              en: The soldiers in France received all the food so nothing was left.
+              de: Deutschland stellt sich an die Seite Russlands, damit Österreich-Ungarn nachgibt.
+              en: Germany takes Russia's side so that Austria-Hungary gives in.
             correct: false
             info:
-              de: Auch Soldaten bekamen oft zu wenig.
-              en: Soldiers too often got too little.
-          - text:
-              de: Die Bauern lieferten freiwillig weniger ab, weil sie den Krieg ablehnten.
-              en: The farmers voluntarily delivered less because they rejected the war.
-            correct: false
-            info:
-              de: Sie hatten zu wenig Arbeitskräfte und Dünger.
-              en: They lacked workers and fertiliser.
+              de: Prüfe auf der Karte, mit wem Deutschland verbündet war.
+              en: Check on the map who Germany was allied with.
         explanation:
-          de: Seeblockade, fehlende Arbeitskräfte und schlechte Ernten wirkten zusammen.
-          en: Naval blockade, missing workers and bad harvests worked together.
+          de: "Die Bündnisse zogen weitere Staaten in den Streit: Aus zwei Gegnern konnten viele werden."
+          en: "The alliances pulled more states into the quarrel: two opponents could turn into many."
       - type: true-false
         id: italien-neutral
         text:
           {
-            de: "Im August 1914 zog Italien als Partner des Deutschen Reiches in den Krieg.",
-            en: "In August 1914 Italy went to war as a partner of the German Empire.",
+            de: "Im August 1914 zog Italien als Partner Deutschlands in den Krieg.",
+            en: "In August 1914 Italy went to war as a partner of Germany.",
           }
         answer: false
         explanation:
           {
-            de: "Italien blieb zunächst neutral. Es sagte, der Dreibund verlange nur Hilfe, wenn jemand angegriffen werde. 1915 trat es auf der Seite der Entente in den Krieg ein.",
-            en: "Italy stayed neutral at first. It said that the alliance only required help if someone was attacked. In 1915 it joined the war on the side of the Entente.",
+            de: "Italien blieb zuerst neutral. Seine Regierung sagte: Der Dreibund verlangt nur Hilfe, wenn ein Partner angegriffen wird. 1915 trat Italien dann auf der Seite der Entente in den Krieg ein.",
+            en: "Italy stayed neutral at first. Its government said that the alliance only required help if a partner was attacked. In 1915 Italy then joined the war on the side of the Entente.",
           }
       - type: multiple-choice
         id: wettruesten-folgen
@@ -283,6 +308,13 @@ blocks:
               de: Ja, so schaukelt sich das Wettrüsten auf.
               en: Yes, that is how an arms race escalates.
           - text:
+              de: Die Heere werden kleiner, weil stärkere Waffen den Krieg unwahrscheinlicher machen.
+              en: Armies shrink because stronger weapons make war less likely.
+            correct: false
+            info:
+              de: Das war die Hoffnung, aber die Heere wuchsen.
+              en: That was the hope, but the armies grew.
+          - text:
               de: Das Misstrauen wächst, auch wenn alle nur Sicherheit wollen.
               en: Distrust grows even if everyone only wants security.
             correct: true
@@ -296,13 +328,11 @@ blocks:
             info:
               de: Ja, Rüstung und Bündnisse verstärkten einander.
               en: Yes, weapons and alliances strengthened each other.
-          - text:
-              de: Die Heere werden kleiner, weil stärkere Waffen den Krieg unwahrscheinlicher machen.
-              en: Armies shrink because stronger weapons make war less likely.
-            correct: false
-            info:
-              de: Das war die Hoffnung, aber die Heere wuchsen.
-              en: That was the hope, but the armies grew.
         explanation:
           de: Aufrüstung sollte schützen, machte die anderen aber misstrauisch.
           en: Building up arms was meant to protect but made the others suspicious.
+scope:
+  de: |
+    Die Seite erklärt, wie Europa vor 1914 in zwei Lager zerfiel. Großmächte waren Deutschland, Österreich-Ungarn, Italien, Frankreich, Russland und Großbritannien. Dreibund (1882): Deutschland, Österreich-Ungarn, Italien. Entente: Frankreich und Russland (1892), dazu Verständigungen Großbritanniens mit Frankreich (1904) und Russland (1907). Motive: Jede Macht wollte im Streit nicht allein stehen; Frankreich und Russland fürchteten Deutschland; die deutsche Flotte beunruhigte Großbritannien. Wettrüsten: Deutschland wollte mit seiner Flotte als Weltmacht gelten, die Inselmacht Großbritannien baute noch mehr Schiffe, die Heere wuchsen. Folge: Ein kleiner Streit konnte viele Staaten hineinziehen. Italien blieb im August 1914 neutral und trat 1915 auf der Seite der Entente in den Krieg ein.
+  en: |
+    The page explains how Europe split into two camps before 1914. The great powers were Germany, Austria-Hungary, Italy, France, Russia and Britain. Triple Alliance (1882): Germany, Austria-Hungary, Italy. Entente: France and Russia (1892), plus Britain's agreements with France (1904) and Russia (1907). Motives: no power wanted to stand alone in a quarrel; France and Russia feared Germany; the German fleet worried Britain. Arms race: Germany wanted its fleet to make it count as a world power, the island power Britain built even more ships, armies grew. Result: a small quarrel could pull in many states. Italy stayed neutral in August 1914 and joined the war on the side of the Entente in 1915.
