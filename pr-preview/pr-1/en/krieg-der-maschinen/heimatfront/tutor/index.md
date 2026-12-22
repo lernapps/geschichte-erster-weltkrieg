@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The First World War�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,41 +47,55 @@ How the war changed life at home: hunger, ration cards and women's work.
 
 **Key question: How did soldiers and families experience the war?**
 
-The war did not only happen at the front. At home, too, it decided everyday life. Anna, Karl's invented sister, answers him in the winter of 1916. Her letter is based on real letters of the time.
+Soldiers at the front were not the only ones who experienced the war. At home, on the **home front**, it changed everyday life too. A letter shows how. Karl's sister Anna answers him in the winter of 1916. Anna is invented, but her letter is based on real letters of the time.
 
-> Dear Karl, bread is only available with ration coupons now, and the bread is dry and tastes of potatoes. We have not seen meat for weeks. We eat swedes in the morning, at noon and in the evening. I work in the factory now, filling shells. The money hardly lasts. The children cry from hunger. When are you coming home? Your Anna
+> Dear Karl, we can only get bread with ration coupons now. It is dry and tastes of potatoes. We have not seen meat for weeks. We eat swedes in the morning, at noon and in the evening. I work in the factory now, filling shells. The money hardly lasts. The children cry from hunger. When are you coming home? Your Anna
 >
 > – Anna (invented, based on letters of the time), Letter to Karl, 1916
+
+The source card answers the question: what kind of text is Anna's letter? **Swedes**, which Anna writes about, are a vegetable that was often fed to animals.
 
 Source card for Anna's letter:
 - **What?** | Letter (invented, based on real letters)
 - **Who?** | Anna, a factory worker
 - **When?** | Winter 1916
 - **For whom?** | for her brother at the front
-- **Why?** | She tells how things are at home and asks about him.
-- **Relic or retelling?** | Rebuilt, so a retelling. Real letters would be relics.
+- **Why?** | She wants to tell him about daily life and to know when he is coming home.
+- **Relic or retelling?** | Anna's letter is rebuilt, so it is a retelling. A real letter would be a relic.
 
 ### Life at home
 
-Britain blocked the seas with its ships. As a result hardly any food reached Germany, and many men were missing in the fields. From 1915 there were **ration cards**. In the winter of 1916/17 many went hungry because the potato harvest was bad and there were almost only swedes. Women took over the men's work, in factories, trams and on farms. At the start of the war the Kaiser had said that he knew no parties any more, only Germans. Later people quarrelled again, and many went on strike.
+**Why was there so little to eat?** Britain wanted Germany to give up. So British ships closed the sea routes. This is called a **naval blockade**. Hardly any food arrived from abroad any more. At the same time, the fields lacked men and fertiliser.
 
-Picture: Black-and-white photo of a tram. Women in uniform stand on the platform, children and passers-by stand in front. Caption: Photo: Women as tram conductors in Bordeaux (France), 1916. In all warring countries women took over men's work.
+**Hunger.** From 1915 there were **ration cards**, so that the scarce food could be shared out. In the winter of 1916/17 the potato harvest was bad. Many people went hungry and ate almost nothing but swedes.
 
-Picture: Poster: A man in a waistcoat with the British flag points his finger at the viewer. Behind him stands a line of soldiers with a gap. Caption: British recruiting poster “Who's absent? Is it you?”, about 1915. Posters like this were meant to move men to join up. There was such propaganda in Germany too.
+**Women's work.** The men were at the front, but the work was still there. The army needed weapons, and families needed money. So many women worked in factories, on the trams and on farms. Many kept going because they were thinking of their husbands and sons at the front and believed their country had to defend itself.
+
+The photo shows one of these new jobs.
+
+Picture: Black-and-white photo of a tram. Women in uniform stand on the platform, children and passers-by stand in front. Caption: Photo: Women work as tram conductors in Bordeaux (France), 1916. In all countries at war, women took over men's work.
+
+How did governments get people to take part? They needed more and more soldiers and a lot of money. So they used posters. Such advertising for an opinion or a goal is called **propaganda**.
+
+Picture: Poster: A man in a waistcoat with the British flag points his finger at the viewer. Behind him stands a line of soldiers with a gap. Caption: British recruiting poster “Who's absent? Is it you?”, about 1915. The poster was meant to make men join the army.
+
+Postcards showed the war too. How did they present the death of a soldier?
 
 Picture: Coloured postcard: A soldier with a pack kneels at a wooden cross in a meadow. Below it says “Ich hatt' einen Kameraden!”. Caption: Field post card “Ich hatt' einen Kameraden” (after a well-known song), about 1915. Soldiers and families sent such printed cards.
 
-In Germany, too, posters asked people for money: a poster of 1917 shows a large sword above a landscape and calls on people to subscribe to war bonds. You can find it in the [Library of Congress collection](https://www.loc.gov/pictures/item/2004665880/).
+There was propaganda in Germany too. A poster of 1917 shows a large sword above a landscape. It calls on people to buy **war bonds**: they were to lend the state money for the war. You can find the poster in the [Library of Congress collection](https://www.loc.gov/pictures/item/2004665880/).
 
 - **Home front**: All those at home who carry the war: through work, hunger, worry and doing without.
 
 - **Ration card**: A card with coupons. It sets how much of a good a person may buy.
 
+Did people in Germany stick together? At the start of the war Kaiser Wilhelm II wanted exactly that, because he needed everyone's support for the war.
+
 > I no longer know any parties, I only know Germans.
 >
 > – Kaiser Wilhelm II, Speech of the Kaiser, 1914
 
-Retelling (today): This is called the “truce within the walls” (Burgfrieden). The parties promised not to quarrel during the war. The longer the war lasted, the less the truce held.
+Retelling (today): This is called the “truce within the walls” (Burgfrieden). The parties promised not to quarrel during the war, because most of them believed Germany had to defend itself. But the war went on, and hunger and exhaustion grew. So the quarrels returned. Many people **went on strike**, that is, they stopped working, because they wanted enough to eat and peace.
 
 ### Practice
 
@@ -93,28 +109,28 @@ Retelling (today): This is called the “truce within the walls” (Burgfrieden)
 
 ### Exercise heimat-veraenderung
 
-- Task: Anna writes: “Bread is only available with coupons, I fill shells.” What does her letter show about the home front? Choose everything that is true.
+- Task: The invented Anna writes from Germany in 1916: “We can only get bread with ration coupons now.” And: “I work in the factory now, filling shells.” What does this show about the home front? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Food was short and was rationed. – Yes, hence the coupons.
-  - ✓ Women took over work in the arms industry. – Yes, because many men were at the front.
-  - ✓ Fighting depended on work at home. – Yes, the front needed supplies.
-  - ✗ Wages rose in the war, so families coped well. – Anna writes that money hardly lasts.
-- Solution: Food was short and was rationed.; Women took over work in the arms industry.; Fighting depended on work at home.
-- Explanation: A letter shows everyday life: shortage, new work and worry about the family.
+  - ✗ Wages rose so much that families managed well. – Anna writes that the money hardly lasts.
+  - ✓ Food was so short that it had to be rationed. – Yes, that is why there were coupons.
+  - ✓ Women worked in factories that made weapons. – Yes, because many men were at the front.
+  - ✓ The soldiers depended on the work of people at home. – Yes, the front needed supplies such as shells.
+- Solution: Food was so short that it had to be rationed.; Women worked in factories that made weapons.; The soldiers depended on the work of people at home.
+- Explanation: A letter shows everyday life: little food, new work and worry about the family.
 - Link: [../?via=tutor#heimat-veraenderung](../?via=tutor#heimat-veraenderung)
 
 ### Exercise warum-hunger
 
-- Task: Why did many people in the German Empire go hungry in the winter of 1916/17?
+- Task: Why did many people in Germany go hungry in the winter of 1916/17?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A British naval blockade kept imports out, and the fields lacked men and fertiliser. – Right: several reasons worked together.
-  - ✗ The Reich sold its grain to the Entente to pay for weapons. – It was at war with the Entente.
-  - ✗ The soldiers in France received all the food so nothing was left. – Soldiers too often got too little.
-  - ✗ The farmers voluntarily delivered less because they rejected the war. – Workers and fertiliser were missing.
-- Solution: A British naval blockade kept imports out, and the fields lacked men and fertiliser.
-- Explanation: Naval blockade, missing workers and bad harvests worked together.
+  - ✗ Germany sold its grain to the Entente, that is, to its enemies, in order to pay for weapons. – Germany was at war with the Entente and did not trade with it.
+  - ✓ British ships closed the sea routes, and the fields lacked both men and fertiliser. – Right: several reasons worked together.
+  - ✗ The soldiers in France received all of the food, so that nothing at all was left at home. – Soldiers often got too little as well.
+  - ✗ The farmers chose to hand over less food because they had rejected the war from the start. – Above all, workers and fertiliser were missing.
+- Solution: British ships closed the sea routes, and the fields lacked both men and fertiliser.
+- Explanation: Together, the naval blockade, missing workers and bad harvests led to hunger.
 - Link: [../?via=tutor#warum-hunger](../?via=tutor#warum-hunger)
 
 ### Exercise quelle-darstellung

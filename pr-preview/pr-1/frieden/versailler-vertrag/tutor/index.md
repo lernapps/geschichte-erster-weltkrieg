@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Erste Welt
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,30 +47,42 @@ Was im Vertrag von 1919 stand und warum viele Deutsche ihn ablehnten, aus deutsc
 
 **Leitfrage: War der Frieden von 1919 gerecht?**
 
-Am 11. November 1918 schwiegen die Waffen: Das Deutsche Reich unterschrieb einen Waffenstillstand. Danach verhandelten die Sieger in Paris über den Frieden. Das Deutsche Reich durfte nicht mitverhandeln, nur schriftliche Einwände schicken. Am 28. Juni 1919 musste es im Schloss von Versailles den **Versailler Vertrag** unterschreiben.
+Deutschland und seine Verbündeten konnten den Krieg nicht mehr gewinnen. Deshalb unterschrieb Deutschland am 11. November 1918 einen **Waffenstillstand**: Die Kämpfe hörten auf.
+
+Danach berieten die Sieger in Paris über den Frieden. Deutschland durfte nicht mitverhandeln, sondern nur schriftlich Einwände schicken. Am 28. Juni 1919 unterschrieb es im Schloss von Versailles den **Versailler Vertrag**. Es tat das unter Druck, weil die Sieger sonst weitergekämpft hätten.
+
+Was musste Deutschland laut dem Vertrag abgeben, leisten und anerkennen? Die Tabelle zeigt die wichtigsten Bestimmungen. Reparationen sind Zahlungen für Kriegsschäden. Wehrpflicht heißt, dass Männer Soldat werden müssen. Der Völkerbund war ein neuer Bund von Staaten.
 
 Die wichtigsten Bestimmungen:
 - Bestimmung | Inhalt
 - Gebiete | Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen, außerdem Nordschleswig und Eupen-Malmedy. Danzig und das Saargebiet kamen unter den Völkerbund. Alle Kolonien gingen verloren.
 - Heer | Höchstens 100 000 Soldaten, keine Panzer, keine Flugzeuge, keine Wehrpflicht.
-- Geld | Reparationen: Das Reich muss die Schäden der Sieger bezahlen. Die Höhe wurde später festgelegt.
-- Schuld | Artikel 231: Das Deutsche Reich und seine Verbündeten tragen die Verantwortung für alle Schäden des Krieges.
+- Geld | Reparationen: Deutschland muss für die Schäden der Sieger bezahlen. Wie viel, wurde später festgelegt.
+- Schuld | Artikel 231: Deutschland und seine Verbündeten tragen die Verantwortung für alle Schäden des Krieges.
 
-Bild: Gemälde des Spiegelsaals von Versailles: Delegierte sitzen an langen Tischen unter hohen Fenstern und Kronleuchtern. Bildunterschrift: Gemälde von William Orpen: Die Unterzeichnung des Friedens im Spiegelsaal von Versailles am 28. Juni 1919. Ein Gemälde ist eine Darstellung des Malers, kein Foto.
+Bild: Gemälde des Spiegelsaals von Versailles: Delegierte sitzen an langen Tischen unter hohen Fenstern und Kronleuchtern. Bildunterschrift: Gemälde von William Orpen: Die Unterzeichnung des Friedens im Spiegelsaal von Versailles am 28. Juni 1919. Es ist kein Foto: Der Maler entschied selbst, was man sieht und wie es wirkt.
 
 ### Zwei Sichten
+
+**Die deutsche Sicht:** Wie klang die Ablehnung in Deutschland? Philipp Scheidemann führte damals die Regierung. Er wollte den Vertrag nicht unterschreiben, weil er ihn für unerträglich hielt. Er verglich ihn mit Fesseln.
 
 > Welche Hand müßte nicht verdorren, die sich und uns in diese Fesseln legt?
 >
 > – Philipp Scheidemann, Rede in der Nationalversammlung, 1919
 
-> Lieber Bruder, bei uns im Norden sind die Dörfer zerstört, und die Felder sind voller Granaten. Wir wollen nie wieder, dass die Deutschen uns angreifen. Wer soll das alles bezahlen? Wir sagen: die, die den Krieg begonnen haben. Louis
+**Die französische Sicht:** Warum wollten viele Franzosen harte Bedingungen? Der folgende Brief ist erfunden. Er zeigt, wie ein französischer Soldat denken konnte.
+
+> Lieber Bruder, bei uns im Norden sind die Dörfer zerstört, und auf den Feldern liegen überall Granaten. Die Deutschen sollen uns nie wieder angreifen können. Und wer soll das alles bezahlen? Wir sagen: die, die den Krieg begonnen haben. Louis
 >
 > – Louis (erfunden, nach Stimmen der Zeit), Brief (aus dem Französischen übertragen), 1919
 
 Bild: Schwarz-weiß-Foto einer riesigen Menschenmenge vor dem Reichstagsgebäude. Bildunterschrift: Foto: Demonstration vor dem Reichstag gegen den Versailler Vertrag, 15. Mai 1919. Das Foto zeigt die Empörung vieler Deutscher.
 
-Viele Deutsche nannten den Vertrag ein **Diktat**, weil sie nicht mitverhandeln durften. Sie fanden den Schuldartikel ungerecht. In Frankreich waren im Norden Städte und Dörfer zerstört. Viele Franzosen wollten Sicherheit und Ersatz für die Schäden. Beide Sichten gab es. Ob der Vertrag zu hart oder zu mild war, beurteilen Historiker bis heute verschieden.
+**Warum lehnten viele Deutsche den Vertrag ab?** Sie nannten ihn ein **Diktat**, weil sie nicht mitverhandeln durften. Den Schuldartikel 231 fanden sie ungerecht, denn viele glaubten, Deutschland habe sich nur verteidigt. Außerdem belasteten sie die verlorenen Gebiete und die Zahlungen.
+
+**Warum wollten viele Franzosen so harte Bedingungen?** Im Norden Frankreichs waren Städte und Dörfer zerstört. Deshalb wollten sie Ersatz für die Schäden. Sie fürchteten auch einen neuen Angriff und wollten Deutschland deshalb schwächen.
+
+**War der Vertrag gerecht?** Die Antwort hing davon ab, wen man fragte. Ob er zu hart oder zu mild war, beurteilen Historikerinnen und Historiker bis heute verschieden.
 
 - **Reparationen**: Zahlungen, mit denen der Verlierer die Schäden des Krieges ersetzen soll.
 
@@ -88,54 +102,54 @@ Viele Deutsche nannten den Vertrag ein **Diktat**, weil sie nicht mitverhandeln 
 
 ### Aufgabe bestimmungen
 
-- Aufgabe: Ein deutscher Politiker liest 1919 den Vertrag. Was stand dort? Wähle alles, was stimmt.
+- Aufgabe: Ein deutscher Politiker liest 1919 den Versailler Vertrag. Was steht darin? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Reich verliert Elsass-Lothringen und seine Kolonien. – Ja, auch Gebiete im Osten gingen an Polen.
-  - ✓ Das Heer wird auf wenige Soldaten begrenzt, ohne Panzer und Flugzeuge. – Ja, das Reich sollte keinen Angriff mehr führen können.
-  - ✓ Das Reich zahlt Reparationen und trägt laut Artikel 231 die Verantwortung für die Schäden. – Ja, das empfanden viele als besonders ungerecht.
-  - ✗ Das Reich bleibt in den Grenzen von 1914, muss aber Reparationen zahlen. – Es verlor Gebiete.
-- Lösung: Das Reich verliert Elsass-Lothringen und seine Kolonien.; Das Heer wird auf wenige Soldaten begrenzt, ohne Panzer und Flugzeuge.; Das Reich zahlt Reparationen und trägt laut Artikel 231 die Verantwortung für die Schäden.
-- Erklärung: Gebiete, Heer, Geld und Schuld waren die vier großen Punkte.
+  - ✗ Deutschland behält die Grenzen von 1914, muss aber Reparationen zahlen. – Deutschland verlor Gebiete.
+  - ✓ Deutschland verliert Elsass-Lothringen und alle seine Kolonien. – Ja, und im Osten gingen Gebiete an Polen.
+  - ✓ Das Heer wird stark verkleinert und darf keine Panzer und Flugzeuge haben. – Ja, Deutschland sollte nicht mehr angreifen können.
+  - ✓ Deutschland zahlt Reparationen und trägt Verantwortung für die Schäden. – Ja, den Schuldartikel empfanden viele als besonders ungerecht.
+- Lösung: Deutschland verliert Elsass-Lothringen und alle seine Kolonien.; Das Heer wird stark verkleinert und darf keine Panzer und Flugzeuge haben.; Deutschland zahlt Reparationen und trägt Verantwortung für die Schäden.
+- Erklärung: Der Vertrag regelte vor allem vier Dinge, nämlich Gebiete, Heer, Geld und Verantwortung.
 - Link: [../?via=tutor#bestimmungen](../?via=tutor#bestimmungen)
 
 ### Aufgabe heer-grenze
 
-- Aufgabe: Wie viele Soldaten durfte das deutsche Heer nach dem Vertrag höchstens haben?
+- Aufgabe: Wie viele Soldaten durfte das deutsche Heer nach dem Versailler Vertrag höchstens haben?
 - Antwortformat: eine Zahl eintippen (Soldaten)
 - Lösung: 100 000 Soldaten
-- Erklärung: Erlaubt waren 100 000 Soldaten, ohne Panzer und Flugzeuge. Vor dem Krieg waren es viele mehr.
+- Erklärung: Erlaubt waren nur 100 000 Soldaten, ohne Panzer und Flugzeuge, weil Deutschland niemanden mehr angreifen können sollte.
 - Link: [../?via=tutor#heer-grenze](../?via=tutor#heer-grenze)
 
 ### Aufgabe warum-ablehnung
 
-- Aufgabe: Warum lehnten viele Deutsche den Vertrag ab?
+- Aufgabe: Warum lehnten viele Deutsche den Versailler Vertrag ab?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie durften nur schriftlich Einwände schicken und sahen im Schuldartikel eine Ungerechtigkeit. – Richtig, das nannten sie „Diktat“.
-  - ✗ Sie wollten die Kolonien behalten, obwohl diese seit Jahren verloren waren. – Die Kolonien waren ein Teil, aber nicht der Hauptgrund.
-  - ✗ Sie glaubten, der Vertrag verlange, dass Deutschland keine Industrie mehr hat. – Die Industrie blieb.
-  - ✗ Sie hielten den Vertrag für zu mild, weil Frankreich weniger zahlen musste. – Sie empfanden ihn als zu hart.
-- Lösung: Sie durften nur schriftlich Einwände schicken und sahen im Schuldartikel eine Ungerechtigkeit.
-- Erklärung: Die Ablehnung kam aus dem Gefühl der Ungerechtigkeit und aus der Last durch Gebietsverlust und Zahlungen.
+  - ✗ Sie wollten vor allem die Kolonien behalten, weil dort die meisten Deutschen lebten. – Die meisten Deutschen lebten nicht in den Kolonien.
+  - ✗ Sie glaubten, der Vertrag verbiete Deutschland künftig jede Industrie. – Ein Verbot der Industrie stand nicht im Vertrag.
+  - ✓ Sie durften nicht mitverhandeln und sollten die Verantwortung für die Schäden tragen. – Richtig: Deshalb sprachen viele von einem Diktat.
+  - ✗ Sie hielten ihn für zu mild, weil Frankreich kaum Ersatz für Schäden bekam. – Die meisten Deutschen fanden den Vertrag zu hart, und Frankreich sollte Ersatz bekommen.
+- Lösung: Sie durften nicht mitverhandeln und sollten die Verantwortung für die Schäden tragen.
+- Erklärung: Viele fühlten sich ungerecht behandelt. Dazu kam die Last durch verlorene Gebiete und Zahlungen.
 - Link: [../?via=tutor#warum-ablehnung](../?via=tutor#warum-ablehnung)
 
 ### Aufgabe sicht-aussage
 
-- Aufgabe: Welche Sicht gehört zu welcher Aussage?
+- Aufgabe: 1919 wird über den Versailler Vertrag gestritten. Aus welcher Sicht spricht jemand? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Wir durften nicht mitverhandeln, das ist ein Diktat.“ – deutsche Sicht; „Unsere Dörfer sind zerstört, wir wollen Ersatz und Sicherheit.“ – französische Sicht
-- Erklärung: Gerecht oder nicht: Das hing davon ab, aus wessen Sicht man schaute.
+- Erklärung: Wer verhandeln wollte und nicht durfte, war Deutschland. Die zerstörten Dörfer lagen in Frankreich.
 - Link: [../?via=tutor#sicht-aussage](../?via=tutor#sicht-aussage)
 
 ### Aufgabe urteil
 
-- Aufgabe: Dein Urteil: War der Frieden von 1919 gerecht? Welche Antwort begründet am besten?
+- Aufgabe: War der Versailler Vertrag gerecht? Welches Urteil ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Frankreich wollte Sicherheit und Ersatz, Deutschland sah sich ungerecht behandelt. – Gut: Das Urteil nennt beide Sichten und begründet.
-  - ✗ Der Frieden war gerecht, weil der Verlierer des Krieges nie mitreden darf. – Das ist keine Begründung für Gerechtigkeit.
-  - ✗ Der Frieden war ungerecht, weil allein Frankreich vom Krieg profitierte. – Das stimmt nicht: Auch Polen und andere bekamen Gebiete.
-- Lösung: Frankreich wollte Sicherheit und Ersatz, Deutschland sah sich ungerecht behandelt.
-- Erklärung: Ein gutes Urteil nennt Gründe und beide Sichten.
+  - ✗ Er war gerecht, denn wer einen Krieg verliert, darf über den Frieden nie mitreden. – Das ist nur eine Behauptung. Sie erklärt nicht, was daran gerecht sein soll.
+  - ✓ Teils: Frankreichs Schäden verlangten Ersatz, doch Deutschland durfte nicht mitreden. – Gut begründet: Das Urteil wägt beide Sichten ab.
+  - ✗ Er war ungerecht, denn allein Frankreich bekam durch den Vertrag neue Gebiete. – Das stimmt nicht: Auch Polen und andere Staaten bekamen Gebiete.
+- Lösung: Teils: Frankreichs Schäden verlangten Ersatz, doch Deutschland durfte nicht mitreden.
+- Erklärung: Ein gutes Urteil stützt sich auf Tatsachen und berücksichtigt, was beide Seiten erlebt hatten.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

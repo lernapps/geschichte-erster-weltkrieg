@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The First World War�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,9 +47,15 @@ Reading a war memorial as a trace: how the dead were and are remembered.
 
 **Key question: How do we remember the war today?**
 
-Almost every village in Germany, France and Britain has a memorial to the dead of the First World War. Usually names are on it. A monument is a **trace**: it shows not only the war but also how people afterwards wanted to remember it. Look for such a monument in your village or at the cemetery and read its inscription.
+Almost every village in Germany, France and Britain has a **monument** to the dead of the First World War, often with their names. Families had lost sons, fathers and brothers. Many of the dead were buried far away. So people at home wanted a place to mourn.
 
-In the 1920s people often wrote “To the heroes” on such stones. That said: the death was a sacrifice for the fatherland. After the Second World War many places added to or replaced the inscription. Today it often says “A warning for peace” or “To the victims of war and violence”. Every year in November there is the **People's Day of Mourning** (Volkstrauertag), when people remember the dead. In France and Britain 11 November is a day of remembrance because on that day in 1918 the guns fell silent.
+A monument is a **trace**: it recalls the war and also shows how people afterwards wanted to remember it. Look for such a monument in your village or at the cemetery and read its **inscription**, that is, the words on it.
+
+**What is written on the stones?** In the 1920s people often wrote “To the heroes” on them. In this way they said: the soldiers gave their lives for the fatherland. Many wanted to believe that the death had a meaning.
+
+**A new view.** The Second World War followed from 1939 to 1945. Afterwards many people wanted to warn against war. So in many places the inscription was added to or replaced. Today it often says “A warning for peace” or “To the victims of war and violence”.
+
+**Days of remembrance.** In Germany people remember the dead every November on the **People's Day of Mourning** (Volkstrauertag). In France and Britain 11 November is a day of remembrance, because on that day in 1918 the guns fell silent.
 
 - **Monument**: A structure or stone meant to remember people or events.
 
@@ -63,12 +71,14 @@ In the 1920s people often wrote “To the heroes” on such stones. That said: t
 
 - Exercise `heute-suchen` (below)
 
+- Exercise `lage-und-gruende` (below)
+
 ### Exercise inschrift-haltung
 
-- Task: Which attitude does the inscription show?
+- Task: These inscriptions are on monuments to the war dead. What do they want to say?
 - Answer format: match each item on the left with one on the right
 - Solution: “To the heroes of our parish” – It honours death as a sacrifice for the fatherland.; “A warning for peace” – It warns against waging war again.; “To the victims of war and violence” – It remembers all who suffered.
-- Explanation: The same kind of monument can say very different things. The inscription shows how the time looked at the war.
+- Explanation: Monuments can say very different things. The inscription shows how people at that time looked at the war.
 - Link: [../?via=tutor#inschrift-haltung](../?via=tutor#inschrift-haltung)
 
 ### Exercise denkmal-spur
@@ -76,11 +86,11 @@ In the 1920s people often wrote “To the heroes” on such stones. That said: t
 - Task: A monument from 1925 says “To the heroes of our parish”. What can be concluded from it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ People at the time wanted to honour the dead as a sacrifice for the fatherland. – Right: the inscription shows the attitude of the time.
-  - ✗ All people in the village thought the same about the war in 1925. – A monument shows the attitude of those who built it, not of all.
-  - ✗ The village had been especially successful in the war and had won. – A monument says nothing about victories.
-  - ✗ The parish wanted war never to be waged again. – That would rather be “A warning for peace”.
-- Solution: People at the time wanted to honour the dead as a sacrifice for the fatherland.
+  - ✗ All the people in the village thought exactly the same about the war. – A monument shows the attitude of those who built it, not of everyone.
+  - ✗ The village had been especially successful and belonged to the winners. – The inscription honours the dead and says nothing about a victory.
+  - ✗ The parish wanted to warn people never to wage a war ever again. – “A warning for peace” would fit that better.
+  - ✓ The builders wanted to honour the dead as people who gave their lives for their country. – Right: the inscription shows the attitude of the builders.
+- Solution: The builders wanted to honour the dead as people who gave their lives for their country.
 - Explanation: A monument is a trace: it shows how its builders wanted to remember.
 - Link: [../?via=tutor#denkmal-spur](../?via=tutor#denkmal-spur)
 
@@ -94,13 +104,26 @@ In the 1920s people often wrote “To the heroes” on such stones. That said: t
 
 ### Exercise heute-suchen
 
-- Task: You compare two monuments in your village, one from 1925 and one from 1990. How can you tell how remembering has changed? Choose everything that helps.
-- Answer format: choose one answer
+- Task: You compare two war monuments, one from 1925 and one from 1990. How can you tell how remembering has changed? Choose everything that helps.
+- Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Lenin used a situation that war, hunger and discontent had already prepared. – Right: tell causes and trigger apart.
-  - ✗ The revolution only came because the Tsar ruled too weakly and no longer had an army. – The army fought, but soldiers refused orders.
-  - ✗ The revolution came because neighbouring states had conquered Russia with money and weapons. – That is not true.
-  - ✗ The revolution came because Russia had won the war and the people wanted more rights. – Russia suffered defeats.
-- Solution: Lenin used a situation that war, hunger and discontent had already prepared.
-- Explanation: War and hunger were causes, the strikes in Petrograd the trigger.
+  - ✓ From the inscriptions and what they say about death in war. – Yes, the inscription shows the attitude of the builders.
+  - ✗ From the stones and how hard and how expensive each of them is. – The stone says little about how people wanted to remember.
+  - ✓ From whom they remember, for example only soldiers or all victims. – Yes, that shows whose suffering people wanted to see.
+  - ✓ From the years they were built and what people had lived through before. – Yes, the Second World War changed how many people saw things.
+- Solution: From the inscriptions and what they say about death in war.; From whom they remember, for example only soldiers or all victims.; From the years they were built and what people had lived through before.
+- Explanation: The inscription, the year and the question of who is remembered turn the stone into a source.
 - Link: [../?via=tutor#heute-suchen](../?via=tutor#heute-suchen)
+
+### Exercise lage-und-gruende
+
+- Task: Describe in your own words what the situation of the soldiers at the front and of the families at home was like in the First World War, and what made people keep going for a long time and later often go on strike.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I describe the soldiers' situation, for example trenches, wet and constant danger to life. Source: [/krieg-der-maschinen/stellungskrieg/#graben](../../../krieg-der-maschinen/stellungskrieg/#graben)
+  - P2 (content) I give reasons why the soldiers stayed, such as orders and punishment, their country or their comrades. Source: [/krieg-der-maschinen/stellungskrieg/#graben](../../../krieg-der-maschinen/stellungskrieg/#graben)
+  - P3 (content) I describe the situation at home, for example hunger and new work for women. Source: [/krieg-der-maschinen/heimatfront/#heimat](../../../krieg-der-maschinen/heimatfront/#heimat)
+  - P4 (content) I explain why people at home carried on and why many later went on strike. Source: [/krieg-der-maschinen/heimatfront/#heimat](../../../krieg-der-maschinen/heimatfront/#heimat)
+- Model answer: On the Western Front the soldiers lay in wet, muddy trenches. Their lives were constantly in danger, and the front hardly moved. Still they stayed, because they had to obey orders and running away was harshly punished. Many also believed they were defending their country and did not want to let their comrades down. At home there was hunger, because British ships closed the sea routes and the fields lacked men and fertiliser. Many women took over the men's work, because families needed money and soldiers needed weapons. Many kept going because they thought of their relatives at the front and believed their country had to defend itself. As the war went on and on, hunger and exhaustion grew. So many went on strike: they wanted enough to eat and peace.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

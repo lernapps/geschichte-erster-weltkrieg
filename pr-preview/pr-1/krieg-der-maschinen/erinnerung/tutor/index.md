@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Erste Welt
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,15 +41,21 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Erinnerung an den Ersten Weltkrieg“
 
-Ein Kriegerdenkmal als Spur lesen: wie früher und heute an die Toten erinnert wird.
+Ein Kriegerdenkmal als Spur lesen: wie man früher an die Toten erinnerte und wie man es heute tut.
 
 ### Ein Denkmal im Ort
 
 **Leitfrage: Wie erinnern wir uns heute an den Krieg?**
 
-Fast jeder Ort in Deutschland, Frankreich und Großbritannien hat ein Denkmal für die Toten des Ersten Weltkriegs. Meist stehen Namen darauf. Ein Denkmal ist eine **Spur**: Es zeigt nicht nur den Krieg, sondern auch, wie Menschen danach an ihn erinnern wollten. Suche in deinem Ort oder auf dem Friedhof ein solches Denkmal und lies die Inschrift.
+In fast jedem Ort in Deutschland, Frankreich und Großbritannien steht ein **Denkmal** für die Toten des Ersten Weltkriegs, oft mit ihren Namen. Die Familien hatten Söhne, Väter und Brüder verloren. Viele Tote lagen weit weg begraben. Deshalb wollten die Menschen zu Hause einen Ort zum Trauern haben.
 
-In den 1920er Jahren schrieb man oft „Den Helden“ auf solche Steine. Das sagte: Der Tod war ein Opfer für das Vaterland. Nach dem Zweiten Weltkrieg ergänzte oder ersetzte man vielerorts die Inschrift. Heute steht oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“ dort. Jedes Jahr im November gibt es den **Volkstrauertag**, an dem man der Toten gedenkt. In Frankreich und Großbritannien ist der 11. November ein Gedenktag, weil an diesem Tag 1918 die Waffen schwiegen.
+Ein Denkmal ist eine **Spur**: Es erinnert an den Krieg und zeigt zugleich, wie die Menschen danach an ihn erinnern wollten. Suche in deinem Ort oder auf dem Friedhof ein solches Denkmal und lies die **Inschrift**, also den Text darauf.
+
+**Was steht auf den Steinen?** In den 1920er Jahren schrieb man oft „Den Helden“ darauf. Damit sagte man: Die Soldaten haben ihr Leben für das Vaterland geopfert. Viele wollten so glauben, dass der Tod einen Sinn hatte.
+
+**Ein neuer Blick.** Von 1939 bis 1945 folgte der Zweite Weltkrieg. Danach wollten viele vor Krieg warnen. Deshalb ergänzte oder ersetzte man vielerorts die Inschrift. Heute steht dort oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“.
+
+**Gedenktage.** In Deutschland denkt man jedes Jahr im November am **Volkstrauertag** an die Toten. In Frankreich und Großbritannien ist der 11. November ein Gedenktag, weil an diesem Tag 1918 die Waffen schwiegen.
 
 - **Denkmal**: Ein Bauwerk oder Stein, der an Menschen oder Ereignisse erinnern soll.
 
@@ -63,12 +71,14 @@ In den 1920er Jahren schrieb man oft „Den Helden“ auf solche Steine. Das sag
 
 - Aufgabe `heute-suchen` (unten)
 
+- Aufgabe `lage-und-gruende` (unten)
+
 ### Aufgabe inschrift-haltung
 
-- Aufgabe: Welche Haltung zeigt die Inschrift?
+- Aufgabe: Die Inschriften stehen auf Denkmälern für Kriegstote. Was wollen sie sagen?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: „Den Helden unserer Gemeinde“ – Sie ehrt den Tod als Opfer fürs Vaterland.; „Mahnung zum Frieden“ – Sie warnt davor, wieder Krieg zu führen.; „Den Opfern von Krieg und Gewalt“ – Sie erinnert an alle, die gelitten haben.
-- Erklärung: Dieselbe Art von Denkmal kann sehr Verschiedenes sagen. Die Inschrift verrät, wie die Zeit auf den Krieg blickte.
+- Erklärung: Denkmäler können sehr Verschiedenes sagen. Die Inschrift verrät, wie die Menschen damals auf den Krieg blickten.
 - Link: [../?via=tutor#inschrift-haltung](../?via=tutor#inschrift-haltung)
 
 ### Aufgabe denkmal-spur
@@ -76,11 +86,11 @@ In den 1920er Jahren schrieb man oft „Den Helden“ auf solche Steine. Das sag
 - Aufgabe: Auf einem Denkmal von 1925 steht „Den Helden unserer Gemeinde“. Was lässt sich daraus schließen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man wollte die Toten damals als Opfer für das Vaterland ehren. – Richtig: Die Inschrift zeigt die Haltung der Zeit.
-  - ✗ Alle Menschen im Ort dachten 1925 genauso über den Krieg. – Ein Denkmal zeigt die Haltung derer, die es bauten, nicht aller.
-  - ✗ Der Ort war im Krieg besonders erfolgreich und hatte gesiegt. – Ein Denkmal sagt nichts über Siege.
-  - ✗ Die Gemeinde wollte, dass nie wieder ein Krieg geführt wird. – Das wäre eher „Mahnung zum Frieden“.
-- Lösung: Man wollte die Toten damals als Opfer für das Vaterland ehren.
+  - ✗ Alle Menschen im Ort dachten 1925 genau dasselbe über den Krieg. – Ein Denkmal zeigt die Haltung derer, die es bauten, nicht die aller.
+  - ✗ Der Ort war im Krieg besonders erfolgreich und gehörte zu den Siegern. – Die Inschrift ehrt die Toten, sie sagt nichts über einen Sieg.
+  - ✗ Die Gemeinde wollte davor warnen, jemals wieder einen Krieg zu führen. – Dazu würde eher „Mahnung zum Frieden“ passen.
+  - ✓ Die Erbauer wollten die Toten als Menschen ehren, die sich für ihr Land opferten. – Richtig: Die Inschrift zeigt die Haltung der Erbauer.
+- Lösung: Die Erbauer wollten die Toten als Menschen ehren, die sich für ihr Land opferten.
 - Erklärung: Ein Denkmal ist eine Spur: Es zeigt, wie die Erbauer erinnern wollten.
 - Link: [../?via=tutor#denkmal-spur](../?via=tutor#denkmal-spur)
 
@@ -94,13 +104,26 @@ In den 1920er Jahren schrieb man oft „Den Helden“ auf solche Steine. Das sag
 
 ### Aufgabe heute-suchen
 
-- Aufgabe: Du vergleichst zwei Denkmäler in deinem Ort, eins von 1925 und eins von 1990. Woran erkennst du, wie sich das Erinnern verändert hat? Wähle alles, was hilft.
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Du vergleichst zwei Kriegerdenkmäler, eins von 1925 und eins von 1990. Woran erkennst du, wie sich das Erinnern verändert hat? Wähle alles, was hilft.
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten. – Richtig: Ursachen und Anlass unterscheiden.
-  - ✗ Die Revolution kam nur, weil der Zar zu schwach regierte und keine Armee mehr hatte. – Die Armee kämpfte, aber Soldaten verweigerten Befehle.
-  - ✗ Die Revolution kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten. – Das trifft nicht zu.
-  - ✗ Die Revolution kam, weil Russland den Krieg gewonnen hatte und das Volk mehr Rechte wollte. – Russland erlitt Niederlagen.
-- Lösung: Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten.
-- Erklärung: Krieg und Hunger waren Ursachen, die Streiks in Petrograd der Anlass.
+  - ✓ An den Inschriften und daran, was sie über den Tod im Krieg sagen. – Ja, die Inschrift zeigt die Haltung der Erbauer.
+  - ✗ An den Steinen und daran, wie hart und wie teuer sie jeweils sind. – Der Stein sagt wenig darüber, wie man erinnern wollte.
+  - ✓ Daran, an wen sie erinnern, etwa nur an Soldaten oder an alle Opfer. – Ja, das zeigt, wessen Leid man sehen wollte.
+  - ✓ An den Baujahren und daran, was die Menschen davor erlebt hatten. – Ja, der Zweite Weltkrieg veränderte den Blick vieler Menschen.
+- Lösung: An den Inschriften und daran, was sie über den Tod im Krieg sagen.; Daran, an wen sie erinnern, etwa nur an Soldaten oder an alle Opfer.; An den Baujahren und daran, was die Menschen davor erlebt hatten.
+- Erklärung: Inschrift, Baujahr und die Frage, an wen erinnert wird, machen aus dem Stein eine Quelle.
 - Link: [../?via=tutor#heute-suchen](../?via=tutor#heute-suchen)
+
+### Aufgabe lage-und-gruende
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage der Soldaten an der Front und der Familien zu Hause im Ersten Weltkrieg war und was die Menschen dazu brachte, lange durchzuhalten und später oft zu streiken.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich beschreibe die Lage der Soldaten, zum Beispiel Gräben, Nässe und ständige Lebensgefahr. Quelle: [/krieg-der-maschinen/stellungskrieg/#graben](../../../krieg-der-maschinen/stellungskrieg/#graben)
+  - P2 (Inhalt) Ich nenne Gründe, warum die Soldaten blieben, etwa Befehle und Strafen, ihr Land oder ihre Kameraden. Quelle: [/krieg-der-maschinen/stellungskrieg/#graben](../../../krieg-der-maschinen/stellungskrieg/#graben)
+  - P3 (Inhalt) Ich beschreibe die Lage zu Hause, zum Beispiel Hunger und neue Arbeit für Frauen. Quelle: [/krieg-der-maschinen/heimatfront/#heimat](../../../krieg-der-maschinen/heimatfront/#heimat)
+  - P4 (Inhalt) Ich erkläre, warum die Menschen zu Hause weitermachten und warum viele später streikten. Quelle: [/krieg-der-maschinen/heimatfront/#heimat](../../../krieg-der-maschinen/heimatfront/#heimat)
+- Musterantwort: An der Westfront lagen die Soldaten in nassen, schlammigen Gräben. Sie waren ständig in Lebensgefahr, und die Front bewegte sich kaum. Trotzdem blieben sie, weil sie Befehle befolgen mussten und Flucht hart bestraft wurde. Viele glaubten auch, dass sie ihr Land verteidigen, und wollten ihre Kameraden nicht im Stich lassen. Zu Hause herrschte Hunger, weil britische Schiffe die Seewege sperrten und auf den Feldern Männer und Dünger fehlten. Viele Frauen übernahmen die Arbeit der Männer, weil die Familien Geld und die Soldaten Waffen brauchten. Viele hielten durch, weil sie an ihre Angehörigen an der Front dachten und glaubten, ihr Land müsse sich verteidigen. Als der Krieg immer länger dauerte, wuchsen Hunger und Erschöpfung. Deshalb streikten viele: Sie wollten genug zu essen und Frieden.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

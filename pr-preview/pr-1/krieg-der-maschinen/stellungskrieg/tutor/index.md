@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Erste Welt
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Stellungskrieg und Materialschlacht“
 
-Warum der Krieg an der Westfront in Gräben erstarrte, und was ein Soldat in einem Brief davon erzählt.
+Warum die Soldaten an der Westfront in Gräben festsaßen und was sie darüber nach Hause schrieben.
 
 ### Von Karls Brief
 
@@ -47,33 +49,49 @@ Interaktiv: Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. D
 
 **Leitfrage: Wie erlebten Soldaten und Familien den Krieg, und wie erinnern wir uns heute an ihn?**
 
-Im Sommer 1914 glaubten viele, der Krieg sei bald vorbei. Karl, ein erfundener Soldat, schreibt im Winter 1914 an seine Schwester Anna. Sein Brief stützt sich auf echte Feldpostbriefe.
+Im Sommer 1914 glaubten viele, der Krieg sei bald vorbei. Doch im Winter kämpften die Soldaten immer noch. Wie es ihnen dabei ging, erfährst du aus Briefen. Die Post zwischen Soldaten und ihren Familien heißt **Feldpost**.
 
-> Liebe Anna, wir liegen jetzt in einem Graben in Frankreich, bis zu den Knien im Wasser. Der Feind liegt keine hundert Schritt entfernt in seinem Graben. Wer den Kopf hebt, wird beschossen. Nachts zieht der Regen in die Decken. Zu Weihnachten sind wir noch hier. Schick mir bitte Strümpfe. Dein Karl
+Karl ist ein erfundener deutscher Soldat. Er schreibt seiner Schwester Anna. Sein Brief stützt sich auf echte Feldpostbriefe.
+
+> Liebe Anna, wir liegen jetzt in einem Graben in Frankreich, bis zu den Knien im Wasser. Der Feind liegt keine hundert Schritt entfernt in seinem Graben. Wer den Kopf hebt, auf den wird geschossen. Nachts dringt der Regen in die Decken. Auch an Weihnachten werden wir noch hier sein. Schick mir bitte Strümpfe. Dein Karl
 >
 > – Karl (erfunden, nach Feldpostbriefen), Feldpostbrief an Anna, 1914
+
+Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten. Eine **Darstellung** erzählt erst später davon.
 
 Quellenkärtchen zu Karls Brief:
 - **Was?** | Feldpostbrief (erfunden, nach echten Briefen)
 - **Wer?** | Karl, Soldat an der Westfront
 - **Wann?** | Winter 1914
 - **Für wen?** | für seine Schwester Anna
-- **Warum?** | Er berichtet und bittet um Sachen.
-- **Überrest oder Tradition?** | Ein Brief aus der Zeit ist ein Überrest. Dieser hier ist nachgebaut, also eine Darstellung.
+- **Warum?** | Er will Anna berichten und braucht Strümpfe.
+- **Überrest oder Tradition?** | Ein echter Brief aus der Zeit ist ein Überrest. Karls Brief ist nachgebaut, also eine Darstellung.
 
 ### Der Graben
 
-Bild: Schwarz-weiß-Foto eines schmalen, tiefen Grabens mit Holzverkleidung. Ein Soldat mit Helm und Gewehr hält Wache, die anderen ruhen sich erschöpft aus. Bildunterschrift: Erschöpfte britische Soldaten schlafen im Graben (Somme, 1916). Laut Imperial War Museum schlafen sie. Ein Foto ist eine Quelle, sie zeigt nur einen Augenblick.
+**Warum Gräben?** Die **Front** ist die Linie, an der gekämpft wird. Im Westen verlief sie durch Belgien und Frankreich. Die deutsche Regierung wollte Frankreich besiegen. Die Franzosen wollten die Deutschen aus ihrem Land vertreiben, und Großbritannien half ihnen. Keine Seite wollte nachgeben.
 
-Bild: Querschnitt durch eine Front. Links ein Graben mit Schützen hinter Sandsäcken (1), davor Stacheldraht (2), in der Mitte der Niemandsland mit einem Granattrichter (3), rechts der gegnerische Graben (4) und ein Unterstand (5) im Boden. Bildunterschrift: Zeichnung: Querschnitt durch die Front. Beschriftungen: 1 Schützengraben, 2 Stacheldraht, 3 Niemandsland mit Granattrichter, 4 Gegnerischer Graben, 5 Unterstand
+Ein Angriff über freies Feld war aber sehr gefährlich, weil Maschinengewehre und Geschütze die Angreifer trafen. Deshalb gruben sich die Soldaten beider Seiten ein. Das Foto zeigt, wie es in einem solchen Graben aussah.
 
-An der Westfront verlief ein Netz von Gräben von der Nordsee bis zur Schweiz. Das nennt man **Stellungskrieg**: Die Fronten bewegten sich monatelang kaum. Maschinengewehre und Artillerie machten jeden Angriff über freies Feld sehr gefährlich. Beide Seiten setzten darum immer mehr Material ein: Granaten, Gas, später Panzer und Flugzeuge. Das nennt man **Materialschlacht**. Bei Verdun im Jahr 1916 starben in rund zehn Monaten Hunderttausende Soldaten, und die Front verschob sich kaum.
+Bild: Schwarz-weiß-Foto eines schmalen, tiefen Grabens mit Holzverkleidung. Ein Soldat mit Helm und Gewehr hält Wache, die anderen ruhen sich erschöpft aus. Bildunterschrift: Britische Soldaten schlafen erschöpft im Graben (an der Somme, einem Fluss in Frankreich, 1916). Das Foto ist eine Quelle, zeigt aber nur einen Augenblick.
+
+Wie war eine Front mit Gräben aufgebaut? Die Zeichnung zeigt es von der Seite. Zwischen den Gräben lag das **Niemandsland**, das keiner Seite gehörte. Granaten rissen dort Löcher in den Boden, die **Granattrichter**. Ein **Unterstand** ist ein Schutzraum in der Erde.
+
+Bild: Querschnitt durch eine Front. Links ein Graben mit Schützen hinter Sandsäcken (1), davor Stacheldraht (2), in der Mitte das Niemandsland mit einem Granattrichter (3), rechts der gegnerische Graben (4) und ein Unterstand (5) im Boden. Bildunterschrift: Zeichnung: Querschnitt durch die Front. Beschriftungen: 1 Schützengraben, 2 Stacheldraht, 3 Niemandsland mit Granattrichter, 4 Gegnerischer Graben, 5 Unterstand
+
+**Stellungskrieg.** An der Westfront zog sich ein Netz von Gräben von der Nordsee bis zur Schweiz. Die Front bewegte sich monatelang kaum. Das nennt man **Stellungskrieg**.
+
+**Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich starben 1916 in rund zehn Monaten Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
+
+**Warum blieben die Soldaten?** Sie mussten Befehle befolgen, und wer weglief, wurde hart bestraft. Viele glaubten auch, dass sie ihr Land verteidigen. Und viele wollten ihre Kameraden nicht im Stich lassen.
 
 - **Stellungskrieg**: Beide Seiten liegen lange in befestigten Stellungen, und die Front bewegt sich kaum.
 
 - **Materialschlacht**: Eine Schlacht, in der es vor allem auf die Menge an Waffen, Munition und Nachschub ankommt.
 
-> Lieber Bruder, der Schlamm ist überall. Wir haben hartes Brot gegessen. Die Kanonen schweigen nie. Aber hier hat mir jemand gesagt, dass die Deutschen genauso frieren wie wir. Ich denke an unseren Vater. Louis
+Wie erlebte ein Soldat auf der anderen Seite den Krieg? Louis ist ein erfundener französischer Soldat. Er schreibt seinem Bruder.
+
+> Lieber Bruder, der Schlamm ist überall. Wir haben hartes Brot gegessen. Die Kanonen schweigen nie. Aber jemand hier hat mir gesagt, dass die Deutschen genauso frieren wie wir. Ich denke an unseren Vater. Louis
 >
 > – Louis (erfunden, nach Feldpostbriefen), Brief an seinen Bruder (aus dem Französischen übertragen), 1915
 
@@ -92,20 +110,20 @@ An der Westfront verlief ein Netz von Gräben von der Nordsee bis zur Schweiz. D
 - Aufgabe: Ein Offizier befiehlt 1915 den Angriff über freies Feld auf einen Graben mit Maschinengewehren. Was ist die wahrscheinlichste Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sehr hohe Verluste, aber kaum Geländegewinn, weshalb sich beide Seiten eingruben. – Richtig: Die Verteidigung war stärker als der Angriff.
   - ✗ Der Angriff gelingt leicht, weil Soldaten mit Gewehren schneller sind als Maschinengewehre. – Maschinengewehre schossen viel schneller.
-  - ✗ Der Gegner zieht sich zurück, weil ein Graben im Winter nicht zu halten ist. – Gräben wurden das ganze Jahr gehalten.
-  - ✗ Der Angriff gelingt nur, wenn vorher die Kavallerie die Gräben überreitet. – Pferde hatten im Maschinengewehrfeuer keine Chance.
-- Lösung: Sehr hohe Verluste, aber kaum Geländegewinn, weshalb sich beide Seiten eingruben.
-- Erklärung: Neue Waffen machten den Angriff sehr verlustreich. Darum erstarrte die Front.
+  - ✗ Der Gegner zieht sich zurück, weil man einen Graben im Winter nicht halten kann. – Die Soldaten hielten Gräben das ganze Jahr.
+  - ✓ Sehr viele Angreifer sterben, und sie gewinnen kaum Land, weil die Verteidiger geschützt sind. – Richtig: Verteidigen war leichter als Angreifen.
+  - ✗ Der Angriff gelingt nur, wenn vorher Reiter auf Pferden die Gräben überrennen. – Pferde hatten gegen Maschinengewehre keine Chance.
+- Lösung: Sehr viele Angreifer sterben, und sie gewinnen kaum Land, weil die Verteidiger geschützt sind.
+- Erklärung: Beim Angriff starben sehr viele Soldaten. Deshalb blieben beide Seiten in den Gräben, und die Front bewegte sich kaum.
 - Link: [../?via=tutor#warum-graeben](../?via=tutor#warum-graeben)
 
 ### Aufgabe perspektiven
 
-- Aufgabe: Welcher Brief passt zu welcher Aussage? Achte auf Wortlaut und Ort.
+- Aufgabe: Karl ist deutscher Soldat, Louis französischer Soldat, Karls Schwester Anna lebt zu Hause. Aus wessen Brief stammt der Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Der Feind liegt keine hundert Schritt entfernt.“ – Karls Brief; „Hier hat mir jemand gesagt, dass die Deutschen genauso frieren.“ – Louis' Brief; „Ich fülle in der Fabrik Granaten.“ – Annas Brief
-- Erklärung: Karl und Louis schreiben von der Front, Anna von zu Hause. Louis sieht im Gegner einen Menschen mit denselben Sorgen.
+- Lösung: „Der Feind liegt keine hundert Schritt entfernt.“ – Karls Brief; „Jemand hier hat mir gesagt, dass die Deutschen genauso frieren wie wir.“ – Louis' Brief; „Ich arbeite jetzt in der Fabrik und fülle Granaten.“ – Annas Brief
+- Erklärung: Karl und Louis schreiben von der Front, Anna von zu Hause. Louis merkt, dass die Gegner genauso leiden wie er.
 - Link: [../?via=tutor#perspektiven](../?via=tutor#perspektiven)
 
 ### Aufgabe industrieller-krieg
@@ -113,12 +131,12 @@ An der Westfront verlief ein Netz von Gräben von der Nordsee bis zur Schweiz. D
 - Aufgabe: Was machte den Ersten Weltkrieg zu einem industriellen Krieg? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Fabriken lieferten Granaten und Maschinengewehre in so großer Menge, dass Schlachten Tage dauerten. – Ja, die Masse an Material entschied.
-  - ✓ Eisenbahnen brachten Soldaten und Nachschub in kurzer Zeit an die Front. – Ja, ohne Eisenbahn ging nichts.
-  - ✓ Neue Waffen wie Giftgas, Panzer und Flugzeuge wurden im Krieg entwickelt. – Ja, Technik veränderte das Kämpfen.
-  - ✗ Wer mutiger war, gewann die Schlachten, weil Technik kaum eine Rolle spielte. – Technik und Material spielten die größte Rolle.
-- Lösung: Fabriken lieferten Granaten und Maschinengewehre in so großer Menge, dass Schlachten Tage dauerten.; Eisenbahnen brachten Soldaten und Nachschub in kurzer Zeit an die Front.; Neue Waffen wie Giftgas, Panzer und Flugzeuge wurden im Krieg entwickelt.
-- Erklärung: Industrie, Eisenbahn und neue Waffen machten den Krieg zu einem Krieg der Maschinen.
+  - ✓ Fabriken lieferten so viele Granaten, dass die Geschütze tagelang schießen konnten. – Ja, auf die Menge an Material kam es an.
+  - ✗ Wer mutiger war, gewann die Schlachten, weil die Technik dabei kaum eine Rolle spielte. – Technik und Material spielten eine sehr große Rolle.
+  - ✓ Eisenbahnen brachten Soldaten, Waffen und Nachschub in kurzer Zeit an die Front. – Ja, die Eisenbahn war für den Nachschub sehr wichtig.
+  - ✓ Im Krieg setzte man neue Waffen wie Giftgas und Panzer und auch Flugzeuge ein. – Ja, die Technik veränderte das Kämpfen.
+- Lösung: Fabriken lieferten so viele Granaten, dass die Geschütze tagelang schießen konnten.; Eisenbahnen brachten Soldaten, Waffen und Nachschub in kurzer Zeit an die Front.; Im Krieg setzte man neue Waffen wie Giftgas und Panzer und auch Flugzeuge ein.
+- Erklärung: Fabriken, Eisenbahnen und neue Waffen machten aus dem Krieg einen Krieg der Maschinen.
 - Link: [../?via=tutor#industrieller-krieg](../?via=tutor#industrieller-krieg)
 
 ### Aufgabe verdun-front
@@ -126,5 +144,5 @@ An der Westfront verlief ein Netz von Gräben von der Nordsee bis zur Schweiz. D
 - Aufgabe: Bei Verdun 1916 verschob sich die Front kaum, obwohl Hunderttausende Soldaten starben.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Das ist das Bild der Materialschlacht: sehr hohe Verluste, sehr wenig Geländegewinn.
+- Erklärung: So sah eine Materialschlacht aus: Sehr viele Soldaten starben, aber keine Seite gewann viel Land.
 - Link: [../?via=tutor#verdun-front](../?via=tutor#verdun-front)

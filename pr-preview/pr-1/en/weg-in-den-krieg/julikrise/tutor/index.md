@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The First World War�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -43,29 +45,51 @@ From the assassination in Sarajevo to the declarations of war: how one event bec
 
 ### Five weeks in summer
 
-**Key question: Why did a war across the whole of Europe begin in 1914, and where could it still have been stopped?**
+**Key question: Why did war break out across the whole of Europe in 1914, and where could people still have stopped it?**
 
-On 28 June 1914 a young Serb shot the Austrian heir to the throne, Franz Ferdinand, and his wife Sophie in Sarajevo. That was the **trigger**. The **causes** lay deeper: alliances, the arms race, quarrels over colonies and national pride. What happened in the next five weeks is called the **July Crisis**.
+**The situation.** Europe's great powers, the especially strong states, faced each other in two camps. The **Triple Alliance** was Germany, Austria-Hungary and Italy; the **Entente** was France, Russia and Britain. They distrusted each other and raced to build up weapons.
 
-Picture: Black-and-white photo: Uniformed policemen lead a man away through a crowd in front of a building. Caption: Photo: An arrest in Sarajevo on 28 June 1914. It is often linked to the assassin. Researchers think it possible that an uninvolved bystander was arrested.
+**The assassination.** On 28 June 1914 a young Serb shot Franz Ferdinand and his wife Sophie in Sarajevo. Franz Ferdinand was the heir to the throne: he was to become emperor of Austria-Hungary. The city of Sarajevo then belonged to Austria-Hungary.
+
+**Trigger and causes.** The shots were the **trigger**: they set off the crisis. The **causes** lay deeper: alliances, the arms race, quarrels over colonies (ruled areas in distant lands) and exaggerated national pride. The five weeks after the assassination are called the **July Crisis**.
+
+Picture: Black-and-white photo: Uniformed policemen lead a man away through a crowd in front of a building. Caption: Photo: an arrest in Sarajevo on 28 June 1914. People often say it shows the assassin. But researchers think the police may have led away an uninvolved bystander.
 
 - **Trigger**: The event that sets something off. It does not explain on its own why things went so far.
 
 - **Cause**: A reason that has worked for a long time and makes an event possible at all.
 
-### The crisis in telegrams
+### The crisis step by step
 
-The governments sent each other telegrams and notes. Here is what they did and said, retold in our own words (a retelling, not the original texts).
+How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The timeline tells the most important steps in our own words.
 
-- 1914-07-05: Blank cheque – The German Empire promises Austria-Hungary help, whatever it does against Serbia.
-- 1914-07-23: Ultimatum – Austria-Hungary gives Serbia 48 hours to meet very harsh demands.
-- 1914-07-25: Serbia's answer – Serbia accepts almost everything. Austria-Hungary is not satisfied.
+- 1914-07-05: Blank cheque – Germany promises Austria-Hungary help, whatever it does against Serbia. A “blank cheque” is a cheque where the other person may fill in any amount.
+- 1914-07-23: Ultimatum – Austria-Hungary makes very harsh demands of Serbia. Serbia has 48 hours. Such a final demand with a deadline is called an ultimatum.
+- 1914-07-25: Serbia's answer – Serbia accepts almost all the demands. Still, Austria-Hungary is not satisfied.
 - 1914-07-28: War on Serbia – Austria-Hungary declares war on Serbia.
-- 1914-07-30: Russia mobilises – Russia calls up its soldiers to help Serbia. The Tsar and the German Kaiser still exchange telegrams, but the armies are already on the move.
-- 1914-08-01: The Reich declares war on Russia – After Russia's mobilisation the German Empire declares war on Russia, and two days later on France.
-- 1914-08-04: Invasion of Belgium – German troops march into neutral Belgium. Britain declares war on the German Empire.
+- 1914-07-30: Russia mobilises – Russia calls up its soldiers to help Serbia. This is called mobilisation. The Tsar, Russia's emperor, and the German Kaiser still exchange telegrams. But the armies are already gathering.
+- 1914-08-01: Germany declares war on Russia – Because Russia mobilises, Germany declares war on it, and two days later also on Russia's partner France.
+- 1914-08-04: Invasion of Belgium – German troops march into Belgium, although the country is neutral and belongs to neither camp. So Britain declares war on Germany.
 
-Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, Berlin and Saint Petersburg to London and Paris. Caption: Drawing: How one spark after another reached the capitals.
+How did the crisis jump from city to city? The drawing shows it as a chain.
+
+Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, Berlin and Saint Petersburg to London and Paris. Caption: Drawing: Like a spark, the crisis reached one capital after another.
+
+### What drove the governments
+
+Why did no government stop the crisis? Each had its own worries and aims.
+
+**Austria-Hungary wanted to weaken Serbia.** Many peoples lived in this empire, including Serbs. The government feared that Serbia might stir them up and the empire would break apart. So after the assassination it wanted to strike hard.
+
+**Germany wanted to keep its partner.** Austria-Hungary was its most important ally. The German government felt surrounded by enemies and feared that Russia was getting stronger and stronger. Some thought: better war now than later. In the war the leaders wanted to defeat France quickly, before Russia was ready. So they sent their troops through Belgium.
+
+**Russia wanted to stand by Serbia.** Russians and Serbs saw each other as related peoples. The Tsar also did not want to lose his influence in south-eastern Europe.
+
+**France did not want to be alone.** In 1871 it had lost the region of Alsace-Lorraine to Germany, and it feared its strong neighbour. So it stood by Russia.
+
+**Britain did not want one state to dominate Europe.** It had promised to protect Belgium's neutrality. So the German invasion tipped the balance.
+
+**And the people?** Many cheered, others were afraid. Many believed they had to defend their country and that the war would soon be over.
 
 ### Practice
 
@@ -79,9 +103,11 @@ Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, 
 
 - Exercise `einmarsch-belgien` (below)
 
+- Exercise `julikrise-erklaeren` (below)
+
 ### Exercise julikrise-reihenfolge
 
-- Task: Put the steps of the July Crisis in the right order, from earliest to latest.
+- Task: What happened first in the July Crisis? Put the steps in order, from earliest to latest.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Shots at the heir to the throne in Sarajevo, 2. Austria-Hungary's ultimatum to Serbia, 3. Austria-Hungary declares war on Serbia, 4. Russia calls up its soldiers, 5. German troops march into Belgium
 - Explanation: The assassination was on 28 June, the ultimatum on 23 July, the declaration of war on Serbia on 28 July, Russia's mobilisation on 30 July and the invasion of Belgium on 4 August.
@@ -92,9 +118,9 @@ Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, 
 - Task: A classmate says: “The First World War only began because shots were fired in Sarajevo.” Which answer is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The shot was the trigger, but alliances and the arms race were deeper causes. – Right: trigger and causes are different things.
   - ✗ The shot was the cause, and alliances and the arms race were only the trigger. – That swaps trigger and cause.
   - ✗ The shot meant nothing because the governments had long decided on war. – The crisis only arose after the assassination.
+  - ✓ The shot was the trigger, but alliances and the arms race were deeper causes. – Right: trigger and causes are different things.
   - ✗ The shot was the only cause, for without it there would never have been war. – A trigger alone does not explain why it went so far.
 - Solution: The shot was the trigger, but alliances and the arms race were deeper causes.
 - Explanation: A trigger sets off, causes make it possible.
@@ -105,11 +131,11 @@ Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, 
 - Task: You judge: at which points could governments still have stopped the war? Choose everything that fits.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Austria-Hungary accepts Serbia's almost complete answer instead of declaring war. – Yes, there was a bridge that was not used.
-  - ✓ The German Empire advises Austria-Hungary to hold back instead of promising help. – Yes, the “blank cheque” removed the worry about consequences.
-  - ✓ Russia waits with mobilisation as long as talks are still going on. – Yes, but nobody wanted to be too late.
   - ✗ The USA steps in as early as July 1914 and forces the great powers to make peace. – The USA stayed out of the war until 1917.
-- Solution: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.; The German Empire advises Austria-Hungary to hold back instead of promising help.; Russia waits with mobilisation as long as talks are still going on.
+  - ✓ Austria-Hungary accepts Serbia's almost complete answer instead of declaring war. – Yes, an agreement was close, but the government did not use it.
+  - ✓ Germany advises Austria-Hungary to hold back instead of promising it help. – Yes, with the “blank cheque” Austria-Hungary felt safe enough to go to war.
+  - ✓ Russia waits to call up its soldiers as long as talks are still going on. – Yes, but Russia did not want to be ready too late in case of an attack.
+- Solution: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.; Germany advises Austria-Hungary to hold back instead of promising it help.; Russia waits to call up its soldiers as long as talks are still going on.
 - Explanation: There were several chances. The war was not unavoidable.
 - Link: [../?via=tutor#anhalten](../?via=tutor#anhalten)
 
@@ -118,13 +144,26 @@ Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, 
 - Task: Austria-Hungary gave Serbia a deadline for its answer. How many hours did Serbia have?
 - Answer format: type a number (hours)
 - Solution: 48 hours
-- Explanation: The deadline was two days, so 48 hours. It was very short and meant to leave Serbia no time to negotiate.
+- Explanation: Serbia had two days, so 48 hours. The deadline was very short because Serbia was not meant to have time to negotiate.
 - Link: [../?via=tutor#ultimatum-frist](../?via=tutor#ultimatum-frist)
 
 ### Exercise einmarsch-belgien
 
-- Task: Britain declared war on the German Empire after German troops had marched into neutral Belgium.
+- Task: Britain declared war on Germany after German troops had marched into neutral Belgium.
 - Answer format: choose “true” or “false”
 - Solution: The statement is true.
-- Explanation: Britain had guaranteed Belgium's neutrality. The invasion on 4 August 1914 was the reason for the British government to go to war.
+- Explanation: Britain had promised to protect Belgium's neutrality. So the invasion on 4 August 1914 was the British government's reason for going to war.
 - Link: [../?via=tutor#einmarsch-belgien](../?via=tutor#einmarsch-belgien)
+
+### Exercise julikrise-erklaeren
+
+- Task: Describe in your own words what the situation was like in summer 1914 and what made the governments go to war.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) I have described the situation: two camps, distrust, an arms race and the assassination in Sarajevo. Source: [/weg-in-den-krieg/julikrise/#einstieg](../../../weg-in-den-krieg/julikrise/#einstieg)
+  - P2 (content) I have explained what drove Austria-Hungary and Germany. Source: [/weg-in-den-krieg/julikrise/#motive](../../../weg-in-den-krieg/julikrise/#motive)
+  - P3 (content) I have explained what drove Russia, France and Britain. Source: [/weg-in-den-krieg/julikrise/#motive](../../../weg-in-den-krieg/julikrise/#motive)
+  - P4 (form) I have written in full sentences and linked the reasons with “because” or “so”.
+- Model answer: In summer 1914 two camps faced each other. The great powers distrusted each other and raced to arm. Then a young Serb shot the heir to the throne of Austria-Hungary. Austria-Hungary wanted to weaken Serbia because it feared for the unity of its empire. Germany helped because it wanted to keep its most important partner and felt surrounded by enemies. Russia wanted to stand by Serbia and keep its influence. France stood by Russia because it feared Germany. Britain stepped in when Germany marched into neutral Belgium, because it did not want one state to dominate Europe.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#julikrise-erklaeren](../?via=tutor#julikrise-erklaeren)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The First World War�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,17 +47,18 @@ Why 1917 counts as a turning point: the USA enters the war and the revolution in
 
 **Key question: Why was 1917 a turning point?**
 
-An **epoch year** is a year after which many things are different from before. 1917 counts as one. Two events changed the world.
+An **epoch year** is a turning-point year: after it, many things are different from before. 1917 counts as such a year because two events changed the world.
 
-**First:** In April 1917 the USA entered the war on the side of the Entente. The German Empire had sunk ships, American ones too, and a German telegram to Mexico became known. The USA brought many soldiers and a great deal of material.
+**First, the USA entered the war.** Germany wanted to cut Britain off from supplies. So it let its submarines sink merchant ships too, without warning. Americans also died. Then a secret German telegram became known: Germany offered Mexico an alliance against the USA. That is why the USA declared war on Germany in April 1917. They now fought on the side of the Entente, which included France and Britain, and brought many soldiers and a great deal of material.
 
-**Second:** The revolution began in Russia. The year after, Russia left the war.
+**Second, the revolution began in Russia.** The Bolsheviks, Lenin's party, took power. Because they had promised peace, Russia left the war in 1918.
 
-Two powers, two ideas:
-- Feature | USA under Wilson | Russia under Lenin
-- Form of state | Democracy, free elections | Rule of one party
-- Economy | Private property | Property belongs to the state
-- Aim | Peace through self-determination of peoples | Worldwide revolution of workers
+**Two ideas now stood against each other.** US President Wilson wanted a peace in which peoples decide for themselves which state they belong to. Lenin wanted workers to take power everywhere. How did the two states differ? The table compares them. Private property means that factories or land may belong to individual people.
+
+The USA and Soviet Russia compared:
+- Country | State, economy and aim
+- USA (Wilson) | Democracy with free elections. Private property. Aim: peace through self-determination of peoples.
+- Russia (Lenin) | Rule of one party. Property belongs to the state. Aim: worldwide revolution of workers.
 
 - **Epoch year**: A year in which so much changes that people afterwards speak of a new time.
 
@@ -73,15 +76,15 @@ Two powers, two ideas:
 
 ### Exercise epoche-gruende
 
-- Task: A classmate says: “1917 was the year the war ended and everything turned out fine.” Which parts of his sentence are true? Choose everything that is true.
+- Task: A child claims: “In 1917 the war ended and everything turned out fine.” What is really true about 1917? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In 1917 the balance of power changed because the USA entered. – Yes, a new world power intervened.
-  - ✓ In 1917 an upheaval began in Russia that ended the war in the east. – Yes, in 1918 Russia made peace with the Reich.
-  - ✓ From then on two ideas stood against each other: democracy and rule by one party. – Yes, that shaped the 20th century.
-  - ✗ In 1917 the great powers made peace, and the war was over. – The armistice only came in November 1918.
-- Solution: In 1917 the balance of power changed because the USA entered.; In 1917 an upheaval began in Russia that ended the war in the east.; From then on two ideas stood against each other: democracy and rule by one party.
-- Explanation: 1917 is a turning-point year, not an end year: the forces and ideas in the world changed.
+  - ✓ The USA entered the war and so strengthened the Entente. – Yes, with the USA a great power stepped in.
+  - ✗ The great powers made peace and ended the war. – The armistice only came in November 1918.
+  - ✓ In Russia an upheaval began, after which it left the war. – Yes, Russia made peace in 1918.
+  - ✓ With Wilson and Lenin two ideas for the world stood against each other. – Yes, this contrast shaped the 20th century for a long time.
+- Solution: The USA entered the war and so strengthened the Entente.; In Russia an upheaval began, after which it left the war.; With Wilson and Lenin two ideas for the world stood against each other.
+- Explanation: 1917 is a turning-point year because the forces and ideas in the world changed. But the war went on.
 - Link: [../?via=tutor#epoche-gruende](../?via=tutor#epoche-gruende)
 
 ### Exercise usa-warum
@@ -89,20 +92,20 @@ Two powers, two ideas:
 - Task: Why did the USA enter the war in April 1917?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ German submarines also sank ships carrying Americans, and a German telegram to Mexico became known. – Right, that tipped the mood.
-  - ✗ The USA wanted to conquer Russia after the revolution and use its raw materials. – It was about the war against the German Empire.
-  - ✗ The USA had promised help to the Triple Alliance earlier and kept its word. – The USA was not in the Triple Alliance and fought against the Reich.
-  - ✗ The USA was attacked by France and had to defend itself. – France was an ally.
-- Solution: German submarines also sank ships carrying Americans, and a German telegram to Mexico became known.
-- Explanation: The unrestricted submarine war and the telegram changed the attitude of the USA.
+  - ✗ The USA wanted to conquer Russia after the revolution and use its raw materials. – The USA did not declare war on Russia but on Germany.
+  - ✗ The USA had belonged to the Entente since 1914 and now had to keep its promise. – Until 1917 the USA did not fight and did not belong to the Entente.
+  - ✗ The USA wanted to stop France from winning the war on its own. – The USA fought on the side of France.
+  - ✓ German submarines also killed Americans, and Germany tried to win over Mexico. – Right: both turned the mood in the USA.
+- Solution: German submarines also killed Americans, and Germany tried to win over Mexico.
+- Explanation: The USA saw its people threatened at sea and its country threatened by the alliance that had been offered.
 - Link: [../?via=tutor#usa-warum](../?via=tutor#usa-warum)
 
 ### Exercise kraefte-ideen
 
-- Task: Match the idea to the power.
+- Task: Which idea of 1917 belongs to whom? Match them.
 - Answer format: match each item on the left with one on the right
 - Solution: Free elections and private property – USA; One party rules, property belongs to the state – Soviet Russia; Self-determination of peoples as the basis of peace – Wilson's demand
-- Explanation: Wilson demanded self-determination, the USA stood for democracy, Soviet Russia for rule by one party.
+- Explanation: The USA was a democracy, and its President Wilson demanded self-determination. In Soviet Russia only one party ruled.
 - Link: [../?via=tutor#kraefte-ideen](../?via=tutor#kraefte-ideen)
 
 ### Exercise krieg-ende-1917
@@ -110,5 +113,5 @@ Two powers, two ideas:
 - Task: 1917 was the year in which the First World War ended.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The war ended in November 1918 with the armistice. 1917 is a turning-point year, not an end year.
+- Explanation: The war only ended in November 1918 with the armistice. In 1917 its course changed because the USA entered and the revolution began in Russia.
 - Link: [../?via=tutor#krieg-ende-1917](../?via=tutor#krieg-ende-1917)

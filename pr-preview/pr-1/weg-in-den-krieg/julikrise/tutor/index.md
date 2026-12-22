@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Erste Welt
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,33 +41,55 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Die Julikrise 1914“
 
-Vom Attentat in Sarajevo bis zur Kriegserklärung: Wie aus einem Anlass ein Weltkrieg wurde.
+Vom Attentat in Sarajevo bis zu den Kriegserklärungen: Wie aus einem Anlass ein Weltkrieg wurde.
 
 ### Fünf Wochen im Sommer
 
 **Leitfrage: Warum begann 1914 ein Krieg in ganz Europa, und wo hätte man ihn noch aufhalten können?**
 
-Am 28. Juni 1914 erschoss in Sarajevo ein junger Serbe den österreichischen Thronfolger Franz Ferdinand und seine Frau Sophie. Das war der **Anlass**. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien und Nationalstolz. Was danach in fünf Wochen geschah, nennt man die **Julikrise**.
+**Die Lage.** Europas Großmächte, die besonders starken Staaten, standen sich in zwei Lagern gegenüber. Im **Dreibund** waren Deutschland, Österreich-Ungarn und Italien, in der **Entente** Frankreich, Russland und Großbritannien. Sie misstrauten einander und rüsteten um die Wette auf.
 
-Bild: Schwarz-weiß-Foto: Polizisten in Uniform führen einen Mann durch eine Menschenmenge vor einem Gebäude ab. Bildunterschrift: Foto: Eine Festnahme in Sarajevo am 28. Juni 1914. Oft wird sie mit dem Attentäter in Verbindung gebracht. Forschende halten es für möglich, dass ein unbeteiligter Zuschauer festgenommen wurde.
+**Das Attentat.** Am 28. Juni 1914 erschoss ein junger Serbe in Sarajevo Franz Ferdinand und seine Frau Sophie. Franz Ferdinand war der Thronfolger: Er sollte Kaiser von Österreich-Ungarn werden. Die Stadt Sarajevo gehörte damals zu Österreich-Ungarn.
+
+**Anlass und Ursachen.** Die Schüsse waren der **Anlass**, sie lösten die Krise aus. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien (beherrschte Gebiete in fernen Ländern) und übersteigerter Nationalstolz. Die fünf Wochen nach dem Attentat nennt man die **Julikrise**.
+
+Bild: Schwarz-weiß-Foto: Polizisten in Uniform führen einen Mann durch eine Menschenmenge vor einem Gebäude ab. Bildunterschrift: Foto: eine Festnahme in Sarajevo am 28. Juni 1914. Oft heißt es, das Bild zeige den Attentäter. Forschende halten es aber für möglich, dass die Polizei einen unbeteiligten Zuschauer abführte.
 
 - **Anlass**: Das Ereignis, das etwas auslöst. Es erklärt nicht allein, warum es so weit kam.
 
 - **Ursache**: Ein Grund, der schon länger wirkt und ein Ereignis überhaupt möglich macht.
 
-### Die Krise in Telegrammen
+### Die Krise Schritt für Schritt
 
-Die Regierungen schrieben sich Telegramme und Noten. Hier steht, was sie taten und was sie sich sagten, nacherzählt in eigenen Worten (Darstellung, keine Originaltexte).
+Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Der Zeitstrahl erzählt die wichtigsten Schritte in unseren Worten.
 
-- 1914-07-05: Blankoscheck – Das Deutsche Reich verspricht Österreich-Ungarn Hilfe, was auch immer es gegen Serbien tut.
-- 1914-07-23: Ultimatum – Österreich-Ungarn stellt Serbien eine Frist von 48 Stunden mit sehr harten Forderungen.
-- 1914-07-25: Serbiens Antwort – Serbien nimmt fast alles an. Österreich-Ungarn ist nicht zufrieden.
+- 1914-07-05: Blankoscheck – Deutschland verspricht Österreich-Ungarn Hilfe, egal, was es gegen Serbien tut. Ein „Blankoscheck“ ist ein Scheck, in den der andere jede Summe eintragen darf.
+- 1914-07-23: Ultimatum – Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat 48 Stunden Zeit. Eine solche letzte Forderung mit Frist heißt Ultimatum.
+- 1914-07-25: Serbiens Antwort – Serbien nimmt fast alle Forderungen an. Trotzdem ist Österreich-Ungarn nicht zufrieden.
 - 1914-07-28: Kriegserklärung an Serbien – Österreich-Ungarn erklärt Serbien den Krieg.
-- 1914-07-30: Russland mobilisiert – Russland ruft seine Soldaten zusammen, um Serbien zu helfen. Der Zar und der deutsche Kaiser schreiben sich noch Telegramme, doch die Heere sind schon unterwegs.
-- 1914-08-01: Das Reich erklärt Russland den Krieg – Nach Russlands Mobilmachung erklärt das Deutsche Reich Russland den Krieg, zwei Tage später Frankreich.
-- 1914-08-04: Einmarsch in Belgien – Deutsche Truppen marschieren in das neutrale Belgien ein. Großbritannien erklärt dem Deutschen Reich den Krieg.
+- 1914-07-30: Russland mobilisiert – Russland ruft seine Soldaten zusammen, um Serbien zu helfen. Das heißt Mobilmachung. Der Zar, Russlands Kaiser, und der deutsche Kaiser schreiben sich noch Telegramme. Doch die Heere sammeln sich schon.
+- 1914-08-01: Deutschland erklärt Russland den Krieg – Weil Russland mobilisiert, erklärt Deutschland ihm den Krieg, zwei Tage später auch Russlands Partner Frankreich.
+- 1914-08-04: Einmarsch in Belgien – Deutsche Truppen marschieren in Belgien ein, obwohl das Land neutral ist, also zu keinem Lager gehört. Deshalb erklärt Großbritannien Deutschland den Krieg.
 
-Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, Berlin und Sankt Petersburg bis nach London und Paris führen. Bildunterschrift: Zeichnung: Wie ein Funke nach dem anderen die Hauptstädte erreichte.
+Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt es als Kette.
+
+Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, Berlin und Sankt Petersburg bis nach London und Paris führen. Bildunterschrift: Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen.
+
+### Was die Regierungen antrieb
+
+Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
+
+**Österreich-Ungarn wollte Serbien schwächen.** In diesem Reich lebten viele Völker, auch Serben. Die Regierung fürchtete, Serbien könnte sie aufhetzen und das Reich zerbrechen. Deshalb wollte sie nach dem Attentat hart durchgreifen.
+
+**Deutschland wollte seinen Partner halten.** Österreich-Ungarn war sein wichtigster Verbündeter. Die deutsche Regierung fühlte sich von Feinden umringt und fürchtete, Russland werde immer stärker. Manche meinten: lieber jetzt Krieg als später. Im Krieg wollte die Führung Frankreich schnell besiegen, bevor Russland bereit war. Deshalb schickte sie ihre Truppen durch Belgien.
+
+**Russland wollte Serbien beistehen.** Russen und Serben sahen sich als verwandte Völker. Außerdem wollte der Zar seinen Einfluss in Südosteuropa nicht verlieren.
+
+**Frankreich wollte nicht allein sein.** Es hatte 1871 das Gebiet Elsass-Lothringen an Deutschland verloren und fürchtete den starken Nachbarn. Deshalb hielt es zu Russland.
+
+**Großbritannien wollte keinen übermächtigen Staat in Europa.** Es hatte Belgien versprochen, dessen Neutralität zu schützen. Der deutsche Einmarsch gab deshalb den Ausschlag.
+
+**Und die Menschen?** Viele jubelten, andere hatten Angst. Viele glaubten, sie müssten ihr Land verteidigen und der Krieg werde bald vorbei sein.
 
 ### Übung
 
@@ -79,9 +103,11 @@ Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, 
 
 - Aufgabe `einmarsch-belgien` (unten)
 
+- Aufgabe `julikrise-erklaeren` (unten)
+
 ### Aufgabe julikrise-reihenfolge
 
-- Aufgabe: Bringe die Schritte der Julikrise in die richtige Reihenfolge, vom frühesten zum spätesten.
+- Aufgabe: Was geschah in der Julikrise zuerst? Ordne die Schritte vom frühesten zum spätesten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Schüsse auf den Thronfolger in Sarajevo, 2. Ultimatum Österreich-Ungarns an Serbien, 3. Österreich-Ungarn erklärt Serbien den Krieg, 4. Russland ruft seine Soldaten zusammen, 5. Deutsche Truppen marschieren in Belgien ein
 - Erklärung: Das Attentat war am 28. Juni, das Ultimatum am 23. Juli, die Kriegserklärung an Serbien am 28. Juli, die russische Mobilmachung am 30. Juli und der Einmarsch in Belgien am 4. August.
@@ -92,9 +118,9 @@ Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, 
 - Aufgabe: Ein Mitschüler sagt: „Der Erste Weltkrieg begann nur, weil in Sarajevo geschossen wurde.“ Welche Antwort stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen. – Richtig: Anlass und Ursachen sind verschieden.
   - ✗ Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass. – Das vertauscht Anlass und Ursache.
   - ✗ Der Schuss war ohne Bedeutung, weil die Regierungen den Krieg längst beschlossen hatten. – Die Krise entstand erst nach dem Attentat.
+  - ✓ Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen. – Richtig: Anlass und Ursachen sind verschieden.
   - ✗ Der Schuss war die einzige Ursache, denn ohne ihn hätte es nie Krieg gegeben. – Ein Anlass allein erklärt nicht, warum es so weit kam.
 - Lösung: Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen.
 - Erklärung: Ein Anlass löst aus, Ursachen machen es möglich.
@@ -105,11 +131,11 @@ Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, 
 - Aufgabe: Du urteilst: An welchen Stellen hätten Regierungen den Krieg noch anhalten können? Wähle alles, was passt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären. – Ja, es gab eine Brücke, die nicht genutzt wurde.
-  - ✓ Das Deutsche Reich rät Österreich-Ungarn zur Zurückhaltung, statt Hilfe zu versprechen. – Ja, der „Blankoscheck“ nahm die Sorge vor Folgen.
-  - ✓ Russland wartet mit der Mobilmachung, solange noch verhandelt wird. – Ja, doch keiner wollte zu spät kommen.
   - ✗ Die USA greifen schon im Juli 1914 ein und zwingen die Großmächte zum Frieden. – Die USA hielten sich bis 1917 aus dem Krieg heraus.
-- Lösung: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.; Das Deutsche Reich rät Österreich-Ungarn zur Zurückhaltung, statt Hilfe zu versprechen.; Russland wartet mit der Mobilmachung, solange noch verhandelt wird.
+  - ✓ Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären. – Ja, eine Einigung war nah, doch die Regierung nutzte sie nicht.
+  - ✓ Deutschland rät Österreich-Ungarn zur Zurückhaltung, statt ihm Hilfe zu versprechen. – Ja, mit dem „Blankoscheck“ fühlte sich Österreich-Ungarn sicher genug für den Krieg.
+  - ✓ Russland wartet mit dem Zusammenrufen seiner Soldaten, solange noch verhandelt wird. – Ja, aber Russland wollte bei einem Angriff nicht zu spät bereit sein.
+- Lösung: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.; Deutschland rät Österreich-Ungarn zur Zurückhaltung, statt ihm Hilfe zu versprechen.; Russland wartet mit dem Zusammenrufen seiner Soldaten, solange noch verhandelt wird.
 - Erklärung: Es gab mehrere Gelegenheiten. Der Krieg war nicht unausweichlich.
 - Link: [../?via=tutor#anhalten](../?via=tutor#anhalten)
 
@@ -118,13 +144,26 @@ Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, 
 - Aufgabe: Österreich-Ungarn gab Serbien eine Frist für seine Antwort. Wie viele Stunden hatte Serbien Zeit?
 - Antwortformat: eine Zahl eintippen (Stunden)
 - Lösung: 48 Stunden
-- Erklärung: Die Frist betrug zwei Tage, also 48 Stunden. Sie war sehr kurz und sollte Serbien keine Zeit zum Verhandeln lassen.
+- Erklärung: Serbien hatte zwei Tage, also 48 Stunden. Die Frist war sehr kurz, weil Serbien keine Zeit zum Verhandeln haben sollte.
 - Link: [../?via=tutor#ultimatum-frist](../?via=tutor#ultimatum-frist)
 
 ### Aufgabe einmarsch-belgien
 
-- Aufgabe: Großbritannien erklärte dem Deutschen Reich den Krieg, nachdem deutsche Truppen in das neutrale Belgien einmarschiert waren.
+- Aufgabe: Großbritannien erklärte Deutschland den Krieg, nachdem deutsche Truppen in das neutrale Belgien einmarschiert waren.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt.
-- Erklärung: Großbritannien hatte die Neutralität Belgiens garantiert. Der Einmarsch am 4. August 1914 war für die britische Regierung der Grund, in den Krieg zu ziehen.
+- Erklärung: Großbritannien hatte versprochen, Belgiens Neutralität zu schützen. Deshalb war der Einmarsch am 4. August 1914 für die britische Regierung der Grund, in den Krieg zu ziehen.
 - Link: [../?via=tutor#einmarsch-belgien](../?via=tutor#einmarsch-belgien)
+
+### Aufgabe julikrise-erklaeren
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage im Sommer 1914 war und was die Regierungen dazu brachte, in den Krieg zu ziehen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Ich habe die Lage beschrieben: zwei Lager, Misstrauen, Wettrüsten und das Attentat in Sarajevo. Quelle: [/weg-in-den-krieg/julikrise/#einstieg](../../../weg-in-den-krieg/julikrise/#einstieg)
+  - P2 (Inhalt) Ich habe erklärt, was Österreich-Ungarn und Deutschland antrieb. Quelle: [/weg-in-den-krieg/julikrise/#motive](../../../weg-in-den-krieg/julikrise/#motive)
+  - P3 (Inhalt) Ich habe erklärt, was Russland, Frankreich und Großbritannien antrieb. Quelle: [/weg-in-den-krieg/julikrise/#motive](../../../weg-in-den-krieg/julikrise/#motive)
+  - P4 (Form) Ich habe in ganzen Sätzen geschrieben und die Gründe mit „weil“ oder „deshalb“ verbunden.
+- Musterantwort: Im Sommer 1914 standen sich zwei Lager gegenüber. Die Großmächte misstrauten einander und rüsteten um die Wette. Dann erschoss ein junger Serbe den Thronfolger von Österreich-Ungarn. Österreich-Ungarn wollte Serbien schwächen, weil es um den Zusammenhalt seines Reiches fürchtete. Deutschland half, weil es seinen wichtigsten Partner behalten wollte und sich von Feinden umringt fühlte. Russland wollte Serbien beistehen und seinen Einfluss behalten. Frankreich hielt zu Russland, weil es Deutschland fürchtete. Großbritannien griff ein, als Deutschland in das neutrale Belgien einmarschierte, weil es keinen übermächtigen Staat in Europa wollte.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#julikrise-erklaeren](../?via=tutor#julikrise-erklaeren)

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Der Erste Welt
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -47,20 +49,32 @@ Interaktiv: Zeitstrahl: Die Jahre 1917 bis 1919 am Ende der Neuzeit. Davor: Fran
 
 **Leitfrage: Warum war 1917 ein Wendejahr, und war der Frieden von 1919 gerecht?**
 
-Russland führte seit 1914 Krieg gegen das Deutsche Reich und Österreich-Ungarn. Millionen Soldaten waren gefallen, in den Städten fehlte Brot, und der Zar Nikolaus II. hatte fast die ganze Macht. Im Frühjahr 1917 streikten Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd. Soldaten schossen nicht mehr auf sie.
+Zuerst geht es um Russland. Dort herrschte der **Zar**, ein Kaiser mit fast unbegrenzter Macht. Er hieß Nikolaus II. und wollte seine Macht nicht teilen. Seit 1914 führte Russland Krieg gegen Deutschland und Österreich-Ungarn.
+
+**Die Soldaten** litten schwer unter diesem Krieg. Millionen waren gefallen, und ein Sieg war nicht in Sicht.
+
+**Die Menschen in den Städten** hungerten, weil Brot fehlte. Deshalb streikten im Frühjahr 1917 Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd: Sie hörten auf zu arbeiten und forderten Brot und ein Ende des Krieges.
+
+Die Soldaten in der Stadt sollten den Streik beenden. Doch viele weigerten sich, auf die Menschen zu schießen, und schlossen sich ihnen an. Auch sie hatten genug vom Krieg.
 
 ### Zwei Revolutionen im Jahr 1917
 
-- 1917-03: Februarrevolution – Streiks und Meuterei stürzen den Zaren. (Nach dem damaligen russischen Kalender war es noch Februar.) Eine Übergangsregierung führt den Krieg weiter.
-- 1917-04: Lenin kehrt zurück – Lenin, Führer der Bolschewiki, reist aus dem Exil nach Petrograd. Er fordert: Frieden, Land und Brot.
+Wie kam es, dass Russland in nur einem Jahr zweimal die Regierung wechselte? Die Zeitleiste zeigt die wichtigsten Schritte.
+
+- 1917-03: Februarrevolution – Streiks und Meuterei stürzen den Zaren. Meuterei heißt: Soldaten verweigern gemeinsam die Befehle. (Nach dem damaligen russischen Kalender war es noch Februar.) Eine Übergangsregierung regiert jetzt vorläufig.
+- 1917-04: Lenin kehrt zurück – Lenin, Führer der Partei der Bolschewiki, lebte im Exil, also im Ausland, weil er in Russland verfolgt wurde. Jetzt reist er nach Petrograd und fordert Frieden, Land und Brot.
 - 1917-11: Oktoberrevolution – Die Bolschewiki besetzen die Regierungsgebäude und übernehmen die Macht. (Nach dem damaligen russischen Kalender war es Oktober.)
-- 1918-03: Frieden von Brest-Litowsk – Russland schließt Frieden mit dem Deutschen Reich und verliert große Gebiete.
+- 1918-03: Frieden von Brest-Litowsk – Russland schließt Frieden mit Deutschland und seinen Verbündeten. Dafür verliert es große Gebiete.
+
+**Die Übergangsregierung** führte den Krieg weiter. Sie wollte Russlands Verbündete, Frankreich und Großbritannien, nicht im Stich lassen und hoffte noch auf einen Sieg. Damit enttäuschte sie viele Menschen, denn Hunger und Sterben gingen weiter. Deshalb verlor sie Rückhalt.
+
+**Die Bolschewiki** waren eine Partei, die sich auf Marx berief. Sie wollten selbst regieren und hofften auf eine Revolution der Arbeiter in der ganzen Welt. Sie versprachen Frieden für die Soldaten, Land für die Bauern und Brot für die Städte. Deshalb gewannen sie viele Anhänger. An der Macht duldeten sie aber keine Opposition, also keine anderen Parteien, die ihnen widersprachen.
+
+**Der Friede** war Lenin so wichtig, dass er den Verlust großer Gebiete hinnahm. Er brauchte Ruhe, um die Macht der Bolschewiki in Russland zu sichern.
 
 Bild: Schwarz-weiß-Porträt eines Mannes mit Glatze und Spitzbart in dunklem Anzug mit Krawatte. Bildunterschrift: Foto: Wladimir Lenin, Führer der Bolschewiki, April 1920. Das Porträt entstand nach der Revolution von 1917.
 
 Im März 1917 zog eine riesige Menge mit Soldaten, Fahnen und einer Blaskapelle durch Petrograd, zur Trauerfeier für die Opfer der Februarrevolution. Ein Banner trägt die Aufschrift „Land und Freiheit“. Das Foto findest du in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2002697943/).
-
-Die **Bolschewiki** waren eine Partei, die sich auf Marx berief. Sie versprachen Frieden, Land für die Bauern und Brot für die Städte. Weil die Übergangsregierung den Krieg weiterführte, verlor sie Rückhalt. Nach der Machtübernahme entstand eine Regierung, die keine Opposition duldete.
 
 - **Bolschewiki**: Die Partei Lenins in Russland. Sie übernahm im November 1917 die Macht.
 
@@ -80,34 +94,34 @@ Die **Bolschewiki** waren eine Partei, die sich auf Marx berief. Sie versprachen
 
 - Aufgabe: Bringe die Ereignisse in Russland in die richtige Reihenfolge, vom frühesten zum spätesten.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Streiks und Meuterei stürzen den Zaren, 2. Lenin kehrt aus dem Exil zurück, 3. Die Bolschewiki übernehmen die Macht, 4. Russland schließt Frieden mit dem Deutschen Reich
-- Erklärung: Der Zar fiel im März 1917, Lenin kam im April, die Bolschewiki übernahmen im November die Macht, der Frieden mit Deutschland folgte im März 1918.
+- Lösung: 1. Streiks und Meuterei stürzen den Zaren, 2. Lenin kehrt aus dem Exil zurück, 3. Die Bolschewiki übernehmen die Macht, 4. Russland schließt Frieden mit Deutschland
+- Erklärung: Erst stürzte der Zar (März 1917), dann kam Lenin zurück (April). Im November übernahmen die Bolschewiki die Macht. Deshalb konnten sie im März 1918 Frieden mit Deutschland schließen.
 - Link: [../?via=tutor#russland-reihenfolge](../?via=tutor#russland-reihenfolge)
 
 ### Aufgabe ursachen-revolution
 
-- Aufgabe: Ein Zeitgenosse sagt: „Die Revolution kam nur, weil Lenin sie wollte.“ Welche Antwort ist die beste?
+- Aufgabe: Jemand sagt damals: „Die Revolution in Russland kam nur, weil Lenin sie wollte.“ Welche Antwort passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten. – Richtig: Ursachen und Anlass unterscheiden.
-  - ✗ Die Revolution kam nur, weil der Zar zu schwach regierte und keine Armee mehr hatte. – Die Armee kämpfte, aber Soldaten verweigerten Befehle.
-  - ✗ Die Revolution kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten. – Das trifft nicht zu.
-  - ✗ Die Revolution kam, weil Russland den Krieg gewonnen hatte und das Volk mehr Rechte wollte. – Russland erlitt Niederlagen.
-- Lösung: Lenin nutzte eine Lage aus, die Krieg, Hunger und Unzufriedenheit schon vorbereitet hatten.
-- Erklärung: Krieg und Hunger waren Ursachen, die Streiks in Petrograd der Anlass.
+  - ✗ Nein: Sie kam nur, weil der Zar schwach regierte und deshalb keine Armee mehr hatte. – Die Armee gab es noch. Aber viele Soldaten verweigerten die Befehle.
+  - ✗ Nein: Sie kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten. – Russland war nicht erobert. Die Unruhe entstand im Land selbst.
+  - ✓ Nein: Krieg und Hunger hatten sie vorbereitet, Lenin nutzte diese Lage für sich. – Richtig: Die Ursachen gab es schon, bevor Lenin nach Petrograd kam.
+  - ✗ Ja: Russland hatte den Krieg gewonnen, und erst Lenin verlangte mehr Rechte. – Russland erlitt Niederlagen, und die Menschen protestierten schon vor Lenins Rückkehr.
+- Lösung: Nein: Krieg und Hunger hatten sie vorbereitet, Lenin nutzte diese Lage für sich.
+- Erklärung: Krieg und Hunger waren Ursachen. Die Streiks in Petrograd waren der Anlass, der den Sturz des Zaren auslöste.
 - Link: [../?via=tutor#ursachen-revolution](../?via=tutor#ursachen-revolution)
 
 ### Aufgabe bolschewiki-versprechen
 
-- Aufgabe: Ein Soldat an der Front hört 1917 zwei Forderungen: Die Übergangsregierung will weiterkämpfen, Lenin fordert „Frieden“. Warum folgen ihm viele Soldaten eher Lenin?
+- Aufgabe: 1917 hört ein russischer Soldat an der Front: Die Übergangsregierung will weiterkämpfen, Lenin will Frieden. Warum halten viele Soldaten eher zu Lenin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie sind kriegsmüde, und Frieden verspricht ihnen sofort ein Ende der Verluste. – Richtig: Lenin sprach ihre Not an.
-  - ✗ Sie halten Lenin für einen Offizier mit mehr Erfahrung im Krieg. – Lenin war Politiker, kein Offizier.
-  - ✗ Sie wollen den Krieg gewinnen, und Lenin hat den besseren Plan dafür. – Lenin wollte den Krieg beenden.
-  - ✗ Sie hoffen, dass der Zar zurückkehrt, wenn Lenin an die Macht kommt. – Der Zar war gestürzt.
-- Lösung: Sie sind kriegsmüde, und Frieden verspricht ihnen sofort ein Ende der Verluste.
-- Erklärung: Frieden, Land und Brot sprachen Soldaten, Bauern und Städter an.
+  - ✗ Sie halten Lenin für einen Offizier, der mehr vom Krieg versteht. – Lenin war Politiker, kein Offizier.
+  - ✓ Sie haben genug vom Sterben, und Frieden bedeutet für sie das Ende davon. – Richtig: Lenin versprach, was die Soldaten am dringendsten wollten.
+  - ✗ Sie wollen den Krieg gewinnen und glauben, Lenin habe den besseren Plan. – Lenin wollte den Krieg beenden, nicht gewinnen.
+  - ✗ Sie hoffen, dass der Zar zurückkehrt, sobald Lenin an der Macht ist. – Die Bolschewiki wollten keinen Zaren.
+- Lösung: Sie haben genug vom Sterben, und Frieden bedeutet für sie das Ende davon.
+- Erklärung: Jedes Versprechen traf eine Not, Frieden die der Soldaten, Land die der Bauern, Brot die der Städter.
 - Link: [../?via=tutor#bolschewiki-versprechen](../?via=tutor#bolschewiki-versprechen)
 
 ### Aufgabe zwei-revolutionen
