@@ -47,20 +47,20 @@ Why 1917 counts as a turning point: the USA enters the war and the revolution in
 
 **Key question: Why was 1917 a turning point?**
 
-An **epoch year** is a turning-point year: after it, many things are different from before. 1917 counts as such a year because two events changed the world.
+A **turning-point year** is a year after which many things are different from before. 1917 counts as such a year because two events changed the world.
 
-**First, the USA entered the war.** Germany wanted to cut Britain off from supplies. So it let its submarines sink merchant ships too, without warning. Americans also died. Then a secret German telegram became known: Germany offered Mexico an alliance against the USA. That is why the USA declared war on Germany in April 1917. They now fought on the side of the Entente, which included France and Britain, and brought many soldiers and a great deal of material.
+**First, the USA entered the war.** Britain is an island and received many things by ship. Germany wanted to cut off these supplies. So it let its submarines (ships that travel under water) sink merchant ships too, without warning. Americans also died. Then a secret German telegram became known: Germany offered Mexico an alliance against the USA. That is why the USA declared war on Germany in April 1917. They now fought on the side of the Entente, which included France and Britain, and brought many soldiers and a great deal of material.
 
 **Second, the revolution began in Russia.** The Bolsheviks, Lenin's party, took power. Because they had promised peace, Russia left the war in 1918.
 
-**Two ideas now stood against each other.** US President Wilson wanted a peace in which peoples decide for themselves which state they belong to. Lenin wanted workers to take power everywhere. How did the two states differ? The table compares them. Private property means that factories or land may belong to individual people.
+**Two ideas now stood against each other.** US President Wilson wanted a peace in which peoples decide for themselves which state they belong to. Lenin wanted workers to take power everywhere. In Soviet Russia, the name for Russia under Lenin, the Bolsheviks said their party ruled on behalf of the workers. How did the two states differ? The table compares them. Private property means that factories or land may belong to individual people.
 
 The USA and Soviet Russia compared:
 - Country | State, economy and aim
 - USA (Wilson) | Democracy with free elections. Private property. Aim: peace through self-determination of peoples.
-- Russia (Lenin) | Rule of one party. Property belongs to the state. Aim: worldwide revolution of workers.
+- Soviet Russia (Lenin) | Rule of one party. Property belongs to the state. Aim: worldwide revolution of workers.
 
-- **Epoch year**: A year in which so much changes that people afterwards speak of a new time.
+- **Turning-point year**: A year in which so much changes that people afterwards speak of a new time.
 
 - **Self-determination**: A people decides for itself which state it wants to belong to.
 
@@ -92,10 +92,10 @@ The USA and Soviet Russia compared:
 - Task: Why did the USA enter the war in April 1917?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The USA wanted to conquer Russia after the revolution and use its raw materials. – The USA did not declare war on Russia but on Germany.
-  - ✗ The USA had belonged to the Entente since 1914 and now had to keep its promise. – Until 1917 the USA did not fight and did not belong to the Entente.
-  - ✗ The USA wanted to stop France from winning the war on its own. – The USA fought on the side of France.
   - ✓ German submarines also killed Americans, and Germany tried to win over Mexico. – Right: both turned the mood in the USA.
+  - ✗ The USA wanted to conquer Russia after the revolution and use its raw materials. – The USA did not declare war on Russia but on Germany.
+  - ✗ The USA wanted to put the overthrown Tsar of Russia back in power. – The USA declared war on Germany, not on the Tsar's opponents.
+  - ✗ The USA wanted to stop France from winning the war on its own. – The USA fought on the side of France.
 - Solution: German submarines also killed Americans, and Germany tried to win over Mexico.
 - Explanation: The USA saw its people threatened at sea and its country threatened by the alliance that had been offered.
 - Link: [../?via=tutor#usa-warum](../?via=tutor#usa-warum)
@@ -104,14 +104,14 @@ The USA and Soviet Russia compared:
 
 - Task: Which idea of 1917 belongs to whom? Match them.
 - Answer format: match each item on the left with one on the right
-- Solution: Free elections and private property – USA; One party rules, property belongs to the state – Soviet Russia; Self-determination of peoples as the basis of peace – Wilson's demand
-- Explanation: The USA was a democracy, and its President Wilson demanded self-determination. In Soviet Russia only one party ruled.
+- Solution: Free elections and private property – USA; One party rules, property belongs to the state – Soviet Russia
+- Explanation: The USA was a democracy with private property. In Soviet Russia only one party ruled, and the state owned the property.
 - Link: [../?via=tutor#kraefte-ideen](../?via=tutor#kraefte-ideen)
 
 ### Exercise krieg-ende-1917
 
-- Task: 1917 was the year in which the First World War ended.
+- Task: The USA had been fighting in the First World War since 1914.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: The war only ended in November 1918 with the armistice. In 1917 its course changed because the USA entered and the revolution began in Russia.
+- Explanation: The USA only entered the war in April 1917. That is why the balance of power changed in that year.
 - Link: [../?via=tutor#krieg-ende-1917](../?via=tutor#krieg-ende-1917)

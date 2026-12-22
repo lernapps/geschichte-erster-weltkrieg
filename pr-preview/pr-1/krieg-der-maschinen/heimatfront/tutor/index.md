@@ -49,7 +49,7 @@ Wie der Krieg das Leben in der Heimat veränderte: Hunger, Lebensmittelkarten un
 
 Den Krieg erlebten nicht nur die Soldaten an der Front. Auch in der **Heimat**, also zu Hause, veränderte er den Alltag. Wie, zeigt ein Brief. Karls Schwester Anna antwortet ihm im Winter 1916. Anna ist erfunden, aber ihr Brief stützt sich auf echte Briefe aus dieser Zeit.
 
-> Lieber Karl, Brot bekommen wir nur noch auf Marken. Es ist trocken und schmeckt nach Kartoffeln. Fleisch haben wir seit Wochen nicht gesehen. Wir essen Steckrüben, morgens, mittags und abends. Ich arbeite jetzt in der Fabrik und fülle Granaten. Das Geld reicht kaum. Die Kinder weinen vor Hunger. Wann kommst du heim? Deine Anna
+> Lieber Karl, Brot bekommen wir nur noch auf Marken. Es ist trocken und schmeckt nach Kartoffeln. Fleisch haben wir seit Wochen nicht gesehen. Wir essen Steckrüben, morgens, mittags und abends. Ich arbeite jetzt in der Fabrik und fülle Granaten. Das Geld reicht kaum. Die Nachbarskinder weinen vor Hunger. Wann kommst du heim? Deine Anna
 >
 > – Anna (erfunden, nach Briefen der Zeit), Brief an Karl, 1916
 
@@ -61,25 +61,27 @@ Quellenkärtchen zu Annas Brief:
 - **Wann?** | Winter 1916
 - **Für wen?** | für ihren Bruder an der Front
 - **Warum?** | Sie will ihm vom Alltag erzählen und wissen, wann er heimkommt.
-- **Überrest oder Tradition?** | Annas Brief ist nachgebaut, also eine Darstellung. Ein echter Brief wäre ein Überrest.
+- **Überrest oder Darstellung?** | Ein echter Brief aus der Zeit wäre ein Überrest. Annas Brief ist von heute erfunden, nach echten Briefen. Er ist also eine Darstellung.
 
 ### Leben zu Hause
 
-**Warum gab es so wenig zu essen?** Großbritannien wollte, dass Deutschland aufgibt. Deshalb sperrten britische Schiffe die Seewege. Das nennt man **Seeblockade**. So kam kaum noch Nahrung aus dem Ausland an. Gleichzeitig fehlten auf den Feldern Männer und Dünger.
+**Warum gab es so wenig zu essen?** Großbritannien wollte, dass Deutschland aufgibt. Deshalb sperrten britische Schiffe die Seewege. Das nennt man **Seeblockade**. Deutschland hatte vorher viele Lebensmittel und viel Dünger aus dem Ausland gekauft. Davon kam nun kaum noch etwas an. Gleichzeitig fehlten auf den Feldern Männer und Dünger.
 
-**Hunger.** Seit 1915 gab es **Lebensmittelkarten**, damit die knappe Nahrung verteilt werden konnte. Im Winter 1916/17 war die Kartoffelernte schlecht. Viele hungerten und aßen fast nur Steckrüben.
+**Hunger.** Seit 1915 gab es **Lebensmittelkarten** mit den Marken, von denen Anna schreibt. So wurde die knappe Nahrung verteilt. Im Winter 1916/17 war die Kartoffelernte schlecht. Viele hungerten und aßen fast nur Steckrüben.
 
-**Frauenarbeit.** Die Männer waren an der Front, doch die Arbeit blieb. Die Armee brauchte Waffen, und die Familien brauchten Geld. Deshalb arbeiteten viele Frauen in Fabriken, bei der Straßenbahn und auf dem Hof. Viele hielten durch, weil sie an ihre Männer und Söhne an der Front dachten und glaubten, ihr Land müsse sich verteidigen.
+**Frauenarbeit.** Die Männer waren an der Front, doch die Arbeit blieb. Die Armee brauchte Waffen, und die Familien brauchten Geld. Deshalb arbeiteten viele Frauen in Fabriken, bei der Straßenbahn und auf dem Hof. 
+
+**Durchhalten.** Viele Familien hielten durch, weil sie an ihre Männer und Söhne an der Front dachten und glaubten, ihr Land müsse sich verteidigen.
 
 Bild: Schwarz-weiß-Foto einer Straßenbahn. Frauen in Dienstkleidung stehen auf der Plattform, Kinder und Passanten stehen davor. Bildunterschrift: Foto: Frauen arbeiten als Schaffnerinnen bei der Straßenbahn in Bordeaux (Frankreich), 1916. In allen Ländern, die Krieg führten, übernahmen Frauen Arbeit von Männern.
 
 Wie brachten die Regierungen die Menschen dazu mitzumachen? Sie brauchten immer mehr Soldaten und viel Geld. Deshalb warben sie mit Plakaten. Solche Werbung für eine Meinung oder ein Ziel heißt **Propaganda**.
 
-Bild: Plakat: Ein Mann in einer Weste mit britischer Flagge zeigt mit dem Finger auf den Betrachter. Hinter ihm steht eine Reihe Soldaten mit einer Lücke. Bildunterschrift: Britisches Werbeplakat „Who's absent? Is it you?“ (Wer fehlt? Bist du es?), um 1915. Das Plakat sollte Männer dazu bringen, Soldat zu werden.
+Bild: Plakat: Ein Mann in einer Weste mit britischer Flagge zeigt mit dem Finger auf den Betrachter. Hinter ihm steht eine Reihe Soldaten mit einer Lücke. Bildunterschrift: Britisches Werbeplakat „Who's absent? Is it you?“ (Wer fehlt? Bist du es?), um 1915. Der Mann ist John Bull, eine Figur, die für Großbritannien steht. Das Plakat sollte Männer dazu bringen, Soldat zu werden.
 
 Auch Postkarten zeigten den Krieg. Wie stellten sie den Tod eines Soldaten dar?
 
-Bild: Farbige Postkarte: Ein Soldat mit Tornister kniet an einem Holzkreuz auf einer Wiese. Darunter steht „Ich hatt' einen Kameraden!“. Bildunterschrift: Feldpostkarte „Ich hatt' einen Kameraden“ (nach einem bekannten Lied), um 1915. Soldaten und Familien verschickten solche gedruckten Karten.
+Bild: Farbige Postkarte: Ein Soldat mit Tornister kniet an einem Holzkreuz auf einer Wiese. Darunter steht „Ich hatt' einen Kameraden!“. Bildunterschrift: Feldpostkarte „Ich hatt' einen Kameraden“ (nach einem bekannten Lied), um 1915. Soldaten und Familien verschickten solche gedruckten Karten. Diese Karte zeigt den Tod still und friedlich: ein Kreuz auf einer Wiese, ein trauernder Freund. Die Schrecken der Schlacht sieht man nicht.
 
 Auch in Deutschland gab es Propaganda. Ein Plakat von 1917 zeigt ein großes Schwert über einer Landschaft. Es fordert die Menschen auf, **Kriegsanleihen** zu kaufen: Sie sollten dem Staat Geld für den Krieg leihen. Du findest das Plakat in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2004665880/).
 
@@ -89,11 +91,11 @@ Auch in Deutschland gab es Propaganda. Ein Plakat von 1917 zeigt ein großes Sch
 
 Hielten die Menschen in Deutschland zusammen? Zu Kriegsbeginn wünschte sich Kaiser Wilhelm II. genau das, denn für den Krieg brauchte er die Unterstützung aller.
 
-> Ich kenne keine Parteien mehr, ich kenne nur noch Deutsche.
+> Ich kenne keine Parteien mehr, ich kenne nur Deutsche.
 >
-> – Kaiser Wilhelm II., Rede des Kaisers, 1914
+> – Kaiser Wilhelm II., Thronrede vor dem Reichstag, 1914
 
-Darstellung (heute): Man nennt das den „Burgfrieden“. Die Parteien versprachen, im Krieg nicht zu streiten, weil die meisten glaubten, Deutschland müsse sich verteidigen. Doch der Krieg dauerte, und Hunger und Erschöpfung wuchsen. Deshalb gab es wieder Streit. Viele Menschen **streikten**, legten also die Arbeit nieder, weil sie genug zu essen und Frieden wollten.
+Heute nennt man das den „Burgfrieden“: wie Frieden innerhalb einer Burg, die angegriffen wird. Die Parteien, also die politischen Gruppen im Reichstag (dem Parlament), versprachen, im Krieg nicht zu streiten, weil die meisten glaubten, Deutschland müsse sich verteidigen. Doch der Krieg dauerte, und Hunger und Erschöpfung wuchsen. Deshalb gab es wieder Streit. Viele Menschen **streikten**, legten also die Arbeit nieder, weil sie genug zu essen und Frieden wollten.
 
 ### Übung
 
@@ -103,11 +105,11 @@ Darstellung (heute): Man nennt das den „Burgfrieden“. Die Parteien versprach
 
 - Aufgabe `quelle-darstellung` (unten)
 
-- Aufgabe `anna-quelle` (unten)
+- Aufgabe `plakat-quelle` (unten)
 
 ### Aufgabe heimat-veraenderung
 
-- Aufgabe: Die erfundene Anna schreibt 1916 aus Deutschland: „Brot bekommen wir nur noch auf Marken.“ Und: „Ich arbeite jetzt in der Fabrik und fülle Granaten.“ Was zeigt das über die Heimatfront? Wähle alles, was stimmt.
+- Aufgabe: Die erfundene Anna schreibt 1916 aus Deutschland: „Brot bekommen wir nur noch auf Marken.“ „Das Geld reicht kaum.“ Und: „Ich arbeite jetzt in der Fabrik und fülle Granaten.“ Was zeigt das über die Heimatfront? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Löhne stiegen so stark, dass Familien gut zurechtkamen. – Anna schreibt, dass das Geld kaum reicht.
@@ -123,11 +125,11 @@ Darstellung (heute): Man nennt das den „Burgfrieden“. Die Parteien versprach
 - Aufgabe: Warum hungerten im Winter 1916/17 viele Menschen in Deutschland?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Deutschland verkaufte sein Getreide an die Entente, also an seine Gegner, um Waffen zu bezahlen. – Deutschland führte Krieg gegen die Entente und handelte nicht mit ihr.
-  - ✓ Britische Schiffe sperrten die Seewege, und auf den Feldern fehlten Männer und Dünger. – Richtig: Mehrere Gründe wirkten zusammen.
-  - ✗ Die Soldaten in Frankreich bekamen alle Lebensmittel, sodass zu Hause nichts übrig blieb. – Auch Soldaten bekamen oft zu wenig.
+  - ✓ Britische Schiffe sperrten die Seewege, auf den Feldern fehlten Männer, und die Kartoffelernte war schlecht. – Richtig: Mehrere Gründe wirkten zusammen.
+  - ✗ Nur die Kartoffelernte war schlecht, aber aus dem Ausland kam weiterhin genug andere Nahrung an. – Aus dem Ausland kam kaum noch Nahrung an.
+  - ✗ Die Soldaten an der Front bekamen alle Lebensmittel, sodass zu Hause gar nichts übrig blieb. – Auch Soldaten bekamen oft zu wenig.
   - ✗ Die Bauern gaben freiwillig weniger Essen ab, weil sie den Krieg von Anfang an ablehnten. – Es fehlten vor allem Arbeitskräfte und Dünger.
-- Lösung: Britische Schiffe sperrten die Seewege, und auf den Feldern fehlten Männer und Dünger.
+- Lösung: Britische Schiffe sperrten die Seewege, auf den Feldern fehlten Männer, und die Kartoffelernte war schlecht.
 - Erklärung: Die Seeblockade, fehlende Arbeitskräfte und schlechte Ernten führten zusammen zum Hunger.
 - Link: [../?via=tutor#warum-hunger](../?via=tutor#warum-hunger)
 
@@ -135,14 +137,14 @@ Darstellung (heute): Man nennt das den „Burgfrieden“. Die Parteien versprach
 
 - Aufgabe: Ist es eine Quelle aus der Zeit oder eine spätere Darstellung?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Die Rede des Kaisers von 1914 – Quelle aus der Zeit; Der Satz „Man nennt das Burgfrieden“ auf dieser Seite – Darstellung von heute; Annas Brief auf dieser Seite – Nachbau nach echten Briefen
-- Erklärung: Eine Quelle stammt aus der Zeit. Eine Darstellung berichtet erst später darüber. Annas Brief ist erfunden und deshalb nur ein Nachbau.
+- Lösung: Die Rede des Kaisers von 1914 – Quelle aus der Zeit; Der Satz „Heute nennt man das den ‚Burgfrieden‘“ – Darstellung von heute; Der Brief der erfundenen Anna – von heute erfunden, nach echten Briefen
+- Erklärung: Eine Quelle stammt aus der Zeit. Eine Darstellung berichtet erst später darüber. Annas Brief ist erst heute erfunden worden und deshalb keine Quelle aus dem Krieg.
 - Link: [../?via=tutor#quelle-darstellung](../?via=tutor#quelle-darstellung)
 
-### Aufgabe anna-quelle
+### Aufgabe plakat-quelle
 
-- Aufgabe: Annas Brief auf dieser Seite ist ein echter Brief aus dem Jahr 1916.
+- Aufgabe: Das britische Werbeplakat „Who's absent? Is it you?“ von etwa 1915 ist eine Quelle aus der Zeit.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Anna ist erfunden. Ihr Brief ist nach echten Briefen nachgebaut und deshalb eine Darstellung.
-- Link: [../?via=tutor#anna-quelle](../?via=tutor#anna-quelle)
+- Lösung: Die Aussage stimmt.
+- Erklärung: Das Plakat entstand während des Krieges. Es zeigt, wie die Regierung Männer zum Kriegsdienst bringen wollte.
+- Link: [../?via=tutor#plakat-quelle](../?via=tutor#plakat-quelle)

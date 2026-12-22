@@ -47,24 +47,26 @@ Was im Vertrag von 1919 stand und warum viele Deutsche ihn ablehnten, aus deutsc
 
 **Leitfrage: War der Frieden von 1919 gerecht?**
 
-Deutschland und seine Verbündeten konnten den Krieg nicht mehr gewinnen. Deshalb unterschrieb Deutschland am 11. November 1918 einen **Waffenstillstand**: Die Kämpfe hörten auf.
+1918 kamen immer mehr Soldaten aus den USA. Deutschlands Soldaten waren erschöpft, zu Hause wurde gehungert und gestreikt. Deshalb konnte Deutschland nicht mehr gewinnen. Im November 1918 gab es eine Revolution, und der Kaiser musste gehen.
 
-Danach berieten die Sieger in Paris über den Frieden. Deutschland durfte nicht mitverhandeln, sondern nur schriftlich Einwände schicken. Am 28. Juni 1919 unterschrieb es im Schloss von Versailles den **Versailler Vertrag**. Es tat das unter Druck, weil die Sieger sonst weitergekämpft hätten.
+Am 11. November 1918 unterschrieb die neue Regierung einen **Waffenstillstand**: Die Kämpfe hörten auf.
+
+Danach berieten die Sieger, vor allem Frankreich, Großbritannien und die USA, in Paris über den Frieden. Deutschland durfte nicht mitverhandeln, sondern nur schriftlich Einwände schicken. Am 28. Juni 1919 unterschrieb es im Schloss von Versailles den **Versailler Vertrag**. Es tat das unter Druck, weil die Sieger sonst weitergekämpft hätten.
 
 Was musste Deutschland laut dem Vertrag abgeben, leisten und anerkennen? Die Tabelle zeigt die wichtigsten Bestimmungen. Reparationen sind Zahlungen für Kriegsschäden. Wehrpflicht heißt, dass Männer Soldat werden müssen. Der Völkerbund war ein neuer Bund von Staaten.
 
 Die wichtigsten Bestimmungen:
 - Bestimmung | Inhalt
-- Gebiete | Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen, außerdem Nordschleswig und Eupen-Malmedy. Danzig und das Saargebiet kamen unter den Völkerbund. Alle Kolonien gingen verloren.
+- Gebiete | Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen, Nordschleswig an Dänemark (nach einer Abstimmung), Eupen-Malmedy an Belgien. Danzig und das Saargebiet kamen unter den Völkerbund. Alle Kolonien gingen verloren.
 - Heer | Höchstens 100 000 Soldaten, keine Panzer, keine Flugzeuge, keine Wehrpflicht.
 - Geld | Reparationen: Deutschland muss für die Schäden der Sieger bezahlen. Wie viel, wurde später festgelegt.
-- Schuld | Artikel 231: Deutschland und seine Verbündeten tragen die Verantwortung für alle Schäden des Krieges.
+- Schuld | Artikel 231: Deutschland und seine Verbündeten tragen die Verantwortung für alle Schäden, weil ihr Angriff den Krieg ausgelöst habe.
 
 Bild: Gemälde des Spiegelsaals von Versailles: Delegierte sitzen an langen Tischen unter hohen Fenstern und Kronleuchtern. Bildunterschrift: Gemälde von William Orpen: Die Unterzeichnung des Friedens im Spiegelsaal von Versailles am 28. Juni 1919. Es ist kein Foto: Der Maler entschied selbst, was man sieht und wie es wirkt.
 
 ### Zwei Sichten
 
-**Die deutsche Sicht:** Wie klang die Ablehnung in Deutschland? Philipp Scheidemann führte damals die Regierung. Er wollte den Vertrag nicht unterschreiben, weil er ihn für unerträglich hielt. Er verglich ihn mit Fesseln.
+**Die deutsche Sicht:** Wie klang die Ablehnung in Deutschland? Philipp Scheidemann führte damals die Regierung. Er wollte den Vertrag nicht unterschreiben, weil er ihn für unerträglich hielt. Deshalb trat er zurück, und eine neue Regierung unterschrieb. Vorher sprach er in der Nationalversammlung, dem neu gewählten Parlament. Er meinte: Wer so etwas unterschreibt, dem soll die Hand vertrocknen. Die Fesseln stehen für den Vertrag.
 
 > Welche Hand müßte nicht verdorren, die sich und uns in diese Fesseln legt?
 >
@@ -105,7 +107,7 @@ Bild: Schwarz-weiß-Foto einer riesigen Menschenmenge vor dem Reichstagsgebäude
 - Aufgabe: Ein deutscher Politiker liest 1919 den Versailler Vertrag. Was steht darin? Wähle alles, was stimmt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Deutschland behält die Grenzen von 1914, muss aber Reparationen zahlen. – Deutschland verlor Gebiete.
+  - ✗ Deutschland muss alle Gebiete westlich des Rheins an Frankreich abgeben. – An Frankreich ging Elsass-Lothringen, nicht alles westlich des Rheins.
   - ✓ Deutschland verliert Elsass-Lothringen und alle seine Kolonien. – Ja, und im Osten gingen Gebiete an Polen.
   - ✓ Das Heer wird stark verkleinert und darf keine Panzer und Flugzeuge haben. – Ja, Deutschland sollte nicht mehr angreifen können.
   - ✓ Deutschland zahlt Reparationen und trägt Verantwortung für die Schäden. – Ja, den Schuldartikel empfanden viele als besonders ungerecht.
@@ -126,8 +128,8 @@ Bild: Schwarz-weiß-Foto einer riesigen Menschenmenge vor dem Reichstagsgebäude
 - Aufgabe: Warum lehnten viele Deutsche den Versailler Vertrag ab?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie wollten vor allem die Kolonien behalten, weil dort die meisten Deutschen lebten. – Die meisten Deutschen lebten nicht in den Kolonien.
-  - ✗ Sie glaubten, der Vertrag verbiete Deutschland künftig jede Industrie. – Ein Verbot der Industrie stand nicht im Vertrag.
+  - ✗ Sie sollten Berlin an Frankreich abgeben und eine neue Hauptstadt wählen. – Berlin blieb deutsch.
+  - ✗ Sie sollten ihr Heer ganz auflösen und durften keinen Soldaten mehr haben. – Ein kleines Heer blieb erlaubt.
   - ✓ Sie durften nicht mitverhandeln und sollten die Verantwortung für die Schäden tragen. – Richtig: Deshalb sprachen viele von einem Diktat.
   - ✗ Sie hielten ihn für zu mild, weil Frankreich kaum Ersatz für Schäden bekam. – Die meisten Deutschen fanden den Vertrag zu hart, und Frankreich sollte Ersatz bekommen.
 - Lösung: Sie durften nicht mitverhandeln und sollten die Verantwortung für die Schäden tragen.
@@ -149,7 +151,7 @@ Bild: Schwarz-weiß-Foto einer riesigen Menschenmenge vor dem Reichstagsgebäude
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er war gerecht, denn wer einen Krieg verliert, darf über den Frieden nie mitreden. – Das ist nur eine Behauptung. Sie erklärt nicht, was daran gerecht sein soll.
   - ✓ Teils: Frankreichs Schäden verlangten Ersatz, doch Deutschland durfte nicht mitreden. – Gut begründet: Das Urteil wägt beide Sichten ab.
-  - ✗ Er war ungerecht, denn allein Frankreich bekam durch den Vertrag neue Gebiete. – Das stimmt nicht: Auch Polen und andere Staaten bekamen Gebiete.
+  - ✗ Teils: Deutschland verlor zwar Gebiete, aber dafür durfte es selbst mitverhandeln. – Das stimmt nicht: Deutschland durfte nicht mitverhandeln.
 - Lösung: Teils: Frankreichs Schäden verlangten Ersatz, doch Deutschland durfte nicht mitreden.
 - Erklärung: Ein gutes Urteil stützt sich auf Tatsachen und berücksichtigt, was beide Seiten erlebt hatten.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

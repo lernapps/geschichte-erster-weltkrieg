@@ -43,6 +43,8 @@ This page is a recap: it goes over something the child should already know, and 
 
 Can you do this already?
 
+Marx and Engels were two thinkers of the 19th century. By communism they meant a society without rich and poor, where factories and land belong to everyone. Socialism also aims at more equality.
+
 **Socialism and communism**: I can explain what Marx and Engels demanded in the Communist Manifesto and what socialism and communism mean. In short: they wanted factories and land to belong to everyone and not to a few owners.
 
 **What is a revolution?**: I can explain what a revolution is and tell causes, trigger and results of a revolution apart. In short: a revolution overthrows the existing order, often quickly and with violence.

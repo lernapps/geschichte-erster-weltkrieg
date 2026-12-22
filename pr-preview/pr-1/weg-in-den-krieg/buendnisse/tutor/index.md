@@ -45,7 +45,9 @@ Wie Bündnisse und Wettrüsten Europa vor 1914 in zwei Lager spalteten, mit der 
 
 ### Wo wir stehen
 
-Interaktiv: Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1919 steht am Ende der Neuzeit-Zeitleiste. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880.
+Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst.
+
+Interaktiv: Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1918 steht am Ende der Neuzeit-Zeitleiste. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880.
 
 **Leitfrage: Warum begann 1914 ein Krieg in ganz Europa, und wo hätte man ihn noch aufhalten können?**
 
@@ -55,9 +57,9 @@ Sie misstrauten einander. Jede fürchtete, im Streit allein dazustehen. Deshalb 
 
 ### Europa im Sommer 1914
 
-Wer hielt zu wem? Die Karte zeigt es für den Sommer 1914 und für den August 1914, als der Krieg begann. Zwei Namen brauchst du dafür: Der **Dreibund** und die **Entente** (sprich: Ongtongt) waren die beiden Lager.
+Wer hielt zu wem? Die Karte zeigt es für den Juni 1914, vor dem Krieg, und für den August 1914, als er begonnen hatte. Zwei Namen brauchst du dafür: Der **Dreibund** und die **Entente** (sprich: Angtangt) waren die beiden Lager.
 
-Interaktiv: Karte von Europa. Sommer 1914: Dreibund aus Deutschland, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen.
+Interaktiv: Karte von Europa. Juni 1914: Dreibund aus Deutschland, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen.
 
 **Merke: Zur Karte**
 
@@ -69,7 +71,7 @@ Wer musste wem helfen? Die Zeichnung zeigt, welche Staaten ein Versprechen verba
 
 Bild: Zwei Dreiecke aus Kreisen. Links in Rot der Dreibund mit D (Deutschland), Ö (Österreich-Ungarn) und I (Italien), alle drei mit durchgezogenen Linien verbunden. Rechts in Blau die Entente mit F (Frankreich), R (Russland) und GB (Großbritannien). F und R sind mit einer durchgezogenen Linie verbunden, GB mit F und R nur mit gepunkteten Linien. Bildunterschrift: Zeichnung: Die Bündnisse von 1914. Durchgezogen heißt: feste Beistandspflicht. Gepunktet heißt: Verständigung ohne feste Pflicht. Beschriftungen: D Deutschland, Ö Österreich-Ungarn, I Italien, F Frankreich, R Russland, GB Großbritannien
 
-**Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen.
+**Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen. Die Hilfe galt nur, wenn ein Partner angegriffen wurde.
 
 **Die Antwort darauf.** Frankreich und Russland fürchteten das starke Deutschland. Deshalb verbündeten sie sich 1892. Großbritannien einigte sich 1904 mit Frankreich und 1907 mit Russland, auch weil ihm die neue deutsche Flotte Sorgen machte. Zusammen hießen die drei die **Entente**.
 
@@ -107,13 +109,13 @@ Bild: Farbige Karikatur: Staatsoberhäupter sitzen an einem Pokertisch und setze
 
 ### Aufgabe kettenreaktion
 
-- Aufgabe: 1914 bedroht Österreich-Ungarn Serbien, und Russland hat Serbien Hilfe versprochen. Was konnte wegen der Bündnisse am ehesten folgen?
+- Aufgabe: 1914 bedroht Österreich-Ungarn das kleine Land Serbien. Russland will Serbien helfen. Was konnte wegen der Bündnisse am ehesten folgen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nur Österreich-Ungarn und Russland kämpfen, weil Serbien die anderen Mächte nicht betrifft. – Beide Staaten hatten Verbündete. Überlege, wer ihnen beistehen wollte.
   - ✓ Auch Deutschland und Frankreich werden hineingezogen, weil sie zu ihren Partnern halten. – Richtig: Deutschland hielt zu Österreich-Ungarn, Frankreich zu Russland.
   - ✗ Die Verbündeten beider Seiten bleiben zu Hause und zwingen die Gegner zu Gesprächen. – Die Bündnisse waren Versprechen zu helfen, nicht zu vermitteln.
-  - ✗ Deutschland stellt sich an die Seite Russlands, damit Österreich-Ungarn nachgibt. – Prüfe auf der Karte, mit wem Deutschland verbündet war.
+  - ✗ Deutschland stellt sich an die Seite Russlands, damit Österreich-Ungarn nachgibt. – Überlege, mit wem Deutschland verbündet war.
 - Lösung: Auch Deutschland und Frankreich werden hineingezogen, weil sie zu ihren Partnern halten.
 - Erklärung: Die Bündnisse zogen weitere Staaten in den Streit: Aus zwei Gegnern konnten viele werden.
 - Link: [../?via=tutor#kettenreaktion](../?via=tutor#kettenreaktion)
@@ -132,7 +134,7 @@ Bild: Farbige Karikatur: Staatsoberhäupter sitzen an einem Pokertisch und setze
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Andere Staaten fühlen sich bedroht und rüsten ebenfalls auf. – Ja, so schaukelt sich das Wettrüsten auf.
-  - ✗ Die Heere werden kleiner, weil stärkere Waffen den Krieg unwahrscheinlicher machen. – Das war die Hoffnung, aber die Heere wuchsen.
+  - ✗ Die anderen hören mit dem Bauen auf, weil sie nicht mithalten können. – Nein, sie bauten weiter.
   - ✓ Das Misstrauen wächst, auch wenn alle nur Sicherheit wollen. – Ja, Rüstung wirkt auf andere wie eine Drohung.
   - ✓ Die Staaten verlassen sich stärker auf Bündnisse, um nicht allein zu sein. – Ja, Rüstung und Bündnisse verstärkten einander.
 - Lösung: Andere Staaten fühlen sich bedroht und rüsten ebenfalls auf.; Das Misstrauen wächst, auch wenn alle nur Sicherheit wollen.; Die Staaten verlassen sich stärker auf Bündnisse, um nicht allein zu sein.

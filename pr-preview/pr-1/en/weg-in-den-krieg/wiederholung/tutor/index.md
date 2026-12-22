@@ -43,6 +43,8 @@ This page is a recap: it goes over something the child should already know, and 
 
 Can you do this already? **Motives of imperialism**: I can explain motives of imperialism, for example economic interests, nationalism and the idea of being superior.
 
+**Nationalism** means thinking your own nation is especially important and often better than others.
+
 **In short:** in the 19th century the great powers wanted colonies in Africa and Asia. Great powers are especially strong states such as Britain, France and Germany. Colonies are areas ruled by a foreign state. This policy of conquest is called **imperialism**.
 
 The great powers had several reasons for it. They wanted raw materials for their factories and buyers for their goods. They were also proud of their nation and believed they were superior. Because several states often wanted the same area, they quarrelled.

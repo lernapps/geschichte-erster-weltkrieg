@@ -45,7 +45,9 @@ How alliances and an arms race split Europe into two camps before 1914, with a m
 
 ### Where we are
 
-Interactive: Timeline: The First World War from 1914 to 1919 sits late on the modern-times timeline. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880.
+When was this? The timeline shows where the war sits in history, next to events you may know.
+
+Interactive: Timeline: The First World War from 1914 to 1918 sits late on the modern-times timeline. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880.
 
 **Key question: Why did war break out across the whole of Europe in 1914, and where could people still have stopped it?**
 
@@ -55,9 +57,9 @@ They distrusted each other. Each feared standing alone in a quarrel. So each one
 
 ### Europe in summer 1914
 
-Who stood with whom? The map shows it for the summer of 1914 and for August 1914, when the war began. You need two names for this: the **Triple Alliance** and the **Entente** were the two camps.
+Who stood with whom? The map shows it for June 1914, before the war, and for August 1914, when it had begun. You need two names for this: the **Triple Alliance** and the **Entente** (say: on-TONT) were the two camps.
 
-Interactive: Map of Europe. Summer 1914: Triple Alliance of Germany, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded.
+Interactive: Map of Europe. June 1914: Triple Alliance of Germany, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded.
 
 **Remember: About the map**
 
@@ -69,7 +71,7 @@ Who had to help whom? The drawing shows which states were linked by a promise.
 
 Picture: Two triangles of circles. On the left in red the Triple Alliance with D (Germany), Ö (Austria-Hungary) and I (Italy), all three joined by solid lines. On the right in blue the Entente with F (France), R (Russia) and GB (Britain). F and R are joined by a solid line, GB to F and R only by dotted lines. Caption: Drawing: The alliances of 1914. Solid means a firm duty to help. Dotted means an understanding without a firm duty. Labels: D Germany, Ö Austria-Hungary, I Italy, F France, R Russia, GB Britain
 
-**Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. This way Germany did not want to stand alone.
+**Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. In this way Germany wanted to make sure it would not stand alone. The help was only due if a partner was attacked.
 
 **The answer to it.** France and Russia feared strong Germany. So they became allies in 1892. Britain reached agreements with France in 1904 and with Russia in 1907, partly because the new German fleet worried it. Together the three were called the **Entente**.
 
@@ -107,13 +109,13 @@ Picture: Coloured cartoon: Heads of state sit at a poker table and stake warship
 
 ### Exercise kettenreaktion
 
-- Task: In 1914 Austria-Hungary threatens Serbia, and Russia has promised Serbia help. What was most likely to follow because of the alliances?
+- Task: In 1914 Austria-Hungary threatens the small country of Serbia. Russia wants to help Serbia. What was most likely to follow because of the alliances?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Only Austria-Hungary and Russia fight, because Serbia does not concern the other powers. – Both states had allies. Think about who wanted to stand by them.
   - ✓ Germany and France are drawn in as well, because they stand by their partners. – Right: Germany stood by Austria-Hungary, and France by Russia.
   - ✗ The allies on both sides stay at home and force the opponents to talk. – The alliances were promises to help, not to mediate.
-  - ✗ Germany takes Russia's side so that Austria-Hungary gives in. – Check on the map who Germany was allied with.
+  - ✗ Germany takes Russia's side so that Austria-Hungary gives in. – Think about who Germany was allied with.
 - Solution: Germany and France are drawn in as well, because they stand by their partners.
 - Explanation: The alliances pulled more states into the quarrel: two opponents could turn into many.
 - Link: [../?via=tutor#kettenreaktion](../?via=tutor#kettenreaktion)
@@ -132,7 +134,7 @@ Picture: Coloured cartoon: Heads of state sit at a poker table and stake warship
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Other states feel threatened and build up their forces too. – Yes, that is how an arms race escalates.
-  - ✗ Armies shrink because stronger weapons make war less likely. – That was the hope, but the armies grew.
+  - ✗ The others stop building because they cannot keep up. – No, they went on building.
   - ✓ Distrust grows even if everyone only wants security. – Yes, weapons look like a threat to others.
   - ✓ The states rely more on alliances so as not to stand alone. – Yes, weapons and alliances strengthened each other.
 - Solution: Other states feel threatened and build up their forces too.; Distrust grows even if everyone only wants security.; The states rely more on alliances so as not to stand alone.

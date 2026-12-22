@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon? **Motive des Imperialismus**: Ich kann Motive des Imperialismus erklären, zum Beispiel wirtschaftliche Interessen, Nationalismus und die Vorstellung, überlegen zu sein.
 
+**Nationalismus** heißt: Man hält die eigene Nation für besonders wichtig und oft für besser als andere.
+
 **Kurz gesagt:** Im 19. Jahrhundert wollten die Großmächte Kolonien in Afrika und Asien. Großmächte sind besonders starke Staaten wie Großbritannien, Frankreich und Deutschland. Kolonien sind Gebiete, die ein fremder Staat beherrscht. Diese Eroberungspolitik heißt **Imperialismus**.
 
 Die Großmächte hatten dafür mehrere Gründe. Sie wollten Rohstoffe für ihre Fabriken und Käufer für ihre Waren. Außerdem waren sie stolz auf ihre Nation und hielten sich für überlegen. Weil oft mehrere Staaten dasselbe Gebiet wollten, gerieten sie in Streit.

@@ -47,9 +47,11 @@ The map of 1914 beside the map of 1919 and the League of Nations.
 
 **Key question: Was the peace of 1919 fair?**
 
-After the war four large empires were finished: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire, which was ruled from what is now Turkey.
+After the war four large empires were finished: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire, which was ruled from what is now Turkey. It had fought on Germany's side and lost.
 
-What did Europe look like before the war, and what afterwards? The map shows both. Switch between 1914 and 1919 and look for what is new.
+What did Europe look like before the war, and what afterwards? The map shows both. Switch between 1914 and 1919 and look for what has changed.
+
+The colours help you: blue shows the states of the Triple Alliance in 1914 and the losers in 1919. Red shows their opponents, who are the victors in 1919. Purple shows new states, orange is Soviet Russia, green shows other states.
 
 Interactive: Map of Europe. 1914: Germany, Austria-Hungary and Russia as large empires. 1919: new states Poland, Czechoslovakia, Kingdom of Serbs, Croats and Slovenes, Austria, Hungary, Estonia, Latvia, Lithuania, Soviet Russia. Alsace-Lorraine is French again.
 
@@ -63,7 +65,7 @@ The areas are drawn from today's borders and our own border lines, so they are o
 
 **Who was to belong where?** US President Wilson wanted peoples to decide this for themselves (**self-determination**). He hoped to remove a reason for new wars in this way. Many peoples, such as the Poles, wanted a state of their own at last. But this only partly worked, because different peoples often lived mixed together. So many new states had **minorities**: people who belonged to a different people from the majority. That led to new quarrels.
 
-**How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Its idea lives on today in the **United Nations**, to which almost all states belong.
+**How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Nor did it have an army of its own. Its idea lives on today in the **United Nations**, to which almost all states belong.
 
 - **League of Nations**: An association of states meant to prevent wars through negotiation. It was founded in 1920.
 
@@ -88,9 +90,10 @@ The areas are drawn from today's borders and our own border lines, so they are o
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Poland – Yes, from areas of three former empires.
   - ✗ Romania – Romania already existed in 1914, it only grew.
-  - ✓ Czechoslovakia – Yes, from parts of Austria-Hungary.
+  - ✓ Lithuania – Yes, from the Russian Empire.
   - ✓ Estonia – Yes, from the Russian Empire.
-- Solution: Poland; Czechoslovakia; Estonia
+  - ✗ Serbia – Serbia already existed in 1914. In 1919 it became part of a larger kingdom.
+- Solution: Poland; Lithuania; Estonia
 - Explanation: Because large empires broke up, new states could form. Other states grew.
 - Link: [../?via=tutor#neue-staaten](../?via=tutor#neue-staaten)
 
@@ -109,7 +112,7 @@ The areas are drawn from today's borders and our own border lines, so they are o
 
 ### Exercise selbstbestimmung
 
-- Task: From 1919 every people in Europe had its own state in which no other peoples lived.
+- Task: Because new states were formed in 1919, there were hardly any quarrels between peoples in Europe any more.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
 - Explanation: Peoples often lived mixed together. So many states had minorities, and that led to quarrels.
@@ -120,10 +123,10 @@ The areas are drawn from today's borders and our own border lines, so they are o
 - Task: What link is there between the League of Nations of 1920 and today?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The League still exists unchanged and meets in Geneva every year. – It was dissolved in 1946.
+  - ✗ The United Nations is the League of Nations, just with a new name. – The League was dissolved in 1946.
   - ✓ Its idea lives on in the United Nations, to which almost all states belong. – Right: there too states are meant to negotiate instead of fighting.
   - ✗ The United Nations has exactly the same members as the League had then. – The United Nations has many more members.
-  - ✗ The League became the European Union as soon as the USA had joined. – The USA never joined the League.
+  - ✗ The United Nations is meant to make sure that the borders of 1919 stay in force. – Its aim is peace, not the map of 1919.
 - Solution: Its idea lives on in the United Nations, to which almost all states belong.
 - Explanation: The League failed, but its idea remained. The United Nations (UN) tries to settle quarrels between states together.
 - Link: [../?via=tutor#heute](../?via=tutor#heute)

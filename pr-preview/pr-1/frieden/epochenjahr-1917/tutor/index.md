@@ -49,16 +49,16 @@ Warum 1917 als Wendejahr gilt: der Kriegseintritt der USA und die Revolution in 
 
 Ein **Epochenjahr** ist ein Wendejahr: Danach ist vieles anders als davor. 1917 gilt als ein solches Jahr, weil zwei Ereignisse die Welt veränderten.
 
-**Erstens traten die USA in den Krieg ein.** Deutschland wollte Großbritannien vom Nachschub abschneiden. Deshalb ließ es seine U-Boote auch Handelsschiffe ohne Warnung versenken. Dabei starben auch Amerikaner. Dann wurde ein geheimes deutsches Telegramm bekannt: Deutschland bot Mexiko ein Bündnis gegen die USA an. Darum erklärten die USA im April 1917 Deutschland den Krieg. Sie kämpften nun an der Seite der Entente, zu der Frankreich und Großbritannien gehörten, und brachten viele Soldaten und viel Material.
+**Erstens traten die USA in den Krieg ein.** Großbritannien ist eine Insel und bekam vieles mit Schiffen. Deutschland wollte diesen Nachschub abschneiden. Deshalb ließ es seine U-Boote (Schiffe, die unter Wasser fahren) auch Handelsschiffe ohne Warnung versenken. Dabei starben auch Amerikaner. Dann wurde ein geheimes deutsches Telegramm bekannt: Deutschland bot Mexiko ein Bündnis gegen die USA an. Darum erklärten die USA im April 1917 Deutschland den Krieg. Sie kämpften nun an der Seite der Entente, zu der Frankreich und Großbritannien gehörten, und brachten viele Soldaten und viel Material.
 
 **Zweitens begann in Russland die Revolution.** Die Bolschewiki, die Partei Lenins, übernahmen die Macht. Weil sie Frieden versprochen hatten, stieg Russland 1918 aus dem Krieg aus.
 
-**Zwei Ideen standen sich nun gegenüber.** US-Präsident Wilson wollte einen Frieden, in dem die Völker selbst bestimmen, zu welchem Staat sie gehören. Lenin wollte, dass die Arbeiter überall die Macht übernehmen. Wie unterschieden sich die beiden Staaten? Die Tabelle vergleicht sie. Privateigentum heißt dabei: Fabriken oder Land dürfen einzelnen Menschen gehören.
+**Zwei Ideen standen sich nun gegenüber.** US-Präsident Wilson wollte einen Frieden, in dem die Völker selbst bestimmen, zu welchem Staat sie gehören. Lenin wollte, dass die Arbeiter überall die Macht übernehmen. In Sowjetrussland, so hieß Russland unter Lenin, sagten die Bolschewiki, ihre Partei regiere für die Arbeiter. Wie unterschieden sich die beiden Staaten? Die Tabelle vergleicht sie. Privateigentum heißt dabei: Fabriken oder Land dürfen einzelnen Menschen gehören.
 
 USA und Sowjetrussland im Vergleich:
 - Land | Staat, Wirtschaft und Ziel
 - USA (Wilson) | Demokratie mit freien Wahlen. Privateigentum. Ziel: Frieden durch Selbstbestimmung der Völker.
-- Russland (Lenin) | Herrschaft einer Partei. Eigentum gehört dem Staat. Ziel: weltweite Revolution der Arbeiter.
+- Sowjet­russland (Lenin) | Herrschaft einer Partei. Eigentum gehört dem Staat. Ziel: weltweite Revolution der Arbeiter.
 
 - **Epochenjahr**: Ein Jahr, in dem sich so viel ändert, dass man danach von einer neuen Zeit spricht.
 
@@ -92,10 +92,10 @@ USA und Sowjetrussland im Vergleich:
 - Aufgabe: Warum traten die USA im April 1917 in den Krieg ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die USA wollten Russland nach der Revolution erobern und seine Rohstoffe nutzen. – Die USA erklärten nicht Russland den Krieg, sondern Deutschland.
-  - ✗ Die USA gehörten seit 1914 zur Entente und mussten nun ihr Versprechen halten. – Bis 1917 kämpften die USA nicht mit und gehörten nicht zur Entente.
-  - ✗ Die USA wollten Frankreich daran hindern, den Krieg allein zu gewinnen. – Die USA kämpften an der Seite Frankreichs.
   - ✓ Deutsche U-Boote töteten auch Amerikaner, und Deutschland warb um Mexiko. – Richtig: Beides ließ die Stimmung in den USA umschlagen.
+  - ✗ Die USA wollten Russland nach der Revolution erobern und seine Rohstoffe nutzen. – Die USA erklärten nicht Russland den Krieg, sondern Deutschland.
+  - ✗ Die USA wollten den gestürzten Zaren in Russland wieder an die Macht bringen. – Die USA erklärten Deutschland den Krieg, nicht den Gegnern des Zaren.
+  - ✗ Die USA wollten Frankreich daran hindern, den Krieg allein zu gewinnen. – Die USA kämpften an der Seite Frankreichs.
 - Lösung: Deutsche U-Boote töteten auch Amerikaner, und Deutschland warb um Mexiko.
 - Erklärung: Die USA sahen ihre Menschen auf See und ihr Land durch das angebotene Bündnis bedroht.
 - Link: [../?via=tutor#usa-warum](../?via=tutor#usa-warum)
@@ -104,14 +104,14 @@ USA und Sowjetrussland im Vergleich:
 
 - Aufgabe: Zu wem gehört welche Idee von 1917? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Freie Wahlen und Privateigentum – USA; Eine Partei herrscht, Eigentum gehört dem Staat – Sowjetrussland; Selbstbestimmung der Völker als Grundlage des Friedens – Wilsons Forderung
-- Erklärung: Die USA waren eine Demokratie, und ihr Präsident Wilson forderte Selbstbestimmung. In Sowjetrussland herrschte nur eine Partei.
+- Lösung: Freie Wahlen und Privateigentum – USA; Eine Partei herrscht, Eigentum gehört dem Staat – Sowjetrussland
+- Erklärung: Die USA waren eine Demokratie mit Privateigentum. In Sowjetrussland herrschte nur eine Partei, und der Staat besaß das Eigentum.
 - Link: [../?via=tutor#kraefte-ideen](../?via=tutor#kraefte-ideen)
 
 ### Aufgabe krieg-ende-1917
 
-- Aufgabe: 1917 war das Jahr, in dem der Erste Weltkrieg endete.
+- Aufgabe: Die USA hatten schon seit 1914 im Ersten Weltkrieg mitgekämpft.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Der Krieg endete erst im November 1918 mit dem Waffenstillstand. 1917 änderte sich seine Richtung, weil die USA eintraten und in Russland die Revolution begann.
+- Erklärung: Die USA traten erst im April 1917 in den Krieg ein. Deshalb änderte sich in diesem Jahr das Kräfteverhältnis.
 - Link: [../?via=tutor#krieg-ende-1917](../?via=tutor#krieg-ende-1917)

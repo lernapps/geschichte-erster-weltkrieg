@@ -53,7 +53,7 @@ A monument is a **trace**: it recalls the war and also shows how people afterwar
 
 **What is written on the stones?** In the 1920s people often wrote “To the heroes” on them. In this way they said: the soldiers gave their lives for the fatherland. Many wanted to believe that the death had a meaning.
 
-**A new view.** The Second World War followed from 1939 to 1945. Afterwards many people wanted to warn against war. So in many places the inscription was added to or replaced. Today it often says “A warning for peace” or “To the victims of war and violence”.
+**A new view.** The Second World War followed from 1939 to 1945. It brought even more death and destruction. Afterwards many people wanted to warn against war. So in many places the inscription was added to or replaced. Today it often says “A warning for peace” or “To the victims of war and violence”.
 
 **Days of remembrance.** In Germany people remember the dead every November on the **People's Day of Mourning** (Volkstrauertag). In France and Britain 11 November is a day of remembrance, because on that day in 1918 the guns fell silent.
 
@@ -77,7 +77,7 @@ A monument is a **trace**: it recalls the war and also shows how people afterwar
 
 - Task: These inscriptions are on monuments to the war dead. What do they want to say?
 - Answer format: match each item on the left with one on the right
-- Solution: “To the heroes of our parish” – It honours death as a sacrifice for the fatherland.; “A warning for peace” – It warns against waging war again.; “To the victims of war and violence” – It remembers all who suffered.
+- Solution: “To the heroes of our parish” – The soldiers' death had a meaning.; “A warning for peace” – Such a thing must not happen again.; “To the victims of war and violence” – Not only soldiers suffered.
 - Explanation: Monuments can say very different things. The inscription shows how people at that time looked at the war.
 - Link: [../?via=tutor#inschrift-haltung](../?via=tutor#inschrift-haltung)
 
@@ -86,9 +86,9 @@ A monument is a **trace**: it recalls the war and also shows how people afterwar
 - Task: A monument from 1925 says “To the heroes of our parish”. What can be concluded from it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ All the people in the village thought exactly the same about the war. – A monument shows the attitude of those who built it, not of everyone.
-  - ✗ The village had been especially successful and belonged to the winners. – The inscription honours the dead and says nothing about a victory.
-  - ✗ The parish wanted to warn people never to wage a war ever again. – “A warning for peace” would fit that better.
+  - ✗ The inscription reports soberly how the soldiers themselves experienced the war. – The inscription comes from the builders. It shows their attitude, not what the dead went through.
+  - ✗ The village had been especially successful in the war and was among the winners. – The inscription honours the dead and says nothing about a victory.
+  - ✗ The parish wanted to warn people never to wage war again. – “A warning for peace” would fit that better.
   - ✓ The builders wanted to honour the dead as people who gave their lives for their country. – Right: the inscription shows the attitude of the builders.
 - Solution: The builders wanted to honour the dead as people who gave their lives for their country.
 - Explanation: A monument is a trace: it shows how its builders wanted to remember.
@@ -108,7 +108,7 @@ A monument is a **trace**: it recalls the war and also shows how people afterwar
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ From the inscriptions and what they say about death in war. – Yes, the inscription shows the attitude of the builders.
-  - ✗ From the stones and how hard and how expensive each of them is. – The stone says little about how people wanted to remember.
+  - ✗ From the number of names, because the more names, the more strongly it warns against war. – The number of names shows how many died, not what the builders wanted to say.
   - ✓ From whom they remember, for example only soldiers or all victims. – Yes, that shows whose suffering people wanted to see.
   - ✓ From the years they were built and what people had lived through before. – Yes, the Second World War changed how many people saw things.
 - Solution: From the inscriptions and what they say about death in war.; From whom they remember, for example only soldiers or all victims.; From the years they were built and what people had lived through before.
@@ -117,13 +117,14 @@ A monument is a **trace**: it recalls the war and also shows how people afterwar
 
 ### Exercise lage-und-gruende
 
-- Task: Describe in your own words what the situation of the soldiers at the front and of the families at home was like in the First World War, and what made people keep going for a long time and later often go on strike.
+- Task: Describe in your own words what the situation of the soldiers at the front and of the families at home was like in the First World War, and what made people keep going for a long time and later often go on strike. Also explain why monuments were built afterwards.
 - Answer format: type it in their own words, or write it on paper and take a photo of the sheet
 - A good answer has (P1, P2 … as the app names them):
   - P1 (content) I describe the soldiers' situation, for example trenches, wet and constant danger to life. Source: [/krieg-der-maschinen/stellungskrieg/#graben](../../../krieg-der-maschinen/stellungskrieg/#graben)
   - P2 (content) I give reasons why the soldiers stayed, such as orders and punishment, their country or their comrades. Source: [/krieg-der-maschinen/stellungskrieg/#graben](../../../krieg-der-maschinen/stellungskrieg/#graben)
   - P3 (content) I describe the situation at home, for example hunger and new work for women. Source: [/krieg-der-maschinen/heimatfront/#heimat](../../../krieg-der-maschinen/heimatfront/#heimat)
   - P4 (content) I explain why people at home carried on and why many later went on strike. Source: [/krieg-der-maschinen/heimatfront/#heimat](../../../krieg-der-maschinen/heimatfront/#heimat)
-- Model answer: On the Western Front the soldiers lay in wet, muddy trenches. Their lives were constantly in danger, and the front hardly moved. Still they stayed, because they had to obey orders and running away was harshly punished. Many also believed they were defending their country and did not want to let their comrades down. At home there was hunger, because British ships closed the sea routes and the fields lacked men and fertiliser. Many women took over the men's work, because families needed money and soldiers needed weapons. Many kept going because they thought of their relatives at the front and believed their country had to defend itself. As the war went on and on, hunger and exhaustion grew. So many went on strike: they wanted enough to eat and peace.
+  - P5 (content) I explain why monuments were built after the war. Source: [/krieg-der-maschinen/erinnerung/#einstieg](../../../krieg-der-maschinen/erinnerung/#einstieg)
+- Model answer: On the Western Front the soldiers lay in wet, muddy trenches. Their lives were constantly in danger, and the front hardly moved. Still they stayed, because they had to obey orders and running away was harshly punished. Many also believed they were defending their country and did not want to let their comrades down. At home there was hunger, because British ships closed the sea routes and the fields lacked men and fertiliser. Many women took over the men's work, because families needed money and soldiers needed weapons. Many kept going because they thought of their relatives at the front and believed their country had to defend itself. As the war went on and on, hunger and exhaustion grew. So many went on strike: they wanted enough to eat and peace. After the war people built monuments because many families had lost relatives who were buried far away. They wanted a place to mourn.
 - How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
 - Link: [../?via=tutor#lage-und-gruende](../?via=tutor#lage-und-gruende)

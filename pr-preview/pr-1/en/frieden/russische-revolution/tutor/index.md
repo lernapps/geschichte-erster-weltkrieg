@@ -45,6 +45,8 @@ How the Tsar was overthrown and Lenin and the Bolsheviks took power in autumn 19
 
 ### Hunger and war in Russia
 
+When was this? The timeline shows where the Russian Revolution sits in history, next to events you may know.
+
 Interactive: Timeline: The years 1917 to 1919 late in modern times. Before: French Revolution 1789, imperialism about 1880.
 
 **Key question: Why was 1917 a turning point, and was the peace of 1919 fair?**
@@ -52,6 +54,8 @@ Interactive: Timeline: The years 1917 to 1919 late in modern times. Before: Fren
 First we look at Russia. It was ruled by the **Tsar**, an emperor with almost unlimited power. He was called Nicholas II and did not want to share his power. Since 1914 Russia had been at war with Germany and Austria-Hungary.
 
 **The soldiers** suffered badly in this war. Millions had died, and there was no victory in sight.
+
+**The peasants** often had too little land of their own and wanted more.
 
 **People in the cities** were hungry because there was not enough bread. That is why workers in the capital, Petrograd, went on strike in spring 1917: they stopped working and demanded bread and an end to the war.
 
@@ -103,24 +107,24 @@ In March 1917 a huge crowd with soldiers, flags and a brass band marched through
 - Task: Someone says at the time: “The revolution in Russia only came because Lenin wanted it.” Which answer fits best?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Yes: without Lenin the Tsar would never have fallen, because he started the strike. – When the Tsar fell, Lenin was still abroad.
   - ✗ No: it only came because the Tsar was a weak ruler and therefore had no army left. – The army still existed. But many soldiers refused orders.
-  - ✗ No: it came because neighbouring states had conquered Russia with money and weapons. – Russia had not been conquered. The unrest grew inside the country.
   - ✓ No: war and hunger had prepared the ground, and Lenin used this situation. – Right: the causes were there before Lenin came to Petrograd.
-  - ✗ Yes: Russia had won the war, and only Lenin asked for more rights. – Russia suffered defeats, and people protested before Lenin returned.
+  - ✗ No: only the provisional government wanted it, in order to end the war. – The provisional government only came out of the revolution and carried on the war.
 - Solution: No: war and hunger had prepared the ground, and Lenin used this situation.
 - Explanation: War and hunger were causes. The strikes in Petrograd were the trigger that set off the fall of the Tsar.
 - Link: [../?via=tutor#ursachen-revolution](../?via=tutor#ursachen-revolution)
 
 ### Exercise bolschewiki-versprechen
 
-- Task: In 1917 a Russian soldier at the front hears: the provisional government wants to keep fighting, Lenin wants peace. Why do many soldiers prefer to side with Lenin?
+- Task: In 1917 many peasants in Russia side with the Bolsheviks. Why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ They think Lenin is an officer who knows more about war. – Lenin was a politician, not an officer.
-  - ✓ They have had enough of the dying, and peace means an end to it for them. – Right: Lenin promised what the soldiers wanted most urgently.
-  - ✗ They want to win the war and believe Lenin has the better plan. – Lenin wanted to end the war, not to win it.
-  - ✗ They hope the Tsar will return as soon as Lenin is in power. – The Bolsheviks did not want a Tsar.
-- Solution: They have had enough of the dying, and peace means an end to it for them.
+  - ✓ The Bolsheviks promise them land, because many have too little of their own. – Right: Lenin's party promised what many peasants wished for.
+  - ✗ The Bolsheviks want to bring back the Tsar, who had protected the peasants. – The Bolsheviks did not want a Tsar.
+  - ✗ The Bolsheviks want to keep fighting in order to conquer land for the peasants. – The Bolsheviks promised peace, not conquests.
+  - ✗ The provisional government has given them land, which the Bolsheviks protect. – The Bolsheviks were opponents of the provisional government.
+- Solution: The Bolsheviks promise them land, because many have too little of their own.
 - Explanation: Each promise met a need, peace that of the soldiers, land that of the peasants, bread that of the townspeople.
 - Link: [../?via=tutor#bolschewiki-versprechen](../?via=tutor#bolschewiki-versprechen)
 

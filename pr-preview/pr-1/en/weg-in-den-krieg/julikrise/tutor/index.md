@@ -49,9 +49,9 @@ From the assassination in Sarajevo to the declarations of war: how one event bec
 
 **The situation.** Europe's great powers, the especially strong states, faced each other in two camps. The **Triple Alliance** was Germany, Austria-Hungary and Italy; the **Entente** was France, Russia and Britain. They distrusted each other and raced to build up weapons.
 
-**The assassination.** On 28 June 1914 a young Serb shot Franz Ferdinand and his wife Sophie in Sarajevo. Franz Ferdinand was the heir to the throne: he was to become emperor of Austria-Hungary. The city of Sarajevo then belonged to Austria-Hungary.
+**The assassination.** On 28 June 1914 a young Serb shot Franz Ferdinand and his wife Sophie in Sarajevo. Franz Ferdinand was the heir to the throne: he was to become emperor of Austria-Hungary. The city of Sarajevo then belonged to Austria-Hungary. The killer wanted the Serbs in Austria-Hungary to belong to Serbia. Austria-Hungary believed that people from Serbia had helped him, and blamed Serbia.
 
-**Trigger and causes.** The shots were the **trigger**: they set off the crisis. The **causes** lay deeper: alliances, the arms race, quarrels over colonies (ruled areas in distant lands) and exaggerated national pride. The five weeks after the assassination are called the **July Crisis**.
+**Trigger and causes.** The shots were the **trigger**: they set off the crisis. The **causes** lay deeper: alliances, the arms race, quarrels over colonies and national pride. Quarrels over colonies (ruled areas in distant lands) had made the states opponents. Many thought their own country better than others and did not want to give in. The five weeks after the assassination are called the **July Crisis**.
 
 Picture: Black-and-white photo: Uniformed policemen lead a man away through a crowd in front of a building. Caption: Photo: an arrest in Sarajevo on 28 June 1914. People often say it shows the assassin. But researchers think the police may have led away an uninvolved bystander.
 
@@ -64,16 +64,16 @@ Picture: Black-and-white photo: Uniformed policemen lead a man away through a cr
 How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The timeline tells the most important steps in our own words.
 
 - 1914-07-05: Blank cheque – Germany promises Austria-Hungary help, whatever it does against Serbia. A “blank cheque” is a cheque where the other person may fill in any amount.
-- 1914-07-23: Ultimatum – Austria-Hungary makes very harsh demands of Serbia. Serbia has 48 hours. Such a final demand with a deadline is called an ultimatum.
+- 1914-07-23: Ultimatum – Austria-Hungary makes very harsh demands of Serbia. Serbia has only 48 hours, which leaves hardly any time to negotiate. Such a final demand with a deadline is called an ultimatum.
 - 1914-07-25: Serbia's answer – Serbia accepts almost all the demands. Still, Austria-Hungary is not satisfied.
 - 1914-07-28: War on Serbia – Austria-Hungary declares war on Serbia.
 - 1914-07-30: Russia mobilises – Russia calls up its soldiers to help Serbia. This is called mobilisation. The Tsar, Russia's emperor, and the German Kaiser still exchange telegrams. But the armies are already gathering.
 - 1914-08-01: Germany declares war on Russia – Because Russia mobilises, Germany declares war on it, and two days later also on Russia's partner France.
 - 1914-08-04: Invasion of Belgium – German troops march into Belgium, although the country is neutral and belongs to neither camp. So Britain declares war on Germany.
 
-How did the crisis jump from city to city? The drawing shows it as a chain.
+How did the crisis jump from city to city? The drawing shows the capitals as a chain, from left to right.
 
-Picture: A row of seven boxes with arrows leading from Sarajevo through Vienna, Berlin and Saint Petersburg to London and Paris. Caption: Drawing: Like a spark, the crisis reached one capital after another.
+Picture: Seven boxes joined by arrows from left to right: 1 Sarajevo, 2 Vienna, 3 Belgrade, 4 Saint Petersburg, 5 Berlin, 6 Paris, 7 London. Caption: Drawing: Like a spark, the crisis reached one capital after another. Labels: 1 Sarajevo, 2 Vienna, 3 Belgrade, 4 Saint Petersburg, 5 Berlin, 6 Paris, 7 London
 
 ### What drove the governments
 
@@ -81,7 +81,7 @@ Why did no government stop the crisis? Each had its own worries and aims.
 
 **Austria-Hungary wanted to weaken Serbia.** Many peoples lived in this empire, including Serbs. The government feared that Serbia might stir them up and the empire would break apart. So after the assassination it wanted to strike hard.
 
-**Germany wanted to keep its partner.** Austria-Hungary was its most important ally. The German government felt surrounded by enemies and feared that Russia was getting stronger and stronger. Some thought: better war now than later. In the war the leaders wanted to defeat France quickly, before Russia was ready. So they sent their troops through Belgium.
+**Germany wanted to keep its partner.** Austria-Hungary was its most important ally. The German government felt surrounded by enemies and feared that Russia was getting stronger and stronger. Some thought: better war now than later. The leaders expected to have to fight Russia and its partner France at the same time. So they wanted to defeat France quickly first. The way through Belgium avoided the strongly fortified French border.
 
 **Russia wanted to stand by Serbia.** Russians and Serbs saw each other as related peoples. The Tsar also did not want to lose his influence in south-eastern Europe.
 
@@ -90,6 +90,8 @@ Why did no government stop the crisis? Each had its own worries and aims.
 **Britain did not want one state to dominate Europe.** It had promised to protect Belgium's neutrality. So the German invasion tipped the balance.
 
 **And the people?** Many cheered, others were afraid. Many believed they had to defend their country and that the war would soon be over.
+
+**Could the war have been stopped?** Yes, at several points: Austria-Hungary could have accepted Serbia's answer, Germany could have advised restraint, and Russia could have waited to mobilise.
 
 ### Practice
 
@@ -118,10 +120,10 @@ Why did no government stop the crisis? Each had its own worries and aims.
 - Task: A classmate says: “The First World War only began because shots were fired in Sarajevo.” Which answer is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The shot was the cause, and alliances and the arms race were only the trigger. – That swaps trigger and cause.
-  - ✗ The shot meant nothing because the governments had long decided on war. – The crisis only arose after the assassination.
   - ✓ The shot was the trigger, but alliances and the arms race were deeper causes. – Right: trigger and causes are different things.
-  - ✗ The shot was the only cause, for without it there would never have been war. – A trigger alone does not explain why it went so far.
+  - ✗ The shot was the cause, and alliances and the arms race were only the trigger. – That swaps trigger and cause.
+  - ✗ The shot was one cause among many; there was no particular trigger. – Think about which event set off the crisis.
+  - ✗ The shot was the main reason, because only then did the two camps form. – Check how long the alliances had existed.
 - Solution: The shot was the trigger, but alliances and the arms race were deeper causes.
 - Explanation: A trigger sets off, causes make it possible.
 - Link: [../?via=tutor#anlass-ursache](../?via=tutor#anlass-ursache)
@@ -131,8 +133,8 @@ Why did no government stop the crisis? Each had its own worries and aims.
 - Task: You judge: at which points could governments still have stopped the war? Choose everything that fits.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The USA steps in as early as July 1914 and forces the great powers to make peace. – The USA stayed out of the war until 1917.
   - ✓ Austria-Hungary accepts Serbia's almost complete answer instead of declaring war. – Yes, an agreement was close, but the government did not use it.
+  - ✗ Britain declares war on Germany right after the assassination. – That would not have prevented the war, it would have started it earlier.
   - ✓ Germany advises Austria-Hungary to hold back instead of promising it help. – Yes, with the “blank cheque” Austria-Hungary felt safe enough to go to war.
   - ✓ Russia waits to call up its soldiers as long as talks are still going on. – Yes, but Russia did not want to be ready too late in case of an attack.
 - Solution: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.; Germany advises Austria-Hungary to hold back instead of promising it help.; Russia waits to call up its soldiers as long as talks are still going on.
@@ -144,7 +146,7 @@ Why did no government stop the crisis? Each had its own worries and aims.
 - Task: Austria-Hungary gave Serbia a deadline for its answer. How many hours did Serbia have?
 - Answer format: type a number (hours)
 - Solution: 48 hours
-- Explanation: Serbia had two days, so 48 hours. The deadline was very short because Serbia was not meant to have time to negotiate.
+- Explanation: Serbia had two days, so 48 hours. The deadline was very short because Serbia was meant to have hardly any time to negotiate.
 - Link: [../?via=tutor#ultimatum-frist](../?via=tutor#ultimatum-frist)
 
 ### Exercise einmarsch-belgien

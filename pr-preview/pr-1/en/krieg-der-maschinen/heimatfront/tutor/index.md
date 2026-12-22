@@ -49,7 +49,7 @@ How the war changed life at home: hunger, ration cards and women's work.
 
 Soldiers at the front were not the only ones who experienced the war. At home, on the **home front**, it changed everyday life too. A letter shows how. Karl's sister Anna answers him in the winter of 1916. Anna is invented, but her letter is based on real letters of the time.
 
-> Dear Karl, we can only get bread with ration coupons now. It is dry and tastes of potatoes. We have not seen meat for weeks. We eat swedes in the morning, at noon and in the evening. I work in the factory now, filling shells. The money hardly lasts. The children cry from hunger. When are you coming home? Your Anna
+> Dear Karl, we can only get bread with ration coupons now. It is dry and tastes of potatoes. We have not seen meat for weeks. We eat swedes in the morning, at noon and in the evening. I work in the factory now, filling shells. The money hardly lasts. The neighbours' children cry from hunger. When are you coming home? Your Anna
 >
 > – Anna (invented, based on letters of the time), Letter to Karl, 1916
 
@@ -61,15 +61,17 @@ Source card for Anna's letter:
 - **When?** | Winter 1916
 - **For whom?** | for her brother at the front
 - **Why?** | She wants to tell him about daily life and to know when he is coming home.
-- **Relic or retelling?** | Anna's letter is rebuilt, so it is a retelling. A real letter would be a relic.
+- **Remains or later account?** | A real letter from the time would be remains. Anna's letter was made up today, modelled on real letters. So it is a later account.
 
 ### Life at home
 
-**Why was there so little to eat?** Britain wanted Germany to give up. So British ships closed the sea routes. This is called a **naval blockade**. Hardly any food arrived from abroad any more. At the same time, the fields lacked men and fertiliser.
+**Why was there so little to eat?** Britain wanted Germany to give up. So British ships closed the sea routes. This is called a **naval blockade**. Before the war Germany had bought a lot of food and fertiliser abroad. Now hardly any of it arrived. At the same time, the fields lacked men and fertiliser.
 
-**Hunger.** From 1915 there were **ration cards**, so that the scarce food could be shared out. In the winter of 1916/17 the potato harvest was bad. Many people went hungry and ate almost nothing but swedes.
+**Hunger.** From 1915 there were **ration cards** with the coupons Anna writes about. This was how the scarce food was shared out. In the winter of 1916/17 the potato harvest was bad. Many people went hungry and ate almost nothing but swedes.
 
-**Women's work.** The men were at the front, but the work was still there. The army needed weapons, and families needed money. So many women worked in factories, on the trams and on farms. Many kept going because they were thinking of their husbands and sons at the front and believed their country had to defend itself.
+**Women's work.** The men were at the front, but the work was still there. The army needed weapons, and families needed money. So many women worked in factories, on the trams and on farms. 
+
+**Keeping going.** Many families kept going because they were thinking of their husbands and sons at the front and believed their country had to defend itself.
 
 The photo shows one of these new jobs.
 
@@ -77,11 +79,11 @@ Picture: Black-and-white photo of a tram. Women in uniform stand on the platform
 
 How did governments get people to take part? They needed more and more soldiers and a lot of money. So they used posters. Such advertising for an opinion or a goal is called **propaganda**.
 
-Picture: Poster: A man in a waistcoat with the British flag points his finger at the viewer. Behind him stands a line of soldiers with a gap. Caption: British recruiting poster “Who's absent? Is it you?”, about 1915. The poster was meant to make men join the army.
+Picture: Poster: A man in a waistcoat with the British flag points his finger at the viewer. Behind him stands a line of soldiers with a gap. Caption: British recruiting poster “Who's absent? Is it you?”, about 1915. The man is John Bull, a figure who stands for Britain. The poster was meant to make men join the army.
 
 Postcards showed the war too. How did they present the death of a soldier?
 
-Picture: Coloured postcard: A soldier with a pack kneels at a wooden cross in a meadow. Below it says “Ich hatt' einen Kameraden!”. Caption: Field post card “Ich hatt' einen Kameraden” (after a well-known song), about 1915. Soldiers and families sent such printed cards.
+Picture: Coloured postcard: A soldier with a pack kneels at a wooden cross in a meadow. Below it says “Ich hatt' einen Kameraden!”. Caption: Field post card “Ich hatt' einen Kameraden” (after a well-known song), about 1915. Soldiers and families sent such printed cards. This card shows death as quiet and peaceful: a cross in a meadow, a mourning friend. The horrors of battle are not shown.
 
 There was propaganda in Germany too. A poster of 1917 shows a large sword above a landscape. It calls on people to buy **war bonds**: they were to lend the state money for the war. You can find the poster in the [Library of Congress collection](https://www.loc.gov/pictures/item/2004665880/).
 
@@ -93,9 +95,9 @@ Did people in Germany stick together? At the start of the war Kaiser Wilhelm II 
 
 > I no longer know any parties, I only know Germans.
 >
-> – Kaiser Wilhelm II, Speech of the Kaiser, 1914
+> – Kaiser Wilhelm II, Speech from the throne to the Reichstag, 1914
 
-Retelling (today): This is called the “truce within the walls” (Burgfrieden). The parties promised not to quarrel during the war, because most of them believed Germany had to defend itself. But the war went on, and hunger and exhaustion grew. So the quarrels returned. Many people **went on strike**, that is, they stopped working, because they wanted enough to eat and peace.
+Today this is called the Burgfrieden, the “castle truce”: like peace inside a castle under attack. The parties, the political groups in the Reichstag (the parliament), promised not to quarrel during the war, because most of them believed Germany had to defend itself. But the war went on, and hunger and exhaustion grew. So the quarrels returned. Many people **went on strike**, that is, they stopped working, because they wanted enough to eat and peace.
 
 ### Practice
 
@@ -105,11 +107,11 @@ Retelling (today): This is called the “truce within the walls” (Burgfrieden)
 
 - Exercise `quelle-darstellung` (below)
 
-- Exercise `anna-quelle` (below)
+- Exercise `plakat-quelle` (below)
 
 ### Exercise heimat-veraenderung
 
-- Task: The invented Anna writes from Germany in 1916: “We can only get bread with ration coupons now.” And: “I work in the factory now, filling shells.” What does this show about the home front? Choose everything that is true.
+- Task: The invented Anna writes from Germany in 1916: “We can only get bread with ration coupons now.” “The money hardly lasts.” And: “I work in the factory now, filling shells.” What does this show about the home front? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ Wages rose so much that families managed well. – Anna writes that the money hardly lasts.
@@ -125,26 +127,26 @@ Retelling (today): This is called the “truce within the walls” (Burgfrieden)
 - Task: Why did many people in Germany go hungry in the winter of 1916/17?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Germany sold its grain to the Entente, that is, to its enemies, in order to pay for weapons. – Germany was at war with the Entente and did not trade with it.
-  - ✓ British ships closed the sea routes, and the fields lacked both men and fertiliser. – Right: several reasons worked together.
-  - ✗ The soldiers in France received all of the food, so that nothing at all was left at home. – Soldiers often got too little as well.
+  - ✓ British ships closed the sea routes, the fields lacked men, and the potato harvest was bad. – Right: several reasons worked together.
+  - ✗ Only the potato harvest was bad, but enough other food still kept arriving from abroad. – Hardly any food arrived from abroad any more.
+  - ✗ The soldiers at the front received all of the food, so that nothing at all was left at home. – Soldiers often got too little as well.
   - ✗ The farmers chose to hand over less food because they had rejected the war from the start. – Above all, workers and fertiliser were missing.
-- Solution: British ships closed the sea routes, and the fields lacked both men and fertiliser.
+- Solution: British ships closed the sea routes, the fields lacked men, and the potato harvest was bad.
 - Explanation: Together, the naval blockade, missing workers and bad harvests led to hunger.
 - Link: [../?via=tutor#warum-hunger](../?via=tutor#warum-hunger)
 
 ### Exercise quelle-darstellung
 
-- Task: Is it a source from the time or a later retelling?
+- Task: Is it a source from the time or a later account?
 - Answer format: match each item on the left with one on the right
-- Solution: The Kaiser's speech of 1914 – Source from the time; The sentence “This is called Burgfrieden” on this page – Retelling of today; Anna's letter on this page – Rebuilt from real letters
-- Explanation: A source comes from the time. A retelling reports on it later. Anna's letter is invented and therefore only a rebuild.
+- Solution: The Kaiser's speech of 1914 – Source from the time; The sentence “Today this is called the Burgfrieden” – Account from today; The letter of the invented Anna – made up today, modelled on real letters
+- Explanation: A source comes from the time. An account reports on it only later. Anna's letter was made up today, so it is not a source from the war.
 - Link: [../?via=tutor#quelle-darstellung](../?via=tutor#quelle-darstellung)
 
-### Exercise anna-quelle
+### Exercise plakat-quelle
 
-- Task: Anna's letter on this page is a real letter from 1916.
+- Task: The British recruiting poster “Who's absent? Is it you?” of about 1915 is a source from the time.
 - Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: Anna is invented. Her letter is rebuilt from real letters and is therefore a retelling.
-- Link: [../?via=tutor#anna-quelle](../?via=tutor#anna-quelle)
+- Solution: The statement is true.
+- Explanation: The poster was made during the war. It shows how the government wanted to get men to join the army.
+- Link: [../?via=tutor#plakat-quelle](../?via=tutor#plakat-quelle)

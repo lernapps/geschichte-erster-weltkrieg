@@ -47,24 +47,26 @@ What the treaty of 1919 said and why many Germans rejected it, from German and F
 
 **Key question: Was the peace of 1919 fair?**
 
-Germany and its allies could no longer win the war. That is why Germany signed an **armistice** on 11 November 1918: the fighting stopped.
+In 1918 more and more soldiers arrived from the USA. Germany's soldiers were exhausted, and at home people went hungry and went on strike. So Germany could no longer win. In November 1918 there was a revolution and the Kaiser had to go.
 
-Afterwards the victors discussed the peace in Paris. Germany was not allowed to negotiate, only to send written objections. On 28 June 1919 it signed the **Treaty of Versailles** in the palace of Versailles. It did so under pressure, because otherwise the victors would have gone on fighting.
+On 11 November 1918 the new government signed an **armistice**: the fighting stopped.
+
+Afterwards the victors, above all France, Britain and the USA, discussed the peace in Paris. Germany was not allowed to negotiate, only to send written objections. On 28 June 1919 it signed the **Treaty of Versailles** in the palace of Versailles. It did so under pressure, because otherwise the victors would have gone on fighting.
 
 What did Germany have to give up, pay and accept under the treaty? The table shows the main terms. Reparations are payments for war damage. Conscription means that men have to become soldiers. The League of Nations was a new association of states.
 
 The main terms:
 - Term | Content
-- Territory | Alsace-Lorraine to France, large parts of Posen and West Prussia to Poland, plus North Schleswig and Eupen-Malmedy. Danzig and the Saar went under the League of Nations. All colonies were lost.
+- Territory | Alsace-Lorraine to France, large parts of Posen and West Prussia to Poland, North Schleswig to Denmark (after a vote), Eupen-Malmedy to Belgium. Danzig and the Saar went under the League of Nations. All colonies were lost.
 - Army | At most 100,000 soldiers, no tanks, no aircraft, no conscription.
 - Money | Reparations: Germany must pay for the victors' damage. How much was decided later.
-- Guilt | Article 231: Germany and its allies bear responsibility for all damage caused by the war.
+- Guilt | Article 231: Germany and its allies bear responsibility for all damage, because their attack had started the war.
 
 Picture: Painting of the Hall of Mirrors at Versailles: Delegates sit at long tables under tall windows and chandeliers. Caption: Painting by William Orpen: The signing of the peace in the Hall of Mirrors at Versailles on 28 June 1919. It is not a photograph: the painter decided what you see and how it looks.
 
 ### Two views
 
-**The German view:** What did rejection sound like in Germany? Philipp Scheidemann was head of the government at the time. He did not want to sign the treaty because he thought it unbearable. He compared it to chains.
+**The German view:** What did rejection sound like in Germany? Philipp Scheidemann was head of the government at the time. He did not want to sign the treaty because he thought it unbearable. So he resigned, and a new government signed. Before that he spoke in the National Assembly, the newly elected parliament. He meant: the hand of anyone who signs such a thing should wither. The chains stand for the treaty.
 
 > What hand would not wither that puts itself and us in these chains?
 >
@@ -105,7 +107,7 @@ Picture: Black-and-white photo of a huge crowd in front of the Reichstag buildin
 - Task: A German politician reads the Treaty of Versailles in 1919. What does it say? Choose everything that is true.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Germany keeps the borders of 1914 but must pay reparations. – Germany lost territory.
+  - ✗ Germany has to hand over all land west of the Rhine to France. – France received Alsace-Lorraine, not everything west of the Rhine.
   - ✓ Germany loses Alsace-Lorraine and all its colonies. – Yes, and in the east areas went to Poland.
   - ✓ The army is made much smaller and may not have tanks or aircraft. – Yes, Germany was no longer to be able to attack.
   - ✓ Germany pays reparations and bears responsibility for the damage. – Yes, many found the guilt clause especially unfair.
@@ -126,8 +128,8 @@ Picture: Black-and-white photo of a huge crowd in front of the Reichstag buildin
 - Task: Why did many Germans reject the Treaty of Versailles?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Above all they wanted to keep the colonies because most Germans lived there. – Most Germans did not live in the colonies.
-  - ✗ They believed the treaty banned Germany from having any industry in future. – The treaty did not ban industry.
+  - ✗ They were to hand Berlin to France and choose a new capital. – Berlin stayed German.
+  - ✗ They were to disband their army and could not keep a single soldier. – A small army was still allowed.
   - ✓ They were not allowed to negotiate and were to bear responsibility for the damage. – Right: that is why many called it a dictate.
   - ✗ They thought it too mild because France got hardly any payment for damage. – Most Germans found the treaty too harsh, and France was to receive payment.
 - Solution: They were not allowed to negotiate and were to bear responsibility for the damage.
@@ -149,7 +151,7 @@ Picture: Black-and-white photo of a huge crowd in front of the Reichstag buildin
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ It was fair, because whoever loses a war never gets a say in the peace. – That is only a claim. It does not explain what is fair about it.
   - ✓ Partly: France's damage called for payment, but Germany had no say. – Well supported: the judgement weighs up both views.
-  - ✗ It was unfair, because France alone gained new land through the treaty. – That is not true: Poland and other states also gained land.
+  - ✗ Partly: Germany did lose land, but in return it was able to negotiate itself. – That is not true: Germany was not allowed to negotiate.
 - Solution: Partly: France's damage called for payment, but Germany had no say.
 - Explanation: A good judgement rests on facts and considers what both sides had been through.
 - Link: [../?via=tutor#urteil](../?via=tutor#urteil)

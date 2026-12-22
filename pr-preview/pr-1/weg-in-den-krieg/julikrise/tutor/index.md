@@ -49,9 +49,9 @@ Vom Attentat in Sarajevo bis zu den Kriegserklärungen: Wie aus einem Anlass ein
 
 **Die Lage.** Europas Großmächte, die besonders starken Staaten, standen sich in zwei Lagern gegenüber. Im **Dreibund** waren Deutschland, Österreich-Ungarn und Italien, in der **Entente** Frankreich, Russland und Großbritannien. Sie misstrauten einander und rüsteten um die Wette auf.
 
-**Das Attentat.** Am 28. Juni 1914 erschoss ein junger Serbe in Sarajevo Franz Ferdinand und seine Frau Sophie. Franz Ferdinand war der Thronfolger: Er sollte Kaiser von Österreich-Ungarn werden. Die Stadt Sarajevo gehörte damals zu Österreich-Ungarn.
+**Das Attentat.** Am 28. Juni 1914 erschoss ein junger Serbe in Sarajevo Franz Ferdinand und seine Frau Sophie. Franz Ferdinand war der Thronfolger: Er sollte Kaiser von Österreich-Ungarn werden. Die Stadt Sarajevo gehörte damals zu Österreich-Ungarn. Der Täter wollte, dass die Serben in Österreich-Ungarn zu Serbien gehören. Österreich-Ungarn glaubte, dass Leute aus Serbien ihm geholfen hatten, und gab Serbien die Schuld.
 
-**Anlass und Ursachen.** Die Schüsse waren der **Anlass**, sie lösten die Krise aus. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien (beherrschte Gebiete in fernen Ländern) und übersteigerter Nationalstolz. Die fünf Wochen nach dem Attentat nennt man die **Julikrise**.
+**Anlass und Ursachen.** Die Schüsse waren der **Anlass**, sie lösten die Krise aus. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien und Nationalstolz. Der Streit um Kolonien (beherrschte Gebiete in fernen Ländern) hatte die Staaten zu Gegnern gemacht. Viele hielten ihr Land für besser als andere und wollten nicht nachgeben. Die fünf Wochen nach dem Attentat nennt man die **Julikrise**.
 
 Bild: Schwarz-weiß-Foto: Polizisten in Uniform führen einen Mann durch eine Menschenmenge vor einem Gebäude ab. Bildunterschrift: Foto: eine Festnahme in Sarajevo am 28. Juni 1914. Oft heißt es, das Bild zeige den Attentäter. Forschende halten es aber für möglich, dass die Polizei einen unbeteiligten Zuschauer abführte.
 
@@ -64,16 +64,16 @@ Bild: Schwarz-weiß-Foto: Polizisten in Uniform führen einen Mann durch eine Me
 Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Der Zeitstrahl erzählt die wichtigsten Schritte in unseren Worten.
 
 - 1914-07-05: Blankoscheck – Deutschland verspricht Österreich-Ungarn Hilfe, egal, was es gegen Serbien tut. Ein „Blankoscheck“ ist ein Scheck, in den der andere jede Summe eintragen darf.
-- 1914-07-23: Ultimatum – Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat 48 Stunden Zeit. Eine solche letzte Forderung mit Frist heißt Ultimatum.
+- 1914-07-23: Ultimatum – Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat nur 48 Stunden Zeit, so bleibt kaum Zeit zum Verhandeln. Eine solche letzte Forderung mit Frist heißt Ultimatum.
 - 1914-07-25: Serbiens Antwort – Serbien nimmt fast alle Forderungen an. Trotzdem ist Österreich-Ungarn nicht zufrieden.
 - 1914-07-28: Kriegserklärung an Serbien – Österreich-Ungarn erklärt Serbien den Krieg.
 - 1914-07-30: Russland mobilisiert – Russland ruft seine Soldaten zusammen, um Serbien zu helfen. Das heißt Mobilmachung. Der Zar, Russlands Kaiser, und der deutsche Kaiser schreiben sich noch Telegramme. Doch die Heere sammeln sich schon.
 - 1914-08-01: Deutschland erklärt Russland den Krieg – Weil Russland mobilisiert, erklärt Deutschland ihm den Krieg, zwei Tage später auch Russlands Partner Frankreich.
 - 1914-08-04: Einmarsch in Belgien – Deutsche Truppen marschieren in Belgien ein, obwohl das Land neutral ist, also zu keinem Lager gehört. Deshalb erklärt Großbritannien Deutschland den Krieg.
 
-Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt es als Kette.
+Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt die Hauptstädte als Kette, von links nach rechts.
 
-Bild: Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, Berlin und Sankt Petersburg bis nach London und Paris führen. Bildunterschrift: Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen.
+Bild: Sieben Kästchen, von links nach rechts durch Pfeile verbunden: 1 Sarajevo, 2 Wien, 3 Belgrad, 4 Sankt Petersburg, 5 Berlin, 6 Paris, 7 London. Bildunterschrift: Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen. Beschriftungen: 1 Sarajevo, 2 Wien, 3 Belgrad, 4 Sankt Petersburg, 5 Berlin, 6 Paris, 7 London
 
 ### Was die Regierungen antrieb
 
@@ -81,7 +81,7 @@ Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
 
 **Österreich-Ungarn wollte Serbien schwächen.** In diesem Reich lebten viele Völker, auch Serben. Die Regierung fürchtete, Serbien könnte sie aufhetzen und das Reich zerbrechen. Deshalb wollte sie nach dem Attentat hart durchgreifen.
 
-**Deutschland wollte seinen Partner halten.** Österreich-Ungarn war sein wichtigster Verbündeter. Die deutsche Regierung fühlte sich von Feinden umringt und fürchtete, Russland werde immer stärker. Manche meinten: lieber jetzt Krieg als später. Im Krieg wollte die Führung Frankreich schnell besiegen, bevor Russland bereit war. Deshalb schickte sie ihre Truppen durch Belgien.
+**Deutschland wollte seinen Partner halten.** Österreich-Ungarn war sein wichtigster Verbündeter. Die deutsche Regierung fühlte sich von Feinden umringt und fürchtete, Russland werde immer stärker. Manche meinten: lieber jetzt Krieg als später. Die Führung rechnete damit, gegen Russland und dessen Partner Frankreich zugleich kämpfen zu müssen. Deshalb wollte sie zuerst Frankreich schnell besiegen. Der Weg durch Belgien umging die stark befestigte französische Grenze.
 
 **Russland wollte Serbien beistehen.** Russen und Serben sahen sich als verwandte Völker. Außerdem wollte der Zar seinen Einfluss in Südosteuropa nicht verlieren.
 
@@ -90,6 +90,8 @@ Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
 **Großbritannien wollte keinen übermächtigen Staat in Europa.** Es hatte Belgien versprochen, dessen Neutralität zu schützen. Der deutsche Einmarsch gab deshalb den Ausschlag.
 
 **Und die Menschen?** Viele jubelten, andere hatten Angst. Viele glaubten, sie müssten ihr Land verteidigen und der Krieg werde bald vorbei sein.
+
+**Hätte man den Krieg aufhalten können?** Ja, an mehreren Stellen: Österreich-Ungarn hätte Serbiens Antwort annehmen, Deutschland zur Zurückhaltung raten und Russland mit der Mobilmachung warten können.
 
 ### Übung
 
@@ -118,10 +120,10 @@ Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
 - Aufgabe: Ein Mitschüler sagt: „Der Erste Weltkrieg begann nur, weil in Sarajevo geschossen wurde.“ Welche Antwort stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass. – Das vertauscht Anlass und Ursache.
-  - ✗ Der Schuss war ohne Bedeutung, weil die Regierungen den Krieg längst beschlossen hatten. – Die Krise entstand erst nach dem Attentat.
   - ✓ Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen. – Richtig: Anlass und Ursachen sind verschieden.
-  - ✗ Der Schuss war die einzige Ursache, denn ohne ihn hätte es nie Krieg gegeben. – Ein Anlass allein erklärt nicht, warum es so weit kam.
+  - ✗ Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass. – Das vertauscht Anlass und Ursache.
+  - ✗ Der Schuss war eine Ursache unter vielen, einen besonderen Anlass gab es nicht. – Überlege, welches Ereignis die Krise auslöste.
+  - ✗ Der Schuss war der wichtigste Grund, denn erst durch ihn entstanden die zwei Lager. – Prüfe, seit wann es die Bündnisse gab.
 - Lösung: Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen.
 - Erklärung: Ein Anlass löst aus, Ursachen machen es möglich.
 - Link: [../?via=tutor#anlass-ursache](../?via=tutor#anlass-ursache)
@@ -131,8 +133,8 @@ Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
 - Aufgabe: Du urteilst: An welchen Stellen hätten Regierungen den Krieg noch anhalten können? Wähle alles, was passt.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die USA greifen schon im Juli 1914 ein und zwingen die Großmächte zum Frieden. – Die USA hielten sich bis 1917 aus dem Krieg heraus.
   - ✓ Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären. – Ja, eine Einigung war nah, doch die Regierung nutzte sie nicht.
+  - ✗ Großbritannien erklärt Deutschland sofort nach dem Attentat den Krieg. – Das hätte den Krieg nicht verhindert, sondern früher beginnen lassen.
   - ✓ Deutschland rät Österreich-Ungarn zur Zurückhaltung, statt ihm Hilfe zu versprechen. – Ja, mit dem „Blankoscheck“ fühlte sich Österreich-Ungarn sicher genug für den Krieg.
   - ✓ Russland wartet mit dem Zusammenrufen seiner Soldaten, solange noch verhandelt wird. – Ja, aber Russland wollte bei einem Angriff nicht zu spät bereit sein.
 - Lösung: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.; Deutschland rät Österreich-Ungarn zur Zurückhaltung, statt ihm Hilfe zu versprechen.; Russland wartet mit dem Zusammenrufen seiner Soldaten, solange noch verhandelt wird.
@@ -144,7 +146,7 @@ Warum hielt keine Regierung die Krise an? Jede hatte eigene Sorgen und Ziele.
 - Aufgabe: Österreich-Ungarn gab Serbien eine Frist für seine Antwort. Wie viele Stunden hatte Serbien Zeit?
 - Antwortformat: eine Zahl eintippen (Stunden)
 - Lösung: 48 Stunden
-- Erklärung: Serbien hatte zwei Tage, also 48 Stunden. Die Frist war sehr kurz, weil Serbien keine Zeit zum Verhandeln haben sollte.
+- Erklärung: Serbien hatte zwei Tage, also 48 Stunden. Die Frist war sehr kurz, weil Serbien kaum Zeit zum Verhandeln haben sollte.
 - Link: [../?via=tutor#ultimatum-frist](../?via=tutor#ultimatum-frist)
 
 ### Aufgabe einmarsch-belgien

@@ -45,6 +45,8 @@ Wie der Zar gestürzt wurde und Lenin und die Bolschewiki im Herbst 1917 die Mac
 
 ### Hunger und Krieg in Russland
 
+Wann war das? Der Zeitstrahl zeigt, wo die Russische Revolution in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst.
+
 Interaktiv: Zeitstrahl: Die Jahre 1917 bis 1919 am Ende der Neuzeit. Davor: Französische Revolution 1789, Imperialismus um 1880.
 
 **Leitfrage: Warum war 1917 ein Wendejahr, und war der Frieden von 1919 gerecht?**
@@ -52,6 +54,8 @@ Interaktiv: Zeitstrahl: Die Jahre 1917 bis 1919 am Ende der Neuzeit. Davor: Fran
 Zuerst geht es um Russland. Dort herrschte der **Zar**, ein Kaiser mit fast unbegrenzter Macht. Er hieß Nikolaus II. und wollte seine Macht nicht teilen. Seit 1914 führte Russland Krieg gegen Deutschland und Österreich-Ungarn.
 
 **Die Soldaten** litten schwer unter diesem Krieg. Millionen waren gefallen, und ein Sieg war nicht in Sicht.
+
+**Die Bauern** hatten oft zu wenig eigenes Land und wollten mehr.
 
 **Die Menschen in den Städten** hungerten, weil Brot fehlte. Deshalb streikten im Frühjahr 1917 Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd: Sie hörten auf zu arbeiten und forderten Brot und ein Ende des Krieges.
 
@@ -103,24 +107,24 @@ Im März 1917 zog eine riesige Menge mit Soldaten, Fahnen und einer Blaskapelle 
 - Aufgabe: Jemand sagt damals: „Die Revolution in Russland kam nur, weil Lenin sie wollte.“ Welche Antwort passt am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ja: Ohne Lenin wäre der Zar nie gestürzt worden, denn er begann den Streik. – Als der Zar stürzte, war Lenin noch im Ausland.
   - ✗ Nein: Sie kam nur, weil der Zar schwach regierte und deshalb keine Armee mehr hatte. – Die Armee gab es noch. Aber viele Soldaten verweigerten die Befehle.
-  - ✗ Nein: Sie kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten. – Russland war nicht erobert. Die Unruhe entstand im Land selbst.
   - ✓ Nein: Krieg und Hunger hatten sie vorbereitet, Lenin nutzte diese Lage für sich. – Richtig: Die Ursachen gab es schon, bevor Lenin nach Petrograd kam.
-  - ✗ Ja: Russland hatte den Krieg gewonnen, und erst Lenin verlangte mehr Rechte. – Russland erlitt Niederlagen, und die Menschen protestierten schon vor Lenins Rückkehr.
+  - ✗ Nein: Allein die Übergangsregierung wollte sie, um den Krieg zu beenden. – Die Übergangsregierung entstand erst durch die Revolution und führte den Krieg weiter.
 - Lösung: Nein: Krieg und Hunger hatten sie vorbereitet, Lenin nutzte diese Lage für sich.
 - Erklärung: Krieg und Hunger waren Ursachen. Die Streiks in Petrograd waren der Anlass, der den Sturz des Zaren auslöste.
 - Link: [../?via=tutor#ursachen-revolution](../?via=tutor#ursachen-revolution)
 
 ### Aufgabe bolschewiki-versprechen
 
-- Aufgabe: 1917 hört ein russischer Soldat an der Front: Die Übergangsregierung will weiterkämpfen, Lenin will Frieden. Warum halten viele Soldaten eher zu Lenin?
+- Aufgabe: 1917 halten in Russland viele Bauern zu den Bolschewiki. Warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie halten Lenin für einen Offizier, der mehr vom Krieg versteht. – Lenin war Politiker, kein Offizier.
-  - ✓ Sie haben genug vom Sterben, und Frieden bedeutet für sie das Ende davon. – Richtig: Lenin versprach, was die Soldaten am dringendsten wollten.
-  - ✗ Sie wollen den Krieg gewinnen und glauben, Lenin habe den besseren Plan. – Lenin wollte den Krieg beenden, nicht gewinnen.
-  - ✗ Sie hoffen, dass der Zar zurückkehrt, sobald Lenin an der Macht ist. – Die Bolschewiki wollten keinen Zaren.
-- Lösung: Sie haben genug vom Sterben, und Frieden bedeutet für sie das Ende davon.
+  - ✓ Die Bolschewiki versprechen ihnen Land, denn viele haben selbst zu wenig davon. – Richtig: Lenins Partei versprach, was viele Bauern sich wünschten.
+  - ✗ Die Bolschewiki wollen den Zaren zurückholen, der die Bauern beschützt hat. – Die Bolschewiki wollten keinen Zaren.
+  - ✗ Die Bolschewiki wollen weiterkämpfen, um für die Bauern Land zu erobern. – Die Bolschewiki versprachen Frieden, nicht Eroberungen.
+  - ✗ Die Übergangsregierung hat ihnen Land gegeben, das die Bolschewiki schützen. – Die Bolschewiki waren Gegner der Übergangsregierung.
+- Lösung: Die Bolschewiki versprechen ihnen Land, denn viele haben selbst zu wenig davon.
 - Erklärung: Jedes Versprechen traf eine Not, Frieden die der Soldaten, Land die der Bauern, Brot die der Städter.
 - Link: [../?via=tutor#bolschewiki-versprechen](../?via=tutor#bolschewiki-versprechen)
 

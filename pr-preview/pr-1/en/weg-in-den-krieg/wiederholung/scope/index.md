@@ -1,6 +1,6 @@
 # What you need here
 
-The page recaps imperialism in the 19th century: great powers conquered colonies in Africa and Asia because they wanted raw materials and buyers for their goods, were proud of their nation and believed they were superior. Because several states wanted the same areas, they quarrelled.
+The page recaps imperialism in the 19th century: great powers conquered colonies in Africa and Asia because they wanted raw materials and buyers for their goods, were proud of their nation and believed they were superior. Nationalism means thinking your own nation is especially important and often better. Because several states wanted the same areas, they quarrelled.
 
 ## Out of scope
 

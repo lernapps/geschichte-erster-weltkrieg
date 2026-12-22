@@ -47,9 +47,11 @@ Die Karte von 1914 neben der von 1919 und der Völkerbund.
 
 **Leitfrage: War der Frieden von 1919 gerecht?**
 
-Nach dem Krieg waren vier große Reiche am Ende: das deutsche Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich, das von der heutigen Türkei aus regiert wurde.
+Nach dem Krieg waren vier große Reiche am Ende: das deutsche Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich, das von der heutigen Türkei aus regiert wurde. Es hatte an der Seite Deutschlands gekämpft und verloren.
 
-Wie sah Europa vor dem Krieg aus, und wie danach? Die Karte zeigt beides. Schalte zwischen 1914 und 1919 um und suche, was neu ist.
+Wie sah Europa vor dem Krieg aus, und wie danach? Die Karte zeigt beides. Schalte zwischen 1914 und 1919 um und suche, was sich geändert hat.
+
+Die Farben helfen dir: Blau sind 1914 die Staaten des Dreibunds und 1919 die Verlierer. Rot sind ihre Gegner, die 1919 als Sieger dastehen. Lila sind neue Staaten, Orange ist Sowjetrussland, Grün sind andere Staaten.
 
 Interaktiv: Karte von Europa. 1914: Deutschland, Österreich-Ungarn und Russland als große Reiche. 1919: neue Staaten Polen, Tschechoslowakei, Königreich der Serben, Kroaten und Slowenen, Österreich, Ungarn, Estland, Lettland, Litauen, Sowjetrussland. Elsass-Lothringen ist wieder französisch.
 
@@ -63,7 +65,7 @@ Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet,
 
 **Wer sollte wo dazugehören?** US-Präsident Wilson wollte, dass die Völker das selbst entscheiden (**Selbstbestimmung**). Er hoffte, so einen Grund für neue Kriege zu beseitigen. Viele Völker, etwa die Polen, wollten endlich einen eigenen Staat. Doch das gelang nur zum Teil, weil die Völker oft gemischt zusammenlebten. Deshalb gab es in vielen neuen Staaten **Minderheiten**: Menschen, die zu einem anderen Volk gehörten als die Mehrheit. Das führte zu neuem Streit.
 
-**Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören.
+**Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Er hatte auch keine eigene Armee. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören.
 
 - **Völkerbund**: Ein Zusammenschluss von Staaten, der Kriege durch Verhandeln verhindern sollte. Er wurde 1920 gegründet.
 
@@ -88,9 +90,10 @@ Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet,
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Polen – Ja, aus Gebieten dreier früherer Reiche.
   - ✗ Rumänien – Rumänien gab es schon 1914, es wurde nur größer.
-  - ✓ Tschechoslowakei – Ja, aus Teilen von Österreich-Ungarn.
+  - ✓ Litauen – Ja, aus dem Russischen Reich.
   - ✓ Estland – Ja, aus dem Russischen Reich.
-- Lösung: Polen; Tschechoslowakei; Estland
+  - ✗ Serbien – Serbien gab es schon 1914. Es ging 1919 in einem größeren Königreich auf.
+- Lösung: Polen; Litauen; Estland
 - Erklärung: Weil große Reiche zerfielen, konnten neue Staaten entstehen. Andere Staaten wurden größer.
 - Link: [../?via=tutor#neue-staaten](../?via=tutor#neue-staaten)
 
@@ -109,7 +112,7 @@ Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet,
 
 ### Aufgabe selbstbestimmung
 
-- Aufgabe: Seit 1919 hatte in Europa jedes Volk seinen eigenen Staat, in dem keine anderen Völker lebten.
+- Aufgabe: Weil 1919 neue Staaten entstanden, gab es in Europa kaum noch Streit zwischen Völkern.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
 - Erklärung: Die Völker lebten oft gemischt. Deshalb gab es in vielen Staaten Minderheiten, und das führte zu Streit.
@@ -120,10 +123,10 @@ Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet,
 - Aufgabe: Welche Verbindung gibt es zwischen dem Völkerbund von 1920 und heute?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Völkerbund besteht unverändert weiter und tagt jedes Jahr in Genf. – Er wurde 1946 aufgelöst.
+  - ✗ Die Vereinten Nationen sind der Völkerbund, nur mit einem neuen Namen. – Der Völkerbund wurde 1946 aufgelöst.
   - ✓ Sein Gedanke lebt in den Vereinten Nationen weiter, denen fast alle Staaten angehören. – Richtig: Auch dort sollen Staaten verhandeln statt kämpfen.
   - ✗ Die Vereinten Nationen haben genau dieselben Mitglieder wie damals der Völkerbund. – Die Vereinten Nationen haben viel mehr Mitglieder.
-  - ✗ Der Völkerbund wurde zur Europäischen Union, sobald die USA beigetreten waren. – Die USA traten dem Völkerbund nie bei.
+  - ✗ Die Vereinten Nationen sollen dafür sorgen, dass die Grenzen von 1919 gelten. – Ihr Ziel ist der Frieden, nicht die Karte von 1919.
 - Lösung: Sein Gedanke lebt in den Vereinten Nationen weiter, denen fast alle Staaten angehören.
 - Erklärung: Der Völkerbund scheiterte, aber seine Idee blieb. Die Vereinten Nationen (UNO) wollen Streit zwischen Staaten gemeinsam lösen.
 - Link: [../?via=tutor#heute](../?via=tutor#heute)

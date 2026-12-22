@@ -45,6 +45,8 @@ Warum die Soldaten an der Westfront in Gräben festsaßen und was sie darüber n
 
 ### Von Karls Brief
 
+Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst.
+
 Interaktiv: Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Französische Revolution 1789, Imperialismus um 1880.
 
 **Leitfrage: Wie erlebten Soldaten und Familien den Krieg, und wie erinnern wir uns heute an ihn?**
@@ -57,7 +59,7 @@ Karl ist ein erfundener deutscher Soldat. Er schreibt seiner Schwester Anna. Sei
 >
 > – Karl (erfunden, nach Feldpostbriefen), Feldpostbrief an Anna, 1914
 
-Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten. Eine **Darstellung** erzählt erst später davon.
+Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten, zum Beispiel ein alter Brief. Eine **Darstellung** erzählt erst später davon.
 
 Quellenkärtchen zu Karls Brief:
 - **Was?** | Feldpostbrief (erfunden, nach echten Briefen)
@@ -65,13 +67,13 @@ Quellenkärtchen zu Karls Brief:
 - **Wann?** | Winter 1914
 - **Für wen?** | für seine Schwester Anna
 - **Warum?** | Er will Anna berichten und braucht Strümpfe.
-- **Überrest oder Tradition?** | Ein echter Brief aus der Zeit ist ein Überrest. Karls Brief ist nachgebaut, also eine Darstellung.
+- **Überrest oder Darstellung?** | Ein echter Brief aus der Zeit wäre ein Überrest. Karls Brief ist von heute erfunden, nach echten Briefen. Er ist also eine Darstellung.
 
 ### Der Graben
 
 **Warum Gräben?** Die **Front** ist die Linie, an der gekämpft wird. Im Westen verlief sie durch Belgien und Frankreich. Die deutsche Regierung wollte Frankreich besiegen. Die Franzosen wollten die Deutschen aus ihrem Land vertreiben, und Großbritannien half ihnen. Keine Seite wollte nachgeben.
 
-Ein Angriff über freies Feld war aber sehr gefährlich, weil Maschinengewehre und Geschütze die Angreifer trafen. Deshalb gruben sich die Soldaten beider Seiten ein. Das Foto zeigt, wie es in einem solchen Graben aussah.
+Ein Angriff über freies Feld war aber sehr gefährlich, weil Maschinengewehre und Geschütze die Angreifer trafen. **Geschütze** sind große Kanonen. Sie schossen **Granaten**: Geschosse, die beim Aufschlag explodieren. Deshalb gruben sich die Soldaten beider Seiten ein. Das Foto zeigt, wie es in einem solchen Graben aussah.
 
 Bild: Schwarz-weiß-Foto eines schmalen, tiefen Grabens mit Holzverkleidung. Ein Soldat mit Helm und Gewehr hält Wache, die anderen ruhen sich erschöpft aus. Bildunterschrift: Britische Soldaten schlafen erschöpft im Graben (an der Somme, einem Fluss in Frankreich, 1916). Das Foto ist eine Quelle, zeigt aber nur einen Augenblick.
 
@@ -81,7 +83,7 @@ Bild: Querschnitt durch eine Front. Links ein Graben mit Schützen hinter Sands�
 
 **Stellungskrieg.** An der Westfront zog sich ein Netz von Gräben von der Nordsee bis zur Schweiz. Die Front bewegte sich monatelang kaum. Das nennt man **Stellungskrieg**.
 
-**Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich starben 1916 in rund zehn Monaten Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
+**Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her, und Eisenbahnen brachten es mit den Soldaten an die Front. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich kämpften 1916 Deutsche gegen Franzosen. In rund zehn Monaten starben dort Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
 
 **Warum blieben die Soldaten?** Sie mussten Befehle befolgen, und wer weglief, wurde hart bestraft. Viele glaubten auch, dass sie ihr Land verteidigen. Und viele wollten ihre Kameraden nicht im Stich lassen.
 
@@ -110,7 +112,7 @@ Wie erlebte ein Soldat auf der anderen Seite den Krieg? Louis ist ein erfundener
 - Aufgabe: Ein Offizier befiehlt 1915 den Angriff über freies Feld auf einen Graben mit Maschinengewehren. Was ist die wahrscheinlichste Folge?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Angriff gelingt leicht, weil Soldaten mit Gewehren schneller sind als Maschinengewehre. – Maschinengewehre schossen viel schneller.
+  - ✗ Der Angriff gelingt, wenn nur genug Soldaten gleichzeitig aus dem Graben losrennen. – Auch von vielen Angreifern wurden die meisten getroffen oder aufgehalten.
   - ✗ Der Gegner zieht sich zurück, weil man einen Graben im Winter nicht halten kann. – Die Soldaten hielten Gräben das ganze Jahr.
   - ✓ Sehr viele Angreifer sterben, und sie gewinnen kaum Land, weil die Verteidiger geschützt sind. – Richtig: Verteidigen war leichter als Angreifen.
   - ✗ Der Angriff gelingt nur, wenn vorher Reiter auf Pferden die Gräben überrennen. – Pferde hatten gegen Maschinengewehre keine Chance.
@@ -120,10 +122,10 @@ Wie erlebte ein Soldat auf der anderen Seite den Krieg? Louis ist ein erfundener
 
 ### Aufgabe perspektiven
 
-- Aufgabe: Karl ist deutscher Soldat, Louis französischer Soldat, Karls Schwester Anna lebt zu Hause. Aus wessen Brief stammt der Satz?
+- Aufgabe: Karl ist ein deutscher Soldat, Louis ein französischer. Aus wessen Brief stammt der Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Der Feind liegt keine hundert Schritt entfernt.“ – Karls Brief; „Jemand hier hat mir gesagt, dass die Deutschen genauso frieren wie wir.“ – Louis' Brief; „Ich arbeite jetzt in der Fabrik und fülle Granaten.“ – Annas Brief
-- Erklärung: Karl und Louis schreiben von der Front, Anna von zu Hause. Louis merkt, dass die Gegner genauso leiden wie er.
+- Lösung: „Auch an Weihnachten werden wir noch hier sein.“ – Karls Brief; „Jemand hier hat mir gesagt, dass die Deutschen genauso frieren wie wir.“ – Louis' Brief
+- Erklärung: Louis spricht von „den Deutschen“, also von den Gegnern. Er merkt, dass sie genauso leiden wie er. Karl ahnt, dass der Krieg nicht so bald vorbei ist.
 - Link: [../?via=tutor#perspektiven](../?via=tutor#perspektiven)
 
 ### Aufgabe industrieller-krieg
@@ -132,7 +134,7 @@ Wie erlebte ein Soldat auf der anderen Seite den Krieg? Louis ist ein erfundener
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Fabriken lieferten so viele Granaten, dass die Geschütze tagelang schießen konnten. – Ja, auf die Menge an Material kam es an.
-  - ✗ Wer mutiger war, gewann die Schlachten, weil die Technik dabei kaum eine Rolle spielte. – Technik und Material spielten eine sehr große Rolle.
+  - ✗ Handwerker stellten die Waffen einzeln von Hand her, deshalb waren sie immer sehr selten. – Fabriken stellten Waffen und Munition in großen Mengen her.
   - ✓ Eisenbahnen brachten Soldaten, Waffen und Nachschub in kurzer Zeit an die Front. – Ja, die Eisenbahn war für den Nachschub sehr wichtig.
   - ✓ Im Krieg setzte man neue Waffen wie Giftgas und Panzer und auch Flugzeuge ein. – Ja, die Technik veränderte das Kämpfen.
 - Lösung: Fabriken lieferten so viele Granaten, dass die Geschütze tagelang schießen konnten.; Eisenbahnen brachten Soldaten, Waffen und Nachschub in kurzer Zeit an die Front.; Im Krieg setzte man neue Waffen wie Giftgas und Panzer und auch Flugzeuge ein.
@@ -141,8 +143,8 @@ Wie erlebte ein Soldat auf der anderen Seite den Krieg? Louis ist ein erfundener
 
 ### Aufgabe verdun-front
 
-- Aufgabe: Bei Verdun 1916 verschob sich die Front kaum, obwohl Hunderttausende Soldaten starben.
+- Aufgabe: Wer in einer Materialschlacht mehr Granaten verschoss, gewann schnell viel Land.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: So sah eine Materialschlacht aus: Sehr viele Soldaten starben, aber keine Seite gewann viel Land.
+- Lösung: Die Aussage stimmt nicht.
+- Erklärung: Auch mit sehr vielen Granaten kam man kaum voran. Bei Verdun starben Hunderttausende, und die Front verschob sich kaum.
 - Link: [../?via=tutor#verdun-front](../?via=tutor#verdun-front)

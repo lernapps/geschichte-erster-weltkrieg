@@ -43,6 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kannst du das schon?
 
+Marx und Engels waren zwei Denker im 19. Jahrhundert. Kommunismus nannten sie eine Gesellschaft ohne Arm und Reich, in der Fabriken und Land allen gehören. Auch der Sozialismus will mehr Gleichheit.
+
 **Sozialismus und Kommunismus**: Ich kann erklären, was Marx und Engels im Kommunistischen Manifest forderten und was Sozialismus und Kommunismus bedeuten. Kurz gesagt: Sie wollten, dass Fabriken und Land allen gehören und nicht wenigen Besitzern.
 
 **Was ist eine Revolution?**: Ich kann erklären, was eine Revolution ist, und Ursachen, Anlass und Folgen einer Revolution unterscheiden. Kurz gesagt: Eine Revolution stürzt die bestehende Ordnung, oft schnell und mit Gewalt.
