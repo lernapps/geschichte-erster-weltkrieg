@@ -1,0 +1,72 @@
+- id: berlin
+  name:
+    de: Berlin
+    en: Berlin
+  x: 478.2
+  y: 217.5
+- id: paris
+  name:
+    de: Paris
+    en: Paris
+  x: 261.7
+  y: 323.3
+- id: london
+  name:
+    de: London
+    en: London
+  x: 213.1
+  y: 246.5
+- id: wien
+  name:
+    de: Wien
+    en: Vienna
+  x: 536.5
+  y: 342.2
+- id: sarajevo
+  name:
+    de: Sarajevo
+    en: Sarajevo
+  x: 576.2
+  y: 468.1
+- id: petrograd
+  name:
+    de: Petrograd
+    en: Petrograd
+  x: 809.5
+  y: 2.9
+- id: verdun
+  name:
+    de: Verdun
+    en: Verdun
+  x: 321.0
+  y: 314.4
+- id: versailles
+  name:
+    de: Versailles
+    en: Versailles
+  x: 257.3
+  y: 324.8
+- id: brest
+  name:
+    de: Brest-Litowsk
+    en: Brest-Litovsk
+  x: 680.1
+  y: 229.1
+- id: danzig
+  name:
+    de: Danzig
+    en: Danzig
+  x: 581.1
+  y: 163.8
+- id: warschau
+  name:
+    de: Warschau
+    en: Warsaw
+  x: 627.2
+  y: 225.3
+- id: belgrad
+  name:
+    de: Belgrad
+    en: Belgrade
+  x: 616.6
+  y: 440.8

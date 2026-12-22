@@ -1,0 +1,184 @@
+title: { de: 1917 als Epochenjahr, en: 1917 as a turning point }
+description:
+  de: "Warum 1917 als Wendejahr gilt: der Kriegseintritt der USA und die Revolution in Russland."
+  en: "Why 1917 counts as a turning point: the USA enters the war and the revolution in Russia."
+competencies: [epochenjahr-1917]
+scope:
+  de: |
+    Die Seite erklärt, warum 1917 als Epochenjahr gilt. Die USA traten im April 1917 auf der Seite der Entente in den Krieg ein: Deutschland wollte Großbritannien vom Nachschub abschneiden und ließ U-Boote ohne Warnung Handelsschiffe versenken, auch Amerikaner starben; ein deutsches Telegramm bot Mexiko ein Bündnis gegen die USA an. In Russland begann die Revolution; die Bolschewiki hatten Frieden versprochen, 1918 verließ Russland den Krieg. Zwei Ideen standen sich gegenüber: Wilson (Demokratie, Privateigentum, Selbstbestimmung der Völker) und Lenin (Herrschaft einer Partei, Staatseigentum, Revolution der Arbeiter). Der Krieg endete erst im November 1918.
+  en: |
+    The page explains why 1917 counts as an epoch year. The USA entered the war on the side of the Entente in April 1917: Germany wanted to cut Britain off from supplies and let submarines sink merchant ships without warning, Americans also died; a German telegram offered Mexico an alliance against the USA. In Russia the revolution began; the Bolsheviks had promised peace, and Russia left the war in 1918. Two ideas stood against each other: Wilson (democracy, private property, self-determination of peoples) and Lenin (rule of one party, state property, workers' revolution). The war only ended in November 1918.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Zwei Ereignisse, en: Two events }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum war 1917 ein Wendejahr?**
+
+            Ein **Epochenjahr** ist ein Wendejahr: Danach ist vieles anders als davor. 1917 gilt als ein solches Jahr, weil zwei Ereignisse die Welt veränderten.
+
+            **Erstens traten die USA in den Krieg ein.** Großbritannien ist eine Insel und bekam vieles mit Schiffen. Deutschland wollte diesen Nachschub abschneiden. Deshalb ließ es seine U-Boote (Schiffe, die unter Wasser fahren) auch Handelsschiffe ohne Warnung versenken. Dabei starben auch Amerikaner. Dann wurde ein geheimes deutsches Telegramm bekannt: Deutschland bot Mexiko ein Bündnis gegen die USA an. Darum erklärten die USA im April 1917 Deutschland den Krieg. Sie kämpften nun an der Seite der Entente, zu der Frankreich und Großbritannien gehörten, und brachten viele Soldaten und viel Material.
+
+            **Zweitens begann in Russland die Revolution.** Die Bolschewiki, die Partei Lenins, übernahmen die Macht. Weil sie Frieden versprochen hatten, stieg Russland 1918 aus dem Krieg aus. Der Krieg selbst ging aber noch bis November 1918 weiter.
+          en: |
+            **Key question: Why was 1917 a turning point?**
+
+            A **turning-point year** is a year after which many things are different from before. 1917 counts as such a year because two events changed the world.
+
+            **First, the USA entered the war.** Britain is an island and received many things by ship. Germany wanted to cut off these supplies. So it let its submarines (ships that travel under water) sink merchant ships too, without warning. Americans also died. Then a secret German telegram became known: Germany offered Mexico an alliance against the USA. That is why the USA declared war on Germany in April 1917. They now fought on the side of the Entente, which included France and Britain, and brought many soldiers and a great deal of material.
+
+            **Second, the revolution began in Russia.** The Bolsheviks, Lenin's party, took power. Because they had promised peace, Russia left the war in 1918. But the war itself went on until November 1918.
+      - type: text
+        text:
+          de: "**Zwei Ideen standen sich nun gegenüber.** US-Präsident Wilson wollte einen Frieden, in dem die Völker selbst bestimmen, zu welchem Staat sie gehören. Lenin wollte, dass die Arbeiter überall die Macht übernehmen. In Sowjetrussland, so hieß Russland unter Lenin, sagten die Bolschewiki, ihre Partei regiere für die Arbeiter. Wie unterschieden sich die beiden Staaten? Die Tabelle vergleicht sie. Privateigentum heißt dabei: Fabriken oder Land dürfen einzelnen Menschen gehören."
+          en: "**Two ideas now stood against each other.** US President Wilson wanted a peace in which peoples decide for themselves which state they belong to. Lenin wanted workers to take power everywhere. In Soviet Russia, the name for Russia under Lenin, the Bolsheviks said their party ruled on behalf of the workers. How did the two states differ? The table compares them. Private property means that factories or land may belong to individual people."
+      - type: table
+        caption: { de: "USA und Sowjetrussland im Vergleich", en: "The USA and Soviet Russia compared" }
+        header: [{ de: "Land", en: "Country" }, { de: "Staat, Wirtschaft und Ziel", en: "State, economy and aim" }]
+        rows:
+          - [
+              { de: "USA (Wilson)", en: "USA (Wilson)" },
+              {
+                de: "Demokratie mit freien Wahlen. Privateigentum. Ziel: Frieden durch Selbstbestimmung der Völker.",
+                en: "Democracy with free elections. Private property. Aim: peace through self-determination of peoples.",
+              },
+            ]
+          - [
+              { de: "Sowjet­russland (Lenin)", en: "Soviet Russia (Lenin)" },
+              {
+                de: "Herrschaft einer Partei. Eigentum gehört dem Staat. Ziel: weltweite Revolution der Arbeiter.",
+                en: "Rule of one party. Property belongs to the state. Aim: worldwide revolution of workers.",
+              },
+            ]
+      - type: definition
+        term: { de: Epochenjahr, en: Turning-point year }
+        explanation:
+          {
+            de: "Ein Jahr, in dem sich so viel ändert, dass man danach von einer neuen Zeit spricht.",
+            en: "A year in which so much changes that people afterwards speak of a new time.",
+          }
+      - type: definition
+        term: { de: Selbstbestimmung, en: Self-determination }
+        explanation:
+          {
+            de: "Ein Volk entscheidet selbst, zu welchem Staat es gehören will.",
+            en: "A people decides for itself which state it wants to belong to.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: epoche-gruende
+        text:
+          de: "Ein Kind behauptet: „1917 endete der Krieg, und alles wurde gut.“ Was stimmt wirklich über das Jahr 1917? Wähle alles, was stimmt."
+          en: "A child claims: “In 1917 the war ended and everything turned out fine.” What is really true about 1917? Choose everything that is true."
+        options:
+          - text:
+              de: "Die USA traten in den Krieg ein und stärkten damit die Entente."
+              en: "The USA entered the war and so strengthened the Entente."
+            correct: true
+            info:
+              de: "Ja, mit den USA griff eine große Macht ein."
+              en: "Yes, with the USA a great power stepped in."
+          - text:
+              de: "Die großen Mächte schlossen Frieden und beendeten den Krieg."
+              en: "The great powers made peace and ended the war."
+            correct: false
+            info:
+              de: "Der Waffenstillstand kam erst im November 1918."
+              en: "The armistice only came in November 1918."
+          - text:
+              de: "In Russland begann ein Umsturz, nach dem es den Krieg verließ."
+              en: "In Russia an upheaval began, after which it left the war."
+            correct: true
+            info:
+              de: "Ja, 1918 schloss Russland Frieden."
+              en: "Yes, Russia made peace in 1918."
+          - text:
+              de: "Mit Wilson und Lenin standen sich zwei Ideen für die Welt gegenüber."
+              en: "With Wilson and Lenin two ideas for the world stood against each other."
+            correct: true
+            info:
+              de: "Ja, dieser Gegensatz prägte noch lange das 20. Jahrhundert."
+              en: "Yes, this contrast shaped the 20th century for a long time."
+        explanation:
+          de: "1917 ist ein Wendejahr, weil sich die Kräfte und Ideen in der Welt änderten. Der Krieg ging aber weiter."
+          en: "1917 is a turning-point year because the forces and ideas in the world changed. But the war went on."
+      - type: single-choice
+        id: usa-warum
+        text:
+          de: Warum traten die USA im April 1917 in den Krieg ein?
+          en: Why did the USA enter the war in April 1917?
+        options:
+          - text:
+              de: "Deutsche U-Boote töteten auch Amerikaner, und Deutschland warb um Mexiko."
+              en: "German submarines also killed Americans, and Germany tried to win over Mexico."
+            correct: true
+            info:
+              de: "Richtig: Beides ließ die Stimmung in den USA umschlagen."
+              en: "Right: both turned the mood in the USA."
+          - text:
+              de: "Die USA wollten Russland nach der Revolution erobern und seine Rohstoffe nutzen."
+              en: "The USA wanted to conquer Russia after the revolution and use its raw materials."
+            correct: false
+            info:
+              de: "Die USA erklärten nicht Russland den Krieg, sondern Deutschland."
+              en: "The USA did not declare war on Russia but on Germany."
+          - text:
+              de: "Die USA wollten den gestürzten Zaren in Russland wieder an die Macht bringen."
+              en: "The USA wanted to put the overthrown Tsar of Russia back in power."
+            correct: false
+            info:
+              de: "Die USA erklärten Deutschland den Krieg, nicht den Gegnern des Zaren."
+              en: "The USA declared war on Germany, not on the Tsar's opponents."
+          - text:
+              de: "Die USA wollten Frankreich daran hindern, den Krieg allein zu gewinnen."
+              en: "The USA wanted to stop France from winning the war on its own."
+            correct: false
+            info:
+              de: "Die USA kämpften an der Seite Frankreichs."
+              en: "The USA fought on the side of France."
+        explanation:
+          de: Die USA sahen ihre Menschen auf See und ihr Land durch das angebotene Bündnis bedroht.
+          en: The USA saw its people threatened at sea and its country threatened by the alliance that had been offered.
+      - type: matching
+        id: kraefte-ideen
+        text:
+          de: Zu wem gehört welche Idee von 1917? Ordne zu.
+          en: Which idea of 1917 belongs to whom? Match them.
+        pairs:
+          - left:
+              de: Freie Wahlen und Privateigentum
+              en: Free elections and private property
+            right:
+              de: USA
+              en: USA
+          - left:
+              de: Eine Partei herrscht, Eigentum gehört dem Staat
+              en: One party rules, property belongs to the state
+            right:
+              de: Sowjetrussland
+              en: Soviet Russia
+        distractors:
+          - de: Beide Staaten
+            en: Both states
+        explanation:
+          de: Die USA waren eine Demokratie mit Privateigentum. In Sowjetrussland herrschte nur eine Partei, und der Staat besaß das Eigentum.
+          en: The USA was a democracy with private property. In Soviet Russia only one party ruled, and the state owned the property.
+      - type: true-false
+        id: krieg-ende-1917
+        text:
+          {
+            de: "Die USA hatten schon seit 1914 im Ersten Weltkrieg mitgekämpft.",
+            en: "The USA had been fighting in the First World War since 1914.",
+          }
+        answer: false
+        explanation:
+          {
+            de: "Die USA traten erst im April 1917 in den Krieg ein. Deshalb änderte sich in diesem Jahr das Kräfteverhältnis.",
+            en: "The USA only entered the war in April 1917. That is why the balance of power changed in that year.",
+          }

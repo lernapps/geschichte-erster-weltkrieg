@@ -1,0 +1,271 @@
+title: { de: Die Russische Revolution 1917, en: The Russian Revolution of 1917 }
+description:
+  de: "Wie der Zar gestürzt wurde und Lenin und die Bolschewiki im Herbst 1917 die Macht übernahmen."
+  en: "How the Tsar was overthrown and Lenin and the Bolsheviks took power in autumn 1917."
+competencies: [russische-revolution]
+scope:
+  de: |
+    Die Seite erklärt die Russische Revolution 1917. Lage: Der Zar Nikolaus II. hatte fast die ganze Macht und wollte sie nicht teilen; Millionen Soldaten waren gefallen, in den Städten fehlte Brot. Arbeiterinnen und Arbeiter streikten in Petrograd, Soldaten schlossen sich an, weil sie genug vom Krieg hatten; der Zar wurde gestürzt. Die Übergangsregierung führte den Krieg weiter, weil sie die Verbündeten nicht im Stich lassen wollte und auf einen Sieg hoffte; so verlor sie Rückhalt. Lenin und die Bolschewiki versprachen Frieden, Land und Brot, hofften auf eine weltweite Revolution der Arbeiter, übernahmen im November 1917 die Macht und duldeten keine Opposition. Im März 1918 Frieden von Brest-Litowsk mit großen Gebietsverlusten, weil Lenin seine Macht sichern wollte. Krieg und Hunger waren Ursachen, die Streiks der Anlass.
+  en: |
+    The page explains the Russian Revolution of 1917. Situation: Tsar Nicholas II held almost all the power and did not want to share it; millions of soldiers had died, there was not enough bread in the cities. Workers went on strike in Petrograd, soldiers joined them because they had had enough of the war; the Tsar was overthrown. The provisional government carried on the war because it did not want to let down its allies and hoped to win; so it lost support. Lenin and the Bolsheviks promised peace, land and bread, hoped for a worldwide workers' revolution, took power in November 1917 and tolerated no opposition. In March 1918 the Peace of Brest-Litovsk with large losses of territory, because Lenin wanted to secure his power. War and hunger were causes, the strikes the trigger.
+blocks:
+  - type: section
+    id: einstieg
+    title: { de: Hunger und Krieg in Russland, en: Hunger and war in Russia }
+    blocks:
+      - type: text
+        text:
+          de: "Wann war das? Suche auf dem Zeitstrahl die Jahre 1917 bis 1919. In diese Zeit fällt die Russische Revolution."
+          en: "When was this? Find the years 1917 to 1919 on the timeline. The Russian Revolution falls into this time."
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1917, bis: 1919, name: { de: "1917–19", en: "1917–19" } }
+          frueher:
+            - { name: { de: Reformation, en: Reformation }, jahr: 1517 }
+            - { name: { de: Französische Revolution, en: French Revolution }, jahr: 1789 }
+            - { name: { de: Imperialismus, en: Imperialism }, jahr: 1880 }
+          texte: &zs
+            massstab: { de: "Maßstab: die ganze Geschichte", en: "Scale: all of history" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
+            satz:
+              de: "Zeitstrahl: Die Jahre 1917 bis 1919 liegen am Ende der Neuzeit."
+              en: "Timeline: The years 1917 to 1919 lie late in modern times."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Die Jahre 1917 bis 1919 am Ende der Neuzeit. Davor: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880."
+          en: "Timeline: The years 1917 to 1919 late in modern times. Before: Reformation 1517, French Revolution 1789, imperialism about 1880."
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum war 1917 ein Wendejahr, und war der Frieden von 1919 gerecht?**
+
+            Zuerst geht es um Russland. Dort herrschte der **Zar**, ein Kaiser mit fast unbegrenzter Macht. Er hieß Nikolaus II. und wollte seine Macht nicht teilen. Seit 1914 führte Russland Krieg gegen Deutschland und Österreich-Ungarn.
+
+            **Die Soldaten** litten schwer unter diesem Krieg. Millionen waren gefallen, und ein Sieg war nicht in Sicht.
+
+            **Die Bauern** hatten oft zu wenig eigenes Land und wollten mehr.
+
+            **Die Menschen in den Städten** hungerten, weil Brot fehlte. Deshalb streikten im Frühjahr 1917 Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd (so hieß Sankt Petersburg seit 1914): Sie hörten auf zu arbeiten und forderten Brot und ein Ende des Krieges.
+
+            Die Soldaten in der Stadt sollten den Streik beenden. Doch viele weigerten sich, auf die Menschen zu schießen, und schlossen sich ihnen an. Auch sie hatten genug vom Krieg.
+          en: |
+            **Key question: Why was 1917 a turning point, and was the peace of 1919 fair?**
+
+            First we look at Russia. It was ruled by the **Tsar**, an emperor with almost unlimited power. He was called Nicholas II and did not want to share his power. Since 1914 Russia had been at war with Germany and Austria-Hungary.
+
+            **The soldiers** suffered badly in this war. Millions had died, and there was no victory in sight.
+
+            **The peasants** often had too little land of their own and wanted more.
+
+            **People in the cities** were hungry because there was not enough bread. That is why workers in the capital, Petrograd (the name of Saint Petersburg from 1914), went on strike in spring 1917: they stopped working and demanded bread and an end to the war.
+
+            The soldiers in the city were meant to stop the strike. But many refused to shoot at the people and joined them. They too had had enough of the war.
+  - type: section
+    id: ablauf
+    title: { de: Zwei Revolutionen im Jahr 1917, en: Two revolutions in 1917 }
+    blocks:
+      - type: text
+        text:
+          de: "Wie kam es, dass Russland in nur einem Jahr zweimal die Regierung wechselte? Lies in der Zeitleiste die wichtigsten Schritte."
+          en: "How did Russia come to change its government twice in only one year? Read the most important steps in the event list."
+      - type: timeline
+        events:
+          - {
+              date: "1917-03",
+              title: { de: "Februarrevolution", en: "February Revolution" },
+              text:
+                {
+                  de: "Streiks und Meuterei stürzen den Zaren. Meuterei heißt: Soldaten verweigern gemeinsam die Befehle. (Nach dem damaligen russischen Kalender war es noch Februar.) Eine Übergangsregierung regiert jetzt vorläufig.",
+                  en: "Strikes and mutiny overthrow the Tsar. Mutiny means that soldiers refuse orders together. (By the Russian calendar of the time it was still February.) A provisional government now rules for the time being.",
+                },
+            }
+          - {
+              date: "1917-04",
+              title: { de: "Lenin kehrt zurück", en: "Lenin returns" },
+              text:
+                {
+                  de: "Lenin, Führer der Partei der Bolschewiki, lebte im Exil, also im Ausland, weil er in Russland verfolgt wurde. Jetzt reist er nach Petrograd und fordert Frieden, Land und Brot.",
+                  en: "Lenin, leader of the Bolshevik party, had been living in exile, which means abroad, because he was persecuted in Russia. Now he travels to Petrograd and demands peace, land and bread.",
+                },
+            }
+          - {
+              date: "1917-11",
+              title: { de: "Oktoberrevolution", en: "October Revolution" },
+              text:
+                {
+                  de: "Die Bolschewiki besetzen die Regierungsgebäude und übernehmen die Macht. (Nach dem damaligen russischen Kalender war es Oktober.)",
+                  en: "The Bolsheviks occupy government buildings and take power. (By the Russian calendar of the time it was October.)",
+                },
+            }
+          - {
+              date: "1918-03",
+              title: { de: "Frieden von Brest-Litowsk", en: "Peace of Brest-Litovsk" },
+              text:
+                {
+                  de: "Russland schließt Frieden mit Deutschland und seinen Verbündeten. Dafür verliert es große Gebiete.",
+                  en: "Russia makes peace with Germany and its allies. In return it loses large areas.",
+                },
+            }
+      - type: text
+        text:
+          de: |
+            **Die Übergangsregierung** führte den Krieg weiter. Sie wollte Russlands Verbündete, Frankreich und Großbritannien, nicht im Stich lassen und hoffte noch auf einen Sieg. Damit enttäuschte sie viele Menschen, denn Hunger und Sterben gingen weiter. Deshalb verlor sie Rückhalt.
+
+            **Die Bolschewiki** waren eine Partei, die sich auf Marx berief. Sie wollten selbst regieren und hofften auf eine Revolution der Arbeiter in der ganzen Welt. Sie versprachen Frieden für die Soldaten, Land für die Bauern und Brot für die Städte. Deshalb gewannen sie viele Anhänger. An der Macht duldeten sie aber keine Opposition, also keine anderen Parteien, die ihnen widersprachen.
+
+            **Der Friede** war Lenin so wichtig, dass er den Verlust großer Gebiete hinnahm. Er brauchte Ruhe, um die Macht der Bolschewiki in Russland zu sichern.
+          en: |
+            **The provisional government** carried on the war. It did not want to let down Russia's allies, France and Britain, and still hoped to win. This disappointed many people, because the hunger and the dying went on. That is why it lost support.
+
+            **The Bolsheviks** were a party that appealed to Marx. They wanted to govern themselves and hoped for a workers' revolution all over the world. They promised peace to the soldiers, land to the peasants and bread to the cities. That is why they won many supporters. But once in power they tolerated no opposition, which means no other parties that disagreed with them.
+
+            **Peace** was so important to Lenin that he accepted the loss of large areas. He needed calm in order to secure the Bolsheviks' power in Russia.
+      - type: figure
+        image: images/lenin-1920.jpg
+        alt:
+          {
+            de: "Schwarz-weiß-Porträt eines Mannes mit Glatze und Spitzbart in dunklem Anzug mit Krawatte.",
+            en: "Black-and-white portrait of a bald man with a goatee in a dark suit and tie.",
+          }
+        caption:
+          {
+            de: "Foto: Wladimir Lenin, Führer der Bolschewiki, April 1920. Das Porträt entstand nach der Revolution von 1917.",
+            en: "Photo: Vladimir Lenin, leader of the Bolsheviks, April 1920. The portrait was taken after the revolution of 1917.",
+          }
+        source: "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg"
+        author: "unbekannt"
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: "Im März 1917 zog eine riesige Menge mit Soldaten, Fahnen und einer Blaskapelle durch Petrograd, zur Trauerfeier für die Opfer der Februarrevolution. Ein Banner trägt die Aufschrift „Land und Freiheit“. Das Foto findest du in der [Sammlung der Library of Congress](https://www.loc.gov/pictures/item/2002697943/)."
+          en: "In March 1917 a huge crowd with soldiers, flags and a brass band marched through Petrograd for the funeral of the victims of the February Revolution. One banner reads “Land and Freedom”. You can find the photo in the [Library of Congress collection](https://www.loc.gov/pictures/item/2002697943/)."
+      - type: definition
+        term: { de: Bolschewiki, en: Bolsheviks }
+        explanation:
+          {
+            de: "Die Partei Lenins in Russland. Sie übernahm im November 1917 die Macht.",
+            en: "Lenin's party in Russia. It took power in November 1917.",
+          }
+      - type: definition
+        term: { de: Zar, en: Tsar }
+        explanation:
+          {
+            de: "Der Herrscher des russischen Reiches mit fast unbegrenzter Macht.",
+            en: "The ruler of the Russian Empire with almost unlimited power.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: ordering
+        id: russland-reihenfolge
+        text:
+          {
+            de: "Bringe die Ereignisse in Russland in die richtige Reihenfolge, vom frühesten zum spätesten.",
+            en: "Put the events in Russia in the right order, from earliest to latest.",
+          }
+        items:
+          - { de: "Streiks und Meuterei stürzen den Zaren", en: "Strikes and mutiny overthrow the Tsar" }
+          - { de: "Lenin kehrt aus dem Exil zurück", en: "Lenin returns from exile" }
+          - { de: "Die Bolschewiki übernehmen die Macht", en: "The Bolsheviks take power" }
+          - { de: "Russland schließt Frieden mit Deutschland", en: "Russia makes peace with Germany" }
+        explanation:
+          {
+            de: "Erst stürzte der Zar (März 1917), dann kam Lenin zurück (April). Im November übernahmen die Bolschewiki die Macht. Deshalb konnten sie im März 1918 Frieden mit Deutschland schließen.",
+            en: "First the Tsar fell (March 1917), then Lenin returned (April). In November the Bolsheviks took power. That is why they could make peace with Germany in March 1918.",
+          }
+      - type: single-choice
+        id: ursachen-revolution
+        text:
+          de: "Jemand sagt damals: „Die Revolution in Russland kam nur, weil Lenin sie wollte.“ Welche Antwort passt am besten?"
+          en: "Someone says at the time: “The revolution in Russia only came because Lenin wanted it.” Which answer fits best?"
+        options:
+          - text:
+              de: "Ja: Ohne Lenin wäre der Zar nie gestürzt worden, denn er begann den Streik."
+              en: "Yes: without Lenin the Tsar would never have fallen, because he started the strike."
+            correct: false
+            info:
+              de: "Als der Zar stürzte, war Lenin noch im Ausland."
+              en: "When the Tsar fell, Lenin was still abroad."
+          - text:
+              de: "Nein: Sie kam nur, weil der Zar schwach regierte und deshalb keine Armee mehr hatte."
+              en: "No: it only came because the Tsar was a weak ruler and therefore had no army left."
+            correct: false
+            info:
+              de: "Die Armee gab es noch. Aber viele Soldaten verweigerten die Befehle."
+              en: "The army still existed. But many soldiers refused orders."
+          - text:
+              de: "Nein: Krieg und Hunger hatten sie vorbereitet, Lenin nutzte diese Lage für sich."
+              en: "No: war and hunger had prepared the ground, and Lenin used this situation."
+            correct: true
+            info:
+              de: "Richtig: Die Ursachen gab es schon, bevor Lenin nach Petrograd kam."
+              en: "Right: the causes were there before Lenin came to Petrograd."
+          - text:
+              de: "Nein: Allein die Übergangsregierung wollte sie, um den Krieg zu beenden."
+              en: "No: only the provisional government wanted it, in order to end the war."
+            correct: false
+            info:
+              de: "Die Übergangsregierung entstand erst durch die Revolution und führte den Krieg weiter."
+              en: "The provisional government only came out of the revolution and carried on the war."
+        explanation:
+          de: Krieg und Hunger waren Ursachen. Die Streiks in Petrograd waren der Anlass, der den Sturz des Zaren auslöste.
+          en: War and hunger were causes. The strikes in Petrograd were the trigger that set off the fall of the Tsar.
+      - type: single-choice
+        id: bolschewiki-versprechen
+        text:
+          de: "1917 halten in Russland viele Bauern zu den Bolschewiki. Warum?"
+          en: "In 1917 many peasants in Russia side with the Bolsheviks. Why?"
+        options:
+          - text:
+              de: "Die Bolschewiki versprechen ihnen Land, denn viele haben selbst zu wenig davon."
+              en: "The Bolsheviks promise them land, because many have too little of their own."
+            correct: true
+            info:
+              de: "Richtig: Lenins Partei versprach, was viele Bauern sich wünschten."
+              en: "Right: Lenin's party promised what many peasants wished for."
+          - text:
+              de: "Die Bolschewiki wollen den Zaren zurückholen, der die Bauern beschützt hat."
+              en: "The Bolsheviks want to bring back the Tsar, who had protected the peasants."
+            correct: false
+            info:
+              de: "Die Bolschewiki wollten keinen Zaren."
+              en: "The Bolsheviks did not want a Tsar."
+          - text:
+              de: "Die Bolschewiki wollen weiterkämpfen, um für die Bauern Land zu erobern."
+              en: "The Bolsheviks want to keep fighting in order to conquer land for the peasants."
+            correct: false
+            info:
+              de: "Die Bolschewiki versprachen Frieden, nicht Eroberungen."
+              en: "The Bolsheviks promised peace, not conquests."
+          - text:
+              de: "Die Übergangsregierung hat ihnen Land gegeben, das die Bolschewiki schützen."
+              en: "The provisional government has given them land, which the Bolsheviks protect."
+            correct: false
+            info:
+              de: "Die Bolschewiki waren Gegner der Übergangsregierung."
+              en: "The Bolsheviks were opponents of the provisional government."
+        explanation:
+          de: Jedes Versprechen traf eine Not, Frieden die der Soldaten, Land die der Bauern, Brot die der Städter.
+          en: Each promise met a need, peace that of the soldiers, land that of the peasants, bread that of the townspeople.
+      - type: true-false
+        id: zwei-revolutionen
+        text: { de: "Die Bolschewiki stürzten 1917 den Zaren.", en: "The Bolsheviks overthrew the Tsar in 1917." }
+        answer: false
+        explanation:
+          {
+            de: "Den Zaren stürzte die Februarrevolution. Die Bolschewiki übernahmen erst im November die Macht von der Übergangsregierung.",
+            en: "The February Revolution overthrew the Tsar. The Bolsheviks only took power from the provisional government in November.",
+          }

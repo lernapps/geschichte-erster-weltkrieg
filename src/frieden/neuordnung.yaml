@@ -1,0 +1,293 @@
+title: { de: Europa wird neu geordnet, en: Europe is reshaped }
+description:
+  de: "Die Karte von 1914 neben der von 1919 und der Völkerbund."
+  en: "The map of 1914 beside the map of 1919 and the League of Nations."
+competencies: [neuordnung-europas-1919]
+scope:
+  de: |
+    Die Seite erklärt die Neuordnung Europas. Das deutsche Kaiserreich, Österreich-Ungarn, das Russische und das Osmanische Reich waren am Ende. Pariser Verträge mit den Verlierern (Versailles, Saint-Germain, Trianon). Neue Staaten wie Polen, Tschechoslowakei, Estland; Wilson wollte Selbstbestimmung, um Kriegsgründe zu beseitigen, doch die Völker lebten gemischt, es gab Minderheiten und Streit. Völkerbund 1920 in Genf zum Verhandeln; schwach, weil die USA nicht beitraten (viele Amerikaner wollten nicht wieder in Europas Kriege hineingezogen werden) und Deutschland erst 1926; heute Vereinte Nationen. Die offene Aufgabe vergleicht die Lage in Deutschland und Frankreich und die Gründe für die Urteile über den Versailler Vertrag.
+  en: |
+    The page explains how Europe was reordered. The German Kaiser's empire, Austria-Hungary, the Russian and the Ottoman Empire were finished. Paris treaties with the losers (Versailles, Saint-Germain, Trianon). New states such as Poland, Czechoslovakia, Estonia; Wilson wanted self-determination to remove reasons for war, but peoples lived mixed together, so there were minorities and quarrels. League of Nations in Geneva 1920 for negotiation; weak because the USA did not join (many Americans did not want to be drawn into Europe's wars again) and Germany only in 1926; today the United Nations. The open task compares the situation in Germany and France and the reasons for the judgements on the Treaty of Versailles.
+blocks:
+  - type: section
+    id: karte
+    title: { de: Zwei Karten von Europa, en: Two maps of Europe }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: War der Frieden von 1919 gerecht?**
+
+            Nach dem Krieg waren vier große Reiche am Ende: das deutsche Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich, das von der heutigen Türkei aus regiert wurde. Es hatte an der Seite Deutschlands gekämpft und verloren.
+
+            Schalte in der Karte zwischen 1914 und 1919 um und suche, was sich geändert hat.
+
+            Die Farben helfen dir: Rot sind 1914 die Staaten des Dreibunds und 1919 die Verlierer. Blau sind ihre Gegner, die 1919 als Sieger dastehen. Grün ist 1914 das neutrale Belgien. Lila sind neue Staaten, Orange ist Sowjetrussland. Ein dicker Rand und „geändert“ zeigen, was 1919 neu oder anders ist.
+          en: |
+            **Key question: Was the peace of 1919 fair?**
+
+            After the war four large empires were finished: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire, which was ruled from what is now Turkey. It had fought on Germany's side and lost.
+
+            Switch the map between 1914 and 1919 and look for what has changed.
+
+            The colours help you: red shows the states of the Triple Alliance in 1914 and the losers in 1919. Blue shows their opponents, who are the victors in 1919. Green is neutral Belgium in 1914. Purple shows new states, orange is Soviet Russia. A thick border and “changed” show what is new or different in 1919.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: weltkrieg-gebiete }
+          orte: { data: weltkrieg-orte }
+          start: vorher
+          staende:
+            - id: vorher
+              name: { de: "1914", en: "1914" }
+              gebiete:
+                [deutsches-reich, oesterreich-ungarn, italien, frankreich, grossbritannien, russland, serbien, belgien]
+              satz:
+                de: "1914: Deutschland, Österreich-Ungarn und Russland sind große Reiche. Es gibt noch keinen Staat Polen."
+                en: "1914: Germany, Austria-Hungary and Russia are large empires. There is no state of Poland yet."
+            - id: nachher
+              name: { de: "1919", en: "1919" }
+              gebiete:
+                [
+                  deutschland,
+                  elsass-lothringen,
+                  oesterreich,
+                  ungarn,
+                  tschechoslowakei,
+                  polen,
+                  jugoslawien,
+                  rumaenien,
+                  italien-1919,
+                  sowjetrussland,
+                  estland,
+                  lettland,
+                  litauen,
+                  frankreich,
+                  grossbritannien,
+                  belgien-1919,
+                ]
+              orte: [versailles, danzig]
+              satz:
+                de: "1919: Polen, die Tschechoslowakei und das Königreich der Serben, Kroaten und Slowenen sind neue Staaten. Serbien gehört jetzt zu diesem Königreich. Rumänien gab es schon vorher, es ist nun größer. Österreich und Ungarn sind getrennt. Estland, Lettland und Litauen sind selbstständig. Elsass-Lothringen gehört wieder zu Frankreich."
+                en: "1919: Poland, Czechoslovakia and the Kingdom of Serbs, Croats and Slovenes are new states. Serbia is now part of this kingdom. Romania existed before and is now larger. Austria and Hungary are separate. Estonia, Latvia and Lithuania are independent. Alsace-Lorraine belongs to France again."
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "geändert", en: "changed" }
+            neuLegende: { de: "geändert", en: "changed" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Karte von Europa 1914 und 1919.", en: "Map of Europe in 1914 and 1919." }
+        nojs:
+          de: "Karte von Europa. 1914: Deutschland, Österreich-Ungarn und Russland als große Reiche. 1919: neue Staaten Polen, Tschechoslowakei, Königreich der Serben, Kroaten und Slowenen, Österreich, Ungarn, Estland, Lettland, Litauen, Sowjetrussland. Elsass-Lothringen ist wieder französisch."
+          en: "Map of Europe. 1914: Germany, Austria-Hungary and Russia as large empires. 1919: new states Poland, Czechoslovakia, Kingdom of Serbs, Croats and Slovenes, Austria, Hungary, Estonia, Latvia, Lithuania, Soviet Russia. Alsace-Lorraine is French again."
+      - type: note
+        title: { de: "Zur Karte", en: "About the map" }
+        blocks:
+          - type: text
+            text:
+              de: "Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet, also nur ungefähr. Länder ohne Farbe lässt du außer Acht. Auch Danzig ist nicht gefärbt, weil dafür besondere Regeln galten."
+              en: "The areas are drawn from today's borders and our own border lines, so they are only approximate. Leave countries without colour aside. Danzig is not coloured either because special rules applied to it."
+  - type: section
+    id: voelkerbund
+    title: { de: Neue Staaten und der Völkerbund, en: New states and the League of Nations }
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Wie wurde Europa geordnet?** Die Sieger schlossen in Paris mit jedem Verlierer einen eigenen Vertrag, zum Beispiel in Versailles mit Deutschland, in Saint-Germain mit Österreich und in Trianon mit Ungarn.
+
+            **Wer sollte wo dazugehören?** US-Präsident Wilson wollte, dass die Völker das selbst entscheiden (**Selbstbestimmung**). Er hoffte, so einen Grund für neue Kriege zu beseitigen. Viele Völker, etwa die Polen, wollten endlich einen eigenen Staat. Doch das gelang nur zum Teil, weil die Völker oft gemischt zusammenlebten. Deshalb gab es in vielen neuen Staaten **Minderheiten**: Menschen, die zu einem anderen Volk gehörten als die Mehrheit. Das führte zu neuem Streit.
+
+            **Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Er hatte auch keine eigene Armee. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören. Sie sind aber eine neue Organisation: Der Völkerbund wurde 1946 aufgelöst.
+          en: |
+            **How was Europe reordered?** In Paris the victors made a separate treaty with each loser, for example at Versailles with Germany, at Saint-Germain with Austria and at Trianon with Hungary.
+
+            **Who was to belong where?** US President Wilson wanted peoples to decide this for themselves (**self-determination**). He hoped to remove a reason for new wars in this way. Many peoples, such as the Poles, wanted a state of their own at last. But this only partly worked, because different peoples often lived mixed together. So many new states had **minorities**: people who belonged to a different people from the majority. That led to new quarrels.
+
+            **How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Nor did it have an army of its own. Its idea lives on today in the **United Nations**, to which almost all states belong. But they are a new organisation: the League was dissolved in 1946.
+      - type: definition
+        term: { de: Völkerbund, en: League of Nations }
+        explanation:
+          {
+            de: "Ein Zusammenschluss von Staaten, der Kriege durch Verhandeln verhindern sollte. Er wurde 1920 gegründet.",
+            en: "An association of states meant to prevent wars through negotiation. It was founded in 1920.",
+          }
+      - type: definition
+        term: { de: Minderheit, en: Minority }
+        explanation:
+          {
+            de: "Menschen, die in einem Staat leben, aber zu einem anderen Volk gehören als die Mehrheit.",
+            en: "People who live in a state but belong to a different people than the majority.",
+          }
+  - type: section
+    id: uebung
+    title: { de: Übung, en: Practice }
+    blocks:
+      - type: multiple-choice
+        id: neue-staaten
+        text:
+          de: Welche Staaten waren 1919 neu auf der Karte Europas, verglichen mit 1914? Wähle alles, was stimmt.
+          en: Which states were new on the map of Europe in 1919 compared with 1914? Choose everything that is true.
+        options:
+          - text:
+              de: "Polen"
+              en: "Poland"
+            correct: true
+            info:
+              de: "Ja, aus Gebieten dreier früherer Reiche."
+              en: "Yes, from areas of three former empires."
+          - text:
+              de: "Rumänien"
+              en: "Romania"
+            correct: false
+            info:
+              de: "Rumänien gab es schon 1914, es wurde nur größer."
+              en: "Romania already existed in 1914, it only grew."
+          - text:
+              de: "Litauen"
+              en: "Lithuania"
+            correct: true
+            info:
+              de: "Ja, aus dem Russischen Reich."
+              en: "Yes, from the Russian Empire."
+          - text:
+              de: "Estland"
+              en: "Estonia"
+            correct: true
+            info:
+              de: "Ja, aus dem Russischen Reich."
+              en: "Yes, from the Russian Empire."
+          - text:
+              de: "Serbien"
+              en: "Serbia"
+            correct: false
+            info:
+              de: "Serbien gab es schon 1914. Es ging 1919 in einem größeren Königreich auf."
+              en: "Serbia already existed in 1914. In 1919 it became part of a larger kingdom."
+        explanation:
+          de: Weil große Reiche zerfielen, konnten neue Staaten entstehen. Andere Staaten wurden größer.
+          en: Because large empires broke up, new states could form. Other states grew.
+      - type: single-choice
+        id: voelkerbund-zweck
+        text:
+          de: Der Völkerbund sollte nach 1920 den Frieden sichern. Warum blieb er trotzdem schwach?
+          en: After 1920 the League of Nations was meant to keep the peace. Why did it still stay weak?
+        options:
+          - text:
+              de: "Er hatte so viele Mitglieder, dass sie nie etwas entscheiden konnten."
+              en: "It had so many members that they could never decide anything."
+            correct: false
+            info:
+              de: "Das Problem war, dass wichtige Staaten fehlten."
+              en: "The problem was that important states were missing."
+          - text:
+              de: "Die Verlierer des Krieges leiteten ihn und wollten keinen Frieden."
+              en: "The losers of the war led it and did not want peace."
+            correct: false
+            info:
+              de: "Die Sieger gründeten ihn."
+              en: "The victors founded it."
+          - text:
+              de: "Er durfte nur den Handel regeln und keinen Streit zwischen Staaten."
+              en: "It was only allowed to regulate trade, not quarrels between states."
+            correct: false
+            info:
+              de: "Sein Ziel war gerade, Streit zu schlichten."
+              en: "Its very aim was to settle quarrels."
+          - text:
+              de: "Wichtige Staaten fehlten, denn die USA traten nie bei, Deutschland erst spät."
+              en: "Important states were missing: the USA never joined, Germany only late."
+            correct: true
+            info:
+              de: "Richtig: Außerdem hatte er keine eigene Armee."
+              en: "Right: it also had no army of its own."
+        explanation:
+          de: Weil wichtige Staaten fehlten und er keine eigene Armee hatte, konnte er Streit kaum lösen.
+          en: Because important states were missing and it had no army of its own, it could hardly settle quarrels.
+      - type: true-false
+        id: selbstbestimmung
+        text:
+          {
+            de: "Weil 1919 neue Staaten entstanden, gab es in Europa kaum noch Streit zwischen Völkern.",
+            en: "Because new states were formed in 1919, there were hardly any quarrels between peoples in Europe any more.",
+          }
+        answer: false
+        explanation:
+          {
+            de: "Die Völker lebten oft gemischt. Deshalb gab es in vielen Staaten Minderheiten, und das führte zu Streit.",
+            en: "Peoples often lived mixed together. So many states had minorities, and that led to quarrels.",
+          }
+      - type: single-choice
+        id: heute
+        text:
+          de: Welche Verbindung gibt es zwischen dem Völkerbund von 1920 und heute?
+          en: What link is there between the League of Nations of 1920 and today?
+        options:
+          - text:
+              de: "Die Vereinten Nationen sind der Völkerbund, nur mit einem neuen Namen."
+              en: "The United Nations is the League of Nations, just with a new name."
+            correct: false
+            info:
+              de: "Der Völkerbund wurde 1946 aufgelöst."
+              en: "The League was dissolved in 1946."
+          - text:
+              de: "Sein Gedanke lebt in den Vereinten Nationen weiter, denen fast alle Staaten angehören."
+              en: "Its idea lives on in the United Nations, to which almost all states belong."
+            correct: true
+            info:
+              de: "Richtig: Auch dort sollen Staaten verhandeln statt kämpfen."
+              en: "Right: there too states are meant to negotiate instead of fighting."
+          - text:
+              de: "Die Vereinten Nationen haben genau dieselben Mitglieder wie damals der Völkerbund."
+              en: "The United Nations has exactly the same members as the League had then."
+            correct: false
+            info:
+              de: "Die Vereinten Nationen haben viel mehr Mitglieder."
+              en: "The United Nations has many more members."
+          - text:
+              de: "Die Vereinten Nationen sollen dafür sorgen, dass die Grenzen von 1919 gelten."
+              en: "The United Nations is meant to make sure that the borders of 1919 stay in force."
+            correct: false
+            info:
+              de: "Ihr Ziel ist der Frieden, nicht die Karte von 1919."
+              en: "Its aim is peace, not the map of 1919."
+        explanation:
+          de: Der Völkerbund scheiterte, aber seine Idee blieb. Die Vereinten Nationen wollen Streit zwischen Staaten gemeinsam lösen.
+          en: The League failed, but its idea remained. The United Nations tries to settle quarrels between states together.
+      - type: open-task
+        id: frieden-offen
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage in Deutschland und in Frankreich nach dem Ersten Weltkrieg war und was die Menschen dazu brachte, den Versailler Vertrag so verschieden zu beurteilen."
+          en: "Describe in your own words what the situation was like in Germany and in France after the First World War, and what led people to judge the Treaty of Versailles so differently."
+        points:
+          - text:
+              de: "Frankreich: Städte und Dörfer im Norden waren zerstört. Deshalb wollten viele Ersatz für die Schäden und Schutz vor einem neuen Angriff."
+              en: "France: towns and villages in the north were destroyed. So many wanted payment for the damage and protection against another attack."
+            source: /frieden/versailler-vertrag/#sichten
+          - text:
+              de: "Deutschland: Es durfte nicht mitverhandeln, verlor Gebiete und sollte zahlen."
+              en: "Germany: it was not allowed to negotiate, lost territory and was to pay."
+            source: /frieden/versailler-vertrag/#einstieg
+          - text:
+              de: "Deutschland: Viele empfanden den Vertrag als Diktat und den Schuldartikel als ungerecht."
+              en: "Germany: many felt the treaty was a dictate and the guilt clause unfair."
+            source: /frieden/versailler-vertrag/#sichten
+          - text:
+              de: "Du verbindest Lage und Urteil mit Wörtern wie weil oder deshalb."
+              en: "You connect the situation and the judgement with words such as because or so."
+            kind: form
+        solution:
+          de: |
+            In Frankreich waren im Norden Städte und Dörfer zerstört. Deshalb wollten viele Franzosen, dass Deutschland die Schäden bezahlt. Sie fürchteten einen neuen Angriff und hielten harte Bedingungen darum für richtig.
+
+            Deutschland hatte den Krieg verloren. Es durfte nicht mitverhandeln, musste Gebiete abgeben, sein Heer verkleinern und Reparationen zahlen. Weil auch die Verantwortung für die Schäden im Vertrag stand, nannten viele Deutsche ihn ein ungerechtes Diktat.
+          en: |
+            In France towns and villages in the north were destroyed. So many French people wanted Germany to pay for the damage. They feared another attack and therefore thought harsh terms were right.
+
+            Germany had lost the war. It was not allowed to negotiate, had to give up territory, shrink its army and pay reparations. Because the treaty also made it responsible for the damage, many Germans called it an unfair dictate.

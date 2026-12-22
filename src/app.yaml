@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/weltkrieg-weimar
+title:
+  de: Der Erste Weltkrieg
+  en: The First World War
+intro:
+  de: |
+    Im Sommer 1914 beginnt in Europa ein Krieg. Er dauert vier Jahre. Wie erleben ihn die Menschen? Das erfährst du aus Briefen: **Karl** ist Soldat an der Westfront, das ist die Front in Belgien und Frankreich. Seine Schwester **Anna** lebt in der Heimat. **Louis** ist ein französischer Soldat.
+
+    Die drei sind erfunden. Ihre Briefe stützen sich aber auf echte Feldpostbriefe, also auf Briefe, die Soldaten und ihre Familien sich im Krieg schrieben.
+
+    Der Krieg veränderte auch die Staaten. Um das zu sehen, vergleichst du die Karte von Europa von 1914 mit der von 1919.
+  en: |
+    In the summer of 1914 a war begins in Europe. It lasts four years. How do people live through it? You find out from letters: **Karl** is a soldier on the Western Front, the front in Belgium and France. His sister **Anna** lives on the home front. **Louis** is a French soldier.
+
+    The three are invented. But their letters are based on real field post letters, the letters that soldiers and their families wrote to each other during the war.
+
+    The war also changed the states. To see how, you compare the map of Europe in 1914 with the map of 1919.
+languages: [de, en]
+chapters: [weg-in-den-krieg, krieg-der-maschinen, frieden]
+scope:
+  out:
+    - { de: "Der Zweite Weltkrieg und der Nationalsozialismus", en: "The Second World War and National Socialism" }
+    - { de: "Die Geschichte der Weimarer Republik nach 1919", en: "The history of the Weimar Republic after 1919" }
+    - { de: "Parteipolitik und aktuelle Kriege von heute", en: "Party politics and wars of today" }
+sources:
+  - title:
+      {
+        de: "Lernlandkarte Geschichte, Strang „Imperialismus, Erster Weltkrieg und Weimarer Republik“",
+        en: "Learning map History, strand on imperialism, the First World War and the Weimar Republic",
+      }
+    url: "https://lernapps.net/apps/map/geschichte/"
+  - title:
+      {
+        de: "Deutsches Historisches Museum: Lebendiges Museum Online (LeMO), Der Erste Weltkrieg",
+        en: "German Historical Museum: LeMO online, The First World War",
+      }
+    url: "https://www.dhm.de/lemo/kapitel/erster-weltkrieg"
+  - title:
+      {
+        de: "Bundeszentrale für politische Bildung: Der Erste Weltkrieg",
+        en: "Federal Agency for Civic Education: The First World War",
+      }
+    url: "https://www.bpb.de/themen/erster-weltkrieg/"
