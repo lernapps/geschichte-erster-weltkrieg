@@ -49,15 +49,15 @@ The map of 1914 beside the map of 1919 and the League of Nations.
 
 After the war four large empires were finished: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire, which was ruled from what is now Turkey. It had fought on Germany's side and lost.
 
-What did Europe look like before the war, and what afterwards? The map shows both. Switch between 1914 and 1919 and look for what has changed.
+Switch the map between 1914 and 1919 and look for what has changed.
 
-The colours help you: blue shows the states of the Triple Alliance in 1914 and the losers in 1919. Red shows their opponents, who are the victors in 1919. Purple shows new states, orange is Soviet Russia, green shows other states.
+The colours help you: red shows the states of the Triple Alliance in 1914 and the losers in 1919. Blue shows their opponents, who are the victors in 1919. Green is neutral Belgium in 1914. Purple shows new states, orange is Soviet Russia. A thick border and “changed” show what is new or different in 1919.
 
 Interactive: Map of Europe. 1914: Germany, Austria-Hungary and Russia as large empires. 1919: new states Poland, Czechoslovakia, Kingdom of Serbs, Croats and Slovenes, Austria, Hungary, Estonia, Latvia, Lithuania, Soviet Russia. Alsace-Lorraine is French again.
 
 **Remember: About the map**
 
-The areas are drawn from today's borders and our own border lines, so they are only approximate. Danzig and the Memel area are not coloured because special rules applied to them.
+The areas are drawn from today's borders and our own border lines, so they are only approximate. Leave countries without colour aside. Danzig is not coloured either because special rules applied to it.
 
 ### New states and the League of Nations
 
@@ -65,7 +65,7 @@ The areas are drawn from today's borders and our own border lines, so they are o
 
 **Who was to belong where?** US President Wilson wanted peoples to decide this for themselves (**self-determination**). He hoped to remove a reason for new wars in this way. Many peoples, such as the Poles, wanted a state of their own at last. But this only partly worked, because different peoples often lived mixed together. So many new states had **minorities**: people who belonged to a different people from the majority. That led to new quarrels.
 
-**How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Nor did it have an army of its own. Its idea lives on today in the **United Nations**, to which almost all states belong.
+**How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Nor did it have an army of its own. Its idea lives on today in the **United Nations**, to which almost all states belong. But they are a new organisation: the League was dissolved in 1946.
 
 - **League of Nations**: An association of states meant to prevent wars through negotiation. It was founded in 1920.
 
@@ -128,7 +128,7 @@ The areas are drawn from today's borders and our own border lines, so they are o
   - ✗ The United Nations has exactly the same members as the League had then. – The United Nations has many more members.
   - ✗ The United Nations is meant to make sure that the borders of 1919 stay in force. – Its aim is peace, not the map of 1919.
 - Solution: Its idea lives on in the United Nations, to which almost all states belong.
-- Explanation: The League failed, but its idea remained. The United Nations (UN) tries to settle quarrels between states together.
+- Explanation: The League failed, but its idea remained. The United Nations tries to settle quarrels between states together.
 - Link: [../?via=tutor#heute](../?via=tutor#heute)
 
 ### Exercise frieden-offen

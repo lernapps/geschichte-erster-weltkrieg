@@ -45,9 +45,9 @@ Wie der Zar gestürzt wurde und Lenin und die Bolschewiki im Herbst 1917 die Mac
 
 ### Hunger und Krieg in Russland
 
-Wann war das? Der Zeitstrahl zeigt, wo die Russische Revolution in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst.
+Wann war das? Suche auf dem Zeitstrahl die Jahre 1917 bis 1919. In diese Zeit fällt die Russische Revolution.
 
-Interaktiv: Zeitstrahl: Die Jahre 1917 bis 1919 am Ende der Neuzeit. Davor: Französische Revolution 1789, Imperialismus um 1880.
+Interaktiv: Zeitstrahl: Die Jahre 1917 bis 1919 am Ende der Neuzeit. Davor: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880.
 
 **Leitfrage: Warum war 1917 ein Wendejahr, und war der Frieden von 1919 gerecht?**
 
@@ -57,13 +57,13 @@ Zuerst geht es um Russland. Dort herrschte der **Zar**, ein Kaiser mit fast unbe
 
 **Die Bauern** hatten oft zu wenig eigenes Land und wollten mehr.
 
-**Die Menschen in den Städten** hungerten, weil Brot fehlte. Deshalb streikten im Frühjahr 1917 Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd: Sie hörten auf zu arbeiten und forderten Brot und ein Ende des Krieges.
+**Die Menschen in den Städten** hungerten, weil Brot fehlte. Deshalb streikten im Frühjahr 1917 Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd (so hieß Sankt Petersburg seit 1914): Sie hörten auf zu arbeiten und forderten Brot und ein Ende des Krieges.
 
 Die Soldaten in der Stadt sollten den Streik beenden. Doch viele weigerten sich, auf die Menschen zu schießen, und schlossen sich ihnen an. Auch sie hatten genug vom Krieg.
 
 ### Zwei Revolutionen im Jahr 1917
 
-Wie kam es, dass Russland in nur einem Jahr zweimal die Regierung wechselte? Die Zeitleiste zeigt die wichtigsten Schritte.
+Wie kam es, dass Russland in nur einem Jahr zweimal die Regierung wechselte? Lies in der Zeitleiste die wichtigsten Schritte.
 
 - 1917-03: Februarrevolution – Streiks und Meuterei stürzen den Zaren. Meuterei heißt: Soldaten verweigern gemeinsam die Befehle. (Nach dem damaligen russischen Kalender war es noch Februar.) Eine Übergangsregierung regiert jetzt vorläufig.
 - 1917-04: Lenin kehrt zurück – Lenin, Führer der Partei der Bolschewiki, lebte im Exil, also im Ausland, weil er in Russland verfolgt wurde. Jetzt reist er nach Petrograd und fordert Frieden, Land und Brot.

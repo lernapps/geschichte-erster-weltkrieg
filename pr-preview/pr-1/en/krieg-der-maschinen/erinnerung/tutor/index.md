@@ -53,7 +53,7 @@ A monument is a **trace**: it recalls the war and also shows how people afterwar
 
 **What is written on the stones?** In the 1920s people often wrote “To the heroes” on them. In this way they said: the soldiers gave their lives for the fatherland. Many wanted to believe that the death had a meaning.
 
-**A new view.** The Second World War followed from 1939 to 1945. It brought even more death and destruction. Afterwards many people wanted to warn against war. So in many places the inscription was added to or replaced. Today it often says “A warning for peace” or “To the victims of war and violence”.
+**A new view.** The Second World War followed from 1939 to 1945. It brought even more death and destruction. Afterwards many people wanted to warn against war. So in many places the inscription was added to or replaced. Today it often says “A warning for peace” or “To the victims of war and violence”. This means not only soldiers but everyone who suffered.
 
 **Days of remembrance.** In Germany people remember the dead every November on the **People's Day of Mourning** (Volkstrauertag). In France and Britain 11 November is a day of remembrance, because on that day in 1918 the guns fell silent.
 

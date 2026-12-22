@@ -51,7 +51,7 @@ Ein **Epochenjahr** ist ein Wendejahr: Danach ist vieles anders als davor. 1917 
 
 **Erstens traten die USA in den Krieg ein.** Großbritannien ist eine Insel und bekam vieles mit Schiffen. Deutschland wollte diesen Nachschub abschneiden. Deshalb ließ es seine U-Boote (Schiffe, die unter Wasser fahren) auch Handelsschiffe ohne Warnung versenken. Dabei starben auch Amerikaner. Dann wurde ein geheimes deutsches Telegramm bekannt: Deutschland bot Mexiko ein Bündnis gegen die USA an. Darum erklärten die USA im April 1917 Deutschland den Krieg. Sie kämpften nun an der Seite der Entente, zu der Frankreich und Großbritannien gehörten, und brachten viele Soldaten und viel Material.
 
-**Zweitens begann in Russland die Revolution.** Die Bolschewiki, die Partei Lenins, übernahmen die Macht. Weil sie Frieden versprochen hatten, stieg Russland 1918 aus dem Krieg aus.
+**Zweitens begann in Russland die Revolution.** Die Bolschewiki, die Partei Lenins, übernahmen die Macht. Weil sie Frieden versprochen hatten, stieg Russland 1918 aus dem Krieg aus. Der Krieg selbst ging aber noch bis November 1918 weiter.
 
 **Zwei Ideen standen sich nun gegenüber.** US-Präsident Wilson wollte einen Frieden, in dem die Völker selbst bestimmen, zu welchem Staat sie gehören. Lenin wollte, dass die Arbeiter überall die Macht übernehmen. In Sowjetrussland, so hieß Russland unter Lenin, sagten die Bolschewiki, ihre Partei regiere für die Arbeiter. Wie unterschieden sich die beiden Staaten? Die Tabelle vergleicht sie. Privateigentum heißt dabei: Fabriken oder Land dürfen einzelnen Menschen gehören.
 

@@ -45,9 +45,9 @@ Why the soldiers on the Western Front were stuck in trenches and what they wrote
 
 ### From Karl's letter
 
-When was this? The timeline shows where the war sits in history, next to events you may know.
+When was this? Find the years of the war on the timeline.
 
-Interactive: Timeline: The war of 1914 to 1918 lies late in modern times. Marked before: French Revolution 1789, imperialism about 1880.
+Interactive: Timeline: The war of 1914 to 1918 lies late in modern times. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880.
 
 **Key question: How did soldiers and families experience the war, and how do we remember it today?**
 
@@ -59,7 +59,7 @@ Karl is an invented German soldier. He writes to his sister Anna. His letter is 
 >
 > – Karl (invented, based on field post letters), Field post letter to Anna, 1914
 
-The source card answers the question: what kind of text is Karl's letter, and what can it tell us? **Remains** survive directly from the time, for example an old letter. A later **account** tells about it only afterwards.
+The source card answers the question: what kind of text is Karl's letter, and what can it tell us? **Remains** are sources that survive directly from the time, for example an old letter. A later **account** tells about it only afterwards.
 
 Source card for Karl's letter:
 - **What?** | Field post letter (invented, based on real letters)
@@ -83,7 +83,7 @@ Picture: Cross-section through a front. On the left a trench with a soldier behi
 
 **Trench warfare.** On the Western Front a network of trenches stretched from the North Sea to Switzerland. For months the front hardly moved. This is called **trench warfare**.
 
-**Battle of material.** Both sides still wanted to break through. So they used more and more material: shells, poison gas, later tanks and aircraft. The factories at home produced it, and railways brought it to the front, along with the soldiers. A battle in which the amount of material matters so much is called a **battle of material**. At Verdun in France, Germans fought the French in 1916. Hundreds of thousands of soldiers died there in about ten months. Yet the front hardly moved.
+**Battle of material.** Both sides still wanted to break through. So they used more and more material: shells, poison gas, later tanks and aircraft. The factories at home produced it, and railways brought it to the front, along with the soldiers. A battle in which the amount of material matters so much is called a **battle of material**. At Verdun in France, Germans fought the French in 1916. Hundreds of thousands of soldiers died there in about ten months. Yet the front hardly moved. Because factories, railways and new weapons shaped the war, it is called an **industrial war**.
 
 **Why did the soldiers stay?** They had to obey orders, and anyone who ran away was harshly punished. Many also believed they were defending their country. And many did not want to let their comrades down.
 
@@ -115,7 +115,7 @@ How did a soldier on the other side experience the war? Louis is an invented Fre
   - ✗ The attack succeeds if only enough soldiers run out of the trench at the same time. – Even large numbers of attackers were mostly hit or stopped.
   - ✗ The enemy withdraws because a trench cannot be held in the winter months. – Soldiers held trenches all year.
   - ✓ Very many attackers die and gain hardly any ground, because the defenders are protected. – Right: defending was easier than attacking.
-  - ✗ The attack only succeeds if soldiers on horseback overrun the trenches first. – Horses had no chance against machine guns.
+  - ✗ The attack succeeds easily if a great many shells are fired at the trench first. – Even after huge numbers of shells, armies hardly advanced.
 - Solution: Very many attackers die and gain hardly any ground, because the defenders are protected.
 - Explanation: Very many soldiers died in attacks. So both sides stayed in their trenches, and the front hardly moved.
 - Link: [../?via=tutor#warum-graeben](../?via=tutor#warum-graeben)

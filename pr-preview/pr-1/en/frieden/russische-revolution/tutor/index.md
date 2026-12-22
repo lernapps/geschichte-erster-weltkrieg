@@ -45,9 +45,9 @@ How the Tsar was overthrown and Lenin and the Bolsheviks took power in autumn 19
 
 ### Hunger and war in Russia
 
-When was this? The timeline shows where the Russian Revolution sits in history, next to events you may know.
+When was this? Find the years 1917 to 1919 on the timeline. The Russian Revolution falls into this time.
 
-Interactive: Timeline: The years 1917 to 1919 late in modern times. Before: French Revolution 1789, imperialism about 1880.
+Interactive: Timeline: The years 1917 to 1919 late in modern times. Before: Reformation 1517, French Revolution 1789, imperialism about 1880.
 
 **Key question: Why was 1917 a turning point, and was the peace of 1919 fair?**
 
@@ -57,13 +57,13 @@ First we look at Russia. It was ruled by the **Tsar**, an emperor with almost un
 
 **The peasants** often had too little land of their own and wanted more.
 
-**People in the cities** were hungry because there was not enough bread. That is why workers in the capital, Petrograd, went on strike in spring 1917: they stopped working and demanded bread and an end to the war.
+**People in the cities** were hungry because there was not enough bread. That is why workers in the capital, Petrograd (the name of Saint Petersburg from 1914), went on strike in spring 1917: they stopped working and demanded bread and an end to the war.
 
 The soldiers in the city were meant to stop the strike. But many refused to shoot at the people and joined them. They too had had enough of the war.
 
 ### Two revolutions in 1917
 
-How did Russia come to change its government twice in only one year? The timeline shows the most important steps.
+How did Russia come to change its government twice in only one year? Read the most important steps in the event list.
 
 - 1917-03: February Revolution – Strikes and mutiny overthrow the Tsar. Mutiny means that soldiers refuse orders together. (By the Russian calendar of the time it was still February.) A provisional government now rules for the time being.
 - 1917-04: Lenin returns – Lenin, leader of the Bolshevik party, had been living in exile, which means abroad, because he was persecuted in Russia. Now he travels to Petrograd and demands peace, land and bread.

@@ -61,7 +61,7 @@ Bild: Schwarz-weiß-Foto: Polizisten in Uniform führen einen Mann durch eine Me
 
 ### Die Krise Schritt für Schritt
 
-Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Der Zeitstrahl erzählt die wichtigsten Schritte in unseren Worten.
+Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Die Zeitleiste erzählt die wichtigsten Schritte in unseren Worten. Sie ist eine Liste mit Daten, das früheste steht oben. Lies sie von oben nach unten; antippen musst du nichts.
 
 - 1914-07-05: Blankoscheck – Deutschland verspricht Österreich-Ungarn Hilfe, egal, was es gegen Serbien tut. Ein „Blankoscheck“ ist ein Scheck, in den der andere jede Summe eintragen darf.
 - 1914-07-23: Ultimatum – Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat nur 48 Stunden Zeit, so bleibt kaum Zeit zum Verhandeln. Eine solche letzte Forderung mit Frist heißt Ultimatum.
@@ -73,7 +73,7 @@ Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schriebe
 
 Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt die Hauptstädte als Kette, von links nach rechts.
 
-Bild: Sieben Kästchen, von links nach rechts durch Pfeile verbunden: 1 Sarajevo, 2 Wien, 3 Belgrad, 4 Sankt Petersburg, 5 Berlin, 6 Paris, 7 London. Bildunterschrift: Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen. Beschriftungen: 1 Sarajevo, 2 Wien, 3 Belgrad, 4 Sankt Petersburg, 5 Berlin, 6 Paris, 7 London
+Bild: Sieben Kästchen, von links nach rechts durch Pfeile verbunden: 1 Sarajevo, 2 Wien, 3 Belgrad, 4 Sankt Petersburg, 5 Berlin, 6 Paris, 7 London. Bildunterschrift: Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen. Beschriftungen: 1 Sarajevo, 2 Wien (Österreich-Ungarn), 3 Belgrad (Serbien), 4 Sankt Petersburg (Russland), 5 Berlin, 6 Paris, 7 London
 
 ### Was die Regierungen antrieb
 

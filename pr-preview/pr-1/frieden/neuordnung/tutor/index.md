@@ -49,15 +49,15 @@ Die Karte von 1914 neben der von 1919 und der Völkerbund.
 
 Nach dem Krieg waren vier große Reiche am Ende: das deutsche Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich, das von der heutigen Türkei aus regiert wurde. Es hatte an der Seite Deutschlands gekämpft und verloren.
 
-Wie sah Europa vor dem Krieg aus, und wie danach? Die Karte zeigt beides. Schalte zwischen 1914 und 1919 um und suche, was sich geändert hat.
+Schalte in der Karte zwischen 1914 und 1919 um und suche, was sich geändert hat.
 
-Die Farben helfen dir: Blau sind 1914 die Staaten des Dreibunds und 1919 die Verlierer. Rot sind ihre Gegner, die 1919 als Sieger dastehen. Lila sind neue Staaten, Orange ist Sowjetrussland, Grün sind andere Staaten.
+Die Farben helfen dir: Rot sind 1914 die Staaten des Dreibunds und 1919 die Verlierer. Blau sind ihre Gegner, die 1919 als Sieger dastehen. Grün ist 1914 das neutrale Belgien. Lila sind neue Staaten, Orange ist Sowjetrussland. Ein dicker Rand und „geändert“ zeigen, was 1919 neu oder anders ist.
 
 Interaktiv: Karte von Europa. 1914: Deutschland, Österreich-Ungarn und Russland als große Reiche. 1919: neue Staaten Polen, Tschechoslowakei, Königreich der Serben, Kroaten und Slowenen, Österreich, Ungarn, Estland, Lettland, Litauen, Sowjetrussland. Elsass-Lothringen ist wieder französisch.
 
 **Merke: Zur Karte**
 
-Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet, also nur ungefähr. Danzig und das Memelgebiet sind nicht gefärbt, weil für sie besondere Regeln galten.
+Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet, also nur ungefähr. Länder ohne Farbe lässt du außer Acht. Auch Danzig ist nicht gefärbt, weil dafür besondere Regeln galten.
 
 ### Neue Staaten und der Völkerbund
 
@@ -65,7 +65,7 @@ Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet,
 
 **Wer sollte wo dazugehören?** US-Präsident Wilson wollte, dass die Völker das selbst entscheiden (**Selbstbestimmung**). Er hoffte, so einen Grund für neue Kriege zu beseitigen. Viele Völker, etwa die Polen, wollten endlich einen eigenen Staat. Doch das gelang nur zum Teil, weil die Völker oft gemischt zusammenlebten. Deshalb gab es in vielen neuen Staaten **Minderheiten**: Menschen, die zu einem anderen Volk gehörten als die Mehrheit. Das führte zu neuem Streit.
 
-**Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Er hatte auch keine eigene Armee. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören.
+**Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Er hatte auch keine eigene Armee. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören. Sie sind aber eine neue Organisation: Der Völkerbund wurde 1946 aufgelöst.
 
 - **Völkerbund**: Ein Zusammenschluss von Staaten, der Kriege durch Verhandeln verhindern sollte. Er wurde 1920 gegründet.
 
@@ -128,7 +128,7 @@ Die Gebiete sind nach heutigen Landesgrenzen und eigenen Grenzlinien gezeichnet,
   - ✗ Die Vereinten Nationen haben genau dieselben Mitglieder wie damals der Völkerbund. – Die Vereinten Nationen haben viel mehr Mitglieder.
   - ✗ Die Vereinten Nationen sollen dafür sorgen, dass die Grenzen von 1919 gelten. – Ihr Ziel ist der Frieden, nicht die Karte von 1919.
 - Lösung: Sein Gedanke lebt in den Vereinten Nationen weiter, denen fast alle Staaten angehören.
-- Erklärung: Der Völkerbund scheiterte, aber seine Idee blieb. Die Vereinten Nationen (UNO) wollen Streit zwischen Staaten gemeinsam lösen.
+- Erklärung: Der Völkerbund scheiterte, aber seine Idee blieb. Die Vereinten Nationen wollen Streit zwischen Staaten gemeinsam lösen.
 - Link: [../?via=tutor#heute](../?via=tutor#heute)
 
 ### Aufgabe frieden-offen

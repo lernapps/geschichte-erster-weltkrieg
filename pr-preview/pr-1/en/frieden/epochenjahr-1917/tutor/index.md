@@ -51,7 +51,7 @@ A **turning-point year** is a year after which many things are different from be
 
 **First, the USA entered the war.** Britain is an island and received many things by ship. Germany wanted to cut off these supplies. So it let its submarines (ships that travel under water) sink merchant ships too, without warning. Americans also died. Then a secret German telegram became known: Germany offered Mexico an alliance against the USA. That is why the USA declared war on Germany in April 1917. They now fought on the side of the Entente, which included France and Britain, and brought many soldiers and a great deal of material.
 
-**Second, the revolution began in Russia.** The Bolsheviks, Lenin's party, took power. Because they had promised peace, Russia left the war in 1918.
+**Second, the revolution began in Russia.** The Bolsheviks, Lenin's party, took power. Because they had promised peace, Russia left the war in 1918. But the war itself went on until November 1918.
 
 **Two ideas now stood against each other.** US President Wilson wanted a peace in which peoples decide for themselves which state they belong to. Lenin wanted workers to take power everywhere. In Soviet Russia, the name for Russia under Lenin, the Bolsheviks said their party ruled on behalf of the workers. How did the two states differ? The table compares them. Private property means that factories or land may belong to individual people.
 

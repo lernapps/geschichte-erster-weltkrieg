@@ -45,9 +45,9 @@ Warum die Soldaten an der Westfront in Gräben festsaßen und was sie darüber n
 
 ### Von Karls Brief
 
-Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst.
+Wann war das? Suche auf dem Zeitstrahl die Jahre des Krieges.
 
-Interaktiv: Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Französische Revolution 1789, Imperialismus um 1880.
+Interaktiv: Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880.
 
 **Leitfrage: Wie erlebten Soldaten und Familien den Krieg, und wie erinnern wir uns heute an ihn?**
 
@@ -59,7 +59,7 @@ Karl ist ein erfundener deutscher Soldat. Er schreibt seiner Schwester Anna. Sei
 >
 > – Karl (erfunden, nach Feldpostbriefen), Feldpostbrief an Anna, 1914
 
-Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten, zum Beispiel ein alter Brief. Eine **Darstellung** erzählt erst später davon.
+Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist eine Quelle, die direkt aus der Zeit erhalten ist, zum Beispiel ein alter Brief. Eine **Darstellung** erzählt erst später davon.
 
 Quellenkärtchen zu Karls Brief:
 - **Was?** | Feldpostbrief (erfunden, nach echten Briefen)
@@ -83,7 +83,7 @@ Bild: Querschnitt durch eine Front. Links ein Graben mit Schützen hinter Sands�
 
 **Stellungskrieg.** An der Westfront zog sich ein Netz von Gräben von der Nordsee bis zur Schweiz. Die Front bewegte sich monatelang kaum. Das nennt man **Stellungskrieg**.
 
-**Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her, und Eisenbahnen brachten es mit den Soldaten an die Front. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich kämpften 1916 Deutsche gegen Franzosen. In rund zehn Monaten starben dort Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
+**Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her, und Eisenbahnen brachten es mit den Soldaten an die Front. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich kämpften 1916 Deutsche gegen Franzosen. In rund zehn Monaten starben dort Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum. Weil Fabriken, Eisenbahnen und neue Waffen den Krieg bestimmten, nennt man ihn einen **industriellen Krieg**.
 
 **Warum blieben die Soldaten?** Sie mussten Befehle befolgen, und wer weglief, wurde hart bestraft. Viele glaubten auch, dass sie ihr Land verteidigen. Und viele wollten ihre Kameraden nicht im Stich lassen.
 
@@ -115,7 +115,7 @@ Wie erlebte ein Soldat auf der anderen Seite den Krieg? Louis ist ein erfundener
   - ✗ Der Angriff gelingt, wenn nur genug Soldaten gleichzeitig aus dem Graben losrennen. – Auch von vielen Angreifern wurden die meisten getroffen oder aufgehalten.
   - ✗ Der Gegner zieht sich zurück, weil man einen Graben im Winter nicht halten kann. – Die Soldaten hielten Gräben das ganze Jahr.
   - ✓ Sehr viele Angreifer sterben, und sie gewinnen kaum Land, weil die Verteidiger geschützt sind. – Richtig: Verteidigen war leichter als Angreifen.
-  - ✗ Der Angriff gelingt nur, wenn vorher Reiter auf Pferden die Gräben überrennen. – Pferde hatten gegen Maschinengewehre keine Chance.
+  - ✗ Der Angriff gelingt leicht, wenn vorher sehr viele Granaten auf den Graben geschossen werden. – Auch nach sehr vielen Granaten kam man kaum voran.
 - Lösung: Sehr viele Angreifer sterben, und sie gewinnen kaum Land, weil die Verteidiger geschützt sind.
 - Erklärung: Beim Angriff starben sehr viele Soldaten. Deshalb blieben beide Seiten in den Gräben, und die Front bewegte sich kaum.
 - Link: [../?via=tutor#warum-graeben](../?via=tutor#warum-graeben)

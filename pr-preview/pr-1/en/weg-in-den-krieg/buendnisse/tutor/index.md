@@ -45,9 +45,9 @@ How alliances and an arms race split Europe into two camps before 1914, with a m
 
 ### Where we are
 
-When was this? The timeline shows where the war sits in history, next to events you may know.
+When was this? The timeline shows it. The long bar stands for the history of humans, earlier on the left, today on the right. Its four fields are ages. The sign ≈ means that a very large part has been left out. The mark below the bar shows the years 1914 to 1918. Below it are earlier events you may know. There is nothing to tap here.
 
-Interactive: Timeline: The First World War from 1914 to 1918 sits late on the modern-times timeline. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880.
+Interactive: Timeline: The First World War from 1914 to 1918 lies late in modern times. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880.
 
 **Key question: Why did war break out across the whole of Europe in 1914, and where could people still have stopped it?**
 
@@ -57,7 +57,7 @@ They distrusted each other. Each feared standing alone in a quarrel. So each one
 
 ### Europe in summer 1914
 
-Who stood with whom? The map shows it for June 1914, before the war, and for August 1914, when it had begun. You need two names for this: the **Triple Alliance** and the **Entente** (say: on-TONT) were the two camps.
+Who stood with whom? The map shows Europe. Above the map you switch: “June 1914” is before the war, “August 1914” after it began. Colour and pattern show who belongs together: red with a grid is the **Triple Alliance**, blue with stripes the **Entente** (say: on-TONT). These were the names of the two camps. Green with dots marks neutral states, which do not fight. The list below the map names the countries. A thick border and the word “changed” show what is different from June. Leave countries without colour aside.
 
 Interactive: Map of Europe. June 1914: Triple Alliance of Germany, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded.
 
@@ -67,11 +67,11 @@ We drew the map ourselves, using today's borders and our own lines. So the borde
 
 ### Alliances as chains
 
-Who had to help whom? The drawing shows which states were linked by a promise.
+Who had to help whom? In the drawing each circle is a state. The list below it explains the letters. A line shows that two states were linked by a promise.
 
 Picture: Two triangles of circles. On the left in red the Triple Alliance with D (Germany), Ö (Austria-Hungary) and I (Italy), all three joined by solid lines. On the right in blue the Entente with F (France), R (Russia) and GB (Britain). F and R are joined by a solid line, GB to F and R only by dotted lines. Caption: Drawing: The alliances of 1914. Solid means a firm duty to help. Dotted means an understanding without a firm duty. Labels: D Germany, Ö Austria-Hungary, I Italy, F France, R Russia, GB Britain
 
-**Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. In this way Germany wanted to make sure it would not stand alone. The help was only due if a partner was attacked.
+**Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. In this way Germany wanted to make sure it would not stand alone. The help was only due if a partner was attacked. That is why Italy did not join in 1914: its partners had not been attacked.
 
 **The answer to it.** France and Russia feared strong Germany. So they became allies in 1892. Britain reached agreements with France in 1904 and with Russia in 1907, partly because the new German fleet worried it. Together the three were called the **Entente**.
 

@@ -61,7 +61,7 @@ Picture: Black-and-white photo: Uniformed policemen lead a man away through a cr
 
 ### The crisis step by step
 
-How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The timeline tells the most important steps in our own words.
+How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The event list tells the most important steps in our own words. It is a list with dates, the earliest at the top. Read it from top to bottom; there is nothing to tap.
 
 - 1914-07-05: Blank cheque – Germany promises Austria-Hungary help, whatever it does against Serbia. A “blank cheque” is a cheque where the other person may fill in any amount.
 - 1914-07-23: Ultimatum – Austria-Hungary makes very harsh demands of Serbia. Serbia has only 48 hours, which leaves hardly any time to negotiate. Such a final demand with a deadline is called an ultimatum.
@@ -73,7 +73,7 @@ How did the assassination turn into war within a few weeks? The governments sent
 
 How did the crisis jump from city to city? The drawing shows the capitals as a chain, from left to right.
 
-Picture: Seven boxes joined by arrows from left to right: 1 Sarajevo, 2 Vienna, 3 Belgrade, 4 Saint Petersburg, 5 Berlin, 6 Paris, 7 London. Caption: Drawing: Like a spark, the crisis reached one capital after another. Labels: 1 Sarajevo, 2 Vienna, 3 Belgrade, 4 Saint Petersburg, 5 Berlin, 6 Paris, 7 London
+Picture: Seven boxes joined by arrows from left to right: 1 Sarajevo, 2 Vienna, 3 Belgrade, 4 Saint Petersburg, 5 Berlin, 6 Paris, 7 London. Caption: Drawing: Like a spark, the crisis reached one capital after another. Labels: 1 Sarajevo, 2 Vienna (Austria-Hungary), 3 Belgrade (Serbia), 4 Saint Petersburg (Russia), 5 Berlin, 6 Paris, 7 London
 
 ### What drove the governments
 

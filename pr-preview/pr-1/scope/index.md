@@ -4,7 +4,7 @@
 
 ### Das brauchst du hier
 
-Die Seite wiederholt den Imperialismus im 19. Jahrhundert: Großmächte eroberten Kolonien in Afrika und Asien, weil sie Rohstoffe und Käufer für ihre Waren wollten, stolz auf ihre Nation waren und sich für überlegen hielten. Nationalismus heißt, die eigene Nation für besonders wichtig und oft für besser zu halten. Nationalismus heißt, die eigene Nation für besonders wichtig und oft für besser zu halten. Weil mehrere Staaten dieselben Gebiete wollten, gerieten sie in Streit.
+Die Seite wiederholt den Imperialismus im 19. Jahrhundert: Großmächte eroberten Kolonien in Afrika und Asien, weil sie Rohstoffe und Käufer für ihre Waren wollten, stolz auf ihre Nation waren und sich für überlegen hielten. Nationalismus heißt, die eigene Nation für besonders wichtig und oft für besser zu halten. Weil mehrere Staaten dieselben Gebiete wollten, gerieten sie in Streit.
 
 ### Bündnisse und Wettrüsten
 

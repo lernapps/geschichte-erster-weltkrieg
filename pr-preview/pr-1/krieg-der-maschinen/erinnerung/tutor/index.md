@@ -53,7 +53,7 @@ Ein Denkmal ist eine **Spur**: Es erinnert an den Krieg und zeigt zugleich, wie 
 
 **Was steht auf den Steinen?** In den 1920er Jahren schrieb man oft „Den Helden“ darauf. Damit sagte man: Die Soldaten haben ihr Leben für das Vaterland geopfert. Viele wollten so glauben, dass der Tod einen Sinn hatte.
 
-**Ein neuer Blick.** Von 1939 bis 1945 folgte der Zweite Weltkrieg. Er brachte noch viel mehr Tod und Zerstörung. Danach wollten viele vor Krieg warnen. Deshalb ergänzte oder ersetzte man vielerorts die Inschrift. Heute steht dort oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“.
+**Ein neuer Blick.** Von 1939 bis 1945 folgte der Zweite Weltkrieg. Er brachte noch viel mehr Tod und Zerstörung. Danach wollten viele vor Krieg warnen. Deshalb ergänzte oder ersetzte man vielerorts die Inschrift. Heute steht dort oft „Mahnung zum Frieden“ oder „Den Opfern von Krieg und Gewalt“. Das meint nicht nur Soldaten, sondern alle, die gelitten haben.
 
 **Gedenktage.** In Deutschland denkt man jedes Jahr im November am **Volkstrauertag** an die Toten. In Frankreich und Großbritannien ist der 11. November ein Gedenktag, weil an diesem Tag 1918 die Waffen schwiegen.
 

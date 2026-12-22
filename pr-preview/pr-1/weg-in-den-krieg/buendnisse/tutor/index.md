@@ -45,9 +45,9 @@ Wie Bündnisse und Wettrüsten Europa vor 1914 in zwei Lager spalteten, mit der 
 
 ### Wo wir stehen
 
-Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst.
+Wann war das? Das zeigt der Zeitstrahl. Der lange Balken steht für die Geschichte der Menschen, links früher, rechts heute. Seine vier Felder sind Zeitalter. Das Zeichen ≈ heißt: Hier ist ein sehr großes Stück ausgelassen. Die Marke unter dem Balken zeigt die Jahre 1914 bis 1918. Darunter stehen frühere Ereignisse, die du vielleicht kennst. Antippen musst du hier nichts.
 
-Interaktiv: Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1918 steht am Ende der Neuzeit-Zeitleiste. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880.
+Interaktiv: Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880.
 
 **Leitfrage: Warum begann 1914 ein Krieg in ganz Europa, und wo hätte man ihn noch aufhalten können?**
 
@@ -57,7 +57,7 @@ Sie misstrauten einander. Jede fürchtete, im Streit allein dazustehen. Deshalb 
 
 ### Europa im Sommer 1914
 
-Wer hielt zu wem? Die Karte zeigt es für den Juni 1914, vor dem Krieg, und für den August 1914, als er begonnen hatte. Zwei Namen brauchst du dafür: Der **Dreibund** und die **Entente** (sprich: Angtangt) waren die beiden Lager.
+Wer hielt zu wem? Die Karte zeigt Europa. Über der Karte schaltest du um: „Juni 1914“ ist vor dem Krieg, „August 1914“ nach seinem Beginn. Farbe und Muster zeigen, wer zusammengehört: Rot mit Karos ist der **Dreibund**, Blau mit Streifen die **Entente** (sprich: Angtangt). So hießen die beiden Lager. Grün mit Punkten sind neutrale Staaten, die nicht mitkämpfen. Die Liste unter der Karte nennt die Länder. Ein dicker Rand und das Wort „geändert“ zeigen, was seit Juni anders ist. Länder ohne Farbe lässt du außer Acht.
 
 Interaktiv: Karte von Europa. Juni 1914: Dreibund aus Deutschland, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen.
 
@@ -67,11 +67,11 @@ Wir haben die Karte selbst gezeichnet, nach heutigen Landesgrenzen und eigenen L
 
 ### Bündnisse als Ketten
 
-Wer musste wem helfen? Die Zeichnung zeigt, welche Staaten ein Versprechen verband.
+Wer musste wem helfen? In der Zeichnung ist jeder Kreis ein Staat. Die Liste darunter erklärt die Buchstaben. Eine Linie zeigt, dass zwei Staaten ein Versprechen verband.
 
 Bild: Zwei Dreiecke aus Kreisen. Links in Rot der Dreibund mit D (Deutschland), Ö (Österreich-Ungarn) und I (Italien), alle drei mit durchgezogenen Linien verbunden. Rechts in Blau die Entente mit F (Frankreich), R (Russland) und GB (Großbritannien). F und R sind mit einer durchgezogenen Linie verbunden, GB mit F und R nur mit gepunkteten Linien. Bildunterschrift: Zeichnung: Die Bündnisse von 1914. Durchgezogen heißt: feste Beistandspflicht. Gepunktet heißt: Verständigung ohne feste Pflicht. Beschriftungen: D Deutschland, Ö Österreich-Ungarn, I Italien, F Frankreich, R Russland, GB Großbritannien
 
-**Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen. Die Hilfe galt nur, wenn ein Partner angegriffen wurde.
+**Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen. Die Hilfe galt nur, wenn ein Partner angegriffen wurde. Deshalb machte Italien 1914 nicht mit: Seine Partner waren nicht angegriffen worden.
 
 **Die Antwort darauf.** Frankreich und Russland fürchteten das starke Deutschland. Deshalb verbündeten sie sich 1892. Großbritannien einigte sich 1904 mit Frankreich und 1907 mit Russland, auch weil ihm die neue deutsche Flotte Sorgen machte. Zusammen hießen die drei die **Entente**.
 
