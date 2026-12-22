@@ -1,14 +1,18 @@
-title: { de: Stellungskrieg und Materialschlacht, en: Trench warfare and attrition }
+title: { de: Stellungskrieg und Materialschlacht, en: Trench warfare and the battle of material }
 description:
   de: "Warum die Soldaten an der Westfront in Gräben festsaßen und was sie darüber nach Hause schrieben."
   en: "Why the soldiers on the Western Front were stuck in trenches and what they wrote home about it."
 competencies: [stellungskrieg]
-scope: "Die Seite erklärt den Stellungskrieg an der Westfront. Die Front ist die Linie, an der gekämpft wird; die Westfront reichte von der Nordsee bis zur Schweiz. Beide Seiten wollten siegen und kein Land aufgeben. Maschinengewehre und Geschütze machten Angriffe über freies Feld sehr verlustreich, deshalb gruben sich die Soldaten ein, und die Front bewegte sich kaum. Zum Graben gehören Stacheldraht, Niemandsland mit Granattrichtern und Unterstände. In der Materialschlacht setzten beide Seiten immer mehr Granaten, Gas, später Panzer und Flugzeuge ein; Fabriken lieferten das Material, Eisenbahnen brachten es an die Front. Bei Verdun starben 1916 in rund zehn Monaten Hunderttausende Soldaten fast ohne Geländegewinn. Die Soldaten blieben, weil sie Befehle befolgen mussten und Flucht hart bestraft wurde, weil viele glaubten, ihr Land zu verteidigen, und weil sie ihre Kameraden nicht im Stich lassen wollten. Die erfundenen Briefe von Karl (deutsch) und Louis (französisch) zeigen Nässe, Schlamm, Gefahr und Heimweh; nachgebaute Briefe sind Darstellungen, echte Briefe aus der Zeit wären Überreste."
+scope: "Die Seite erklärt den Stellungskrieg an der Westfront. Die Front ist die Linie, an der gekämpft wird; die Westfront reichte von der Nordsee bis zur Schweiz. Beide Seiten wollten siegen und kein Land aufgeben. Maschinengewehre und Geschütze machten Angriffe über freies Feld sehr verlustreich, deshalb gruben sich die Soldaten ein, und die Front bewegte sich kaum. Zum Graben gehören Stacheldraht, Niemandsland mit Granattrichtern und Unterstände. In der Materialschlacht setzten beide Seiten immer mehr Granaten, Gas, später Panzer und Flugzeuge ein; Fabriken lieferten das Material, Eisenbahnen brachten es an die Front. Bei Verdun starben 1916 in rund zehn Monaten Hunderttausende Soldaten fast ohne Geländegewinn. Die Soldaten blieben, weil sie Befehle befolgen mussten und Flucht hart bestraft wurde, weil viele glaubten, ihr Land zu verteidigen, und weil sie ihre Kameraden nicht im Stich lassen wollten. Die erfundenen Briefe von Karl (deutsch) und Louis (französisch) zeigen Nässe, Schlamm, Gefahr und Heimweh; heute nach echten Briefen erfundene Briefe sind Darstellungen, echte Briefe aus der Zeit wären Überreste."
 blocks:
   - type: section
     id: einstieg
     title: { de: Von Karls Brief, en: From Karl's letter }
     blocks:
+      - type: text
+        text:
+          de: "Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst."
+          en: "When was this? The timeline shows where the war sits in history, next to events you may know."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -64,8 +68,8 @@ blocks:
         author: Oliver Jägle
       - type: text
         text:
-          de: "Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten. Eine **Darstellung** erzählt erst später davon."
-          en: "The source card answers the question: what kind of text is Karl's letter, and what can it tell us? A **relic** survives directly from the time. A **retelling** tells about it only later."
+          de: "Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten, zum Beispiel ein alter Brief. Eine **Darstellung** erzählt erst später davon."
+          en: "The source card answers the question: what kind of text is Karl's letter, and what can it tell us? **Remains** survive directly from the time, for example an old letter. A later **account** tells about it only afterwards."
       - type: table
         caption: { de: "Quellenkärtchen zu Karls Brief", en: "Source card for Karl's letter" }
         rowHeaders: true
@@ -91,10 +95,10 @@ blocks:
               },
             ]
           - [
-              { de: "**Überrest oder Tradition?**", en: "**Relic or retelling?**" },
+              { de: "**Überrest oder Darstellung?**", en: "**Remains or later account?**" },
               {
-                de: "Ein echter Brief aus der Zeit ist ein Überrest. Karls Brief ist nachgebaut, also eine Darstellung.",
-                en: "A real letter from the time is a relic. Karl's letter is rebuilt, so it is a retelling.",
+                de: "Ein echter Brief aus der Zeit wäre ein Überrest. Karls Brief ist von heute erfunden, nach echten Briefen. Er ist also eine Darstellung.",
+                en: "A real letter from the time would be remains. Karl's letter was made up today, modelled on real letters. So it is a later account.",
               },
             ]
   - type: section
@@ -106,11 +110,11 @@ blocks:
           de: |
             **Warum Gräben?** Die **Front** ist die Linie, an der gekämpft wird. Im Westen verlief sie durch Belgien und Frankreich. Die deutsche Regierung wollte Frankreich besiegen. Die Franzosen wollten die Deutschen aus ihrem Land vertreiben, und Großbritannien half ihnen. Keine Seite wollte nachgeben.
 
-            Ein Angriff über freies Feld war aber sehr gefährlich, weil Maschinengewehre und Geschütze die Angreifer trafen. Deshalb gruben sich die Soldaten beider Seiten ein. Das Foto zeigt, wie es in einem solchen Graben aussah.
+            Ein Angriff über freies Feld war aber sehr gefährlich, weil Maschinengewehre und Geschütze die Angreifer trafen. **Geschütze** sind große Kanonen. Sie schossen **Granaten**: Geschosse, die beim Aufschlag explodieren. Deshalb gruben sich die Soldaten beider Seiten ein. Das Foto zeigt, wie es in einem solchen Graben aussah.
           en: |
             **Why trenches?** The **front** is the line where the fighting takes place. In the west it ran through Belgium and France. The German government wanted to defeat France. The French wanted to drive the Germans out of their country, and Britain helped them. Neither side wanted to give in.
 
-            But an attack across open ground was very dangerous, because machine guns and big guns hit the attackers. So the soldiers of both sides dug themselves in. The photo shows what such a trench looked like.
+            But an attack across open ground was very dangerous, because machine guns and big guns hit the attackers. Big guns fired **shells**: missiles that explode when they hit. So the soldiers of both sides dug themselves in. The photo shows what such a trench looked like.
       - type: figure
         image: images/graben-somme-1916.jpg
         alt:
@@ -150,13 +154,13 @@ blocks:
           de: |
             **Stellungskrieg.** An der Westfront zog sich ein Netz von Gräben von der Nordsee bis zur Schweiz. Die Front bewegte sich monatelang kaum. Das nennt man **Stellungskrieg**.
 
-            **Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich starben 1916 in rund zehn Monaten Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
+            **Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her, und Eisenbahnen brachten es mit den Soldaten an die Front. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich kämpften 1916 Deutsche gegen Franzosen. In rund zehn Monaten starben dort Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
 
             **Warum blieben die Soldaten?** Sie mussten Befehle befolgen, und wer weglief, wurde hart bestraft. Viele glaubten auch, dass sie ihr Land verteidigen. Und viele wollten ihre Kameraden nicht im Stich lassen.
           en: |
             **Trench warfare.** On the Western Front a network of trenches stretched from the North Sea to Switzerland. For months the front hardly moved. This is called **trench warfare**.
 
-            **Attrition battle.** Both sides still wanted to break through. So they used more and more material: shells, poison gas, later tanks and aircraft. The factories at home produced it. A battle in which the amount of material matters so much is called an **attrition battle**. At Verdun in France, hundreds of thousands of soldiers died in about ten months in 1916. Yet the front hardly moved.
+            **Battle of material.** Both sides still wanted to break through. So they used more and more material: shells, poison gas, later tanks and aircraft. The factories at home produced it, and railways brought it to the front, along with the soldiers. A battle in which the amount of material matters so much is called a **battle of material**. At Verdun in France, Germans fought the French in 1916. Hundreds of thousands of soldiers died there in about ten months. Yet the front hardly moved.
 
             **Why did the soldiers stay?** They had to obey orders, and anyone who ran away was harshly punished. Many also believed they were defending their country. And many did not want to let their comrades down.
       - type: definition
@@ -167,7 +171,7 @@ blocks:
             en: "Both sides stay in fortified positions for a long time and the front hardly moves.",
           }
       - type: definition
-        term: { de: Materialschlacht, en: Attrition battle }
+        term: { de: Materialschlacht, en: Battle of material }
         explanation:
           {
             de: "Eine Schlacht, in der es vor allem auf die Menge an Waffen, Munition und Nachschub ankommt.",
@@ -203,12 +207,12 @@ blocks:
           en: An officer orders an attack in 1915 across open ground against a trench with machine guns. What is the most likely result?
         options:
           - text:
-              de: Der Angriff gelingt leicht, weil Soldaten mit Gewehren schneller sind als Maschinengewehre.
-              en: The attack succeeds easily because soldiers with rifles are faster than machine guns.
+              de: Der Angriff gelingt, wenn nur genug Soldaten gleichzeitig aus dem Graben losrennen.
+              en: The attack succeeds if only enough soldiers run out of the trench at the same time.
             correct: false
             info:
-              de: Maschinengewehre schossen viel schneller.
-              en: Machine guns fired much faster.
+              de: Auch von vielen Angreifern wurden die meisten getroffen oder aufgehalten.
+              en: Even large numbers of attackers were mostly hit or stopped.
           - text:
               de: Der Gegner zieht sich zurück, weil man einen Graben im Winter nicht halten kann.
               en: The enemy withdraws because a trench cannot be held in the winter months.
@@ -236,12 +240,12 @@ blocks:
       - type: matching
         id: perspektiven
         text:
-          de: "Karl ist deutscher Soldat, Louis französischer Soldat, Karls Schwester Anna lebt zu Hause. Aus wessen Brief stammt der Satz?"
-          en: "Karl is a German soldier, Louis is a French soldier, Karl's sister Anna lives at home. Whose letter is the sentence from?"
+          de: "Karl ist ein deutscher Soldat, Louis ein französischer. Aus wessen Brief stammt der Satz?"
+          en: "Karl is a German soldier, Louis a French one. Whose letter is the sentence from?"
         pairs:
           - left:
-              de: „Der Feind liegt keine hundert Schritt entfernt.“
-              en: “The enemy lies less than a hundred paces away.”
+              de: „Auch an Weihnachten werden wir noch hier sein.“
+              en: “We will still be here at Christmas.”
             right:
               de: Karls Brief
               en: Karl's letter
@@ -251,18 +255,12 @@ blocks:
             right:
               de: Louis' Brief
               en: Louis' letter
-          - left:
-              de: „Ich arbeite jetzt in der Fabrik und fülle Granaten.“
-              en: “I work in the factory now, filling shells.”
-            right:
-              de: Annas Brief
-              en: Anna's letter
         distractors:
-          - de: Der Brief des Kaisers
-            en: The Kaiser's letter
+          - de: Ein Brief von Louis' Vater
+            en: A letter from Louis's father
         explanation:
-          de: Karl und Louis schreiben von der Front, Anna von zu Hause. Louis merkt, dass die Gegner genauso leiden wie er.
-          en: Karl and Louis write from the front, Anna from home. Louis realises that the enemy suffers just as he does.
+          de: Louis spricht von „den Deutschen“, also von den Gegnern. Er merkt, dass sie genauso leiden wie er. Karl ahnt, dass der Krieg nicht so bald vorbei ist.
+          en: Louis speaks of “the Germans”, that is, of the enemy. He realises that they suffer just as he does. Karl senses that the war will not be over soon.
       - type: multiple-choice
         id: industrieller-krieg
         text:
@@ -277,12 +275,12 @@ blocks:
               de: Ja, auf die Menge an Material kam es an.
               en: Yes, the amount of material mattered.
           - text:
-              de: Wer mutiger war, gewann die Schlachten, weil die Technik dabei kaum eine Rolle spielte.
-              en: Whoever was braver won the battles, because technology hardly played any part.
+              de: Handwerker stellten die Waffen einzeln von Hand her, deshalb waren sie immer sehr selten.
+              en: Craftsmen made the weapons one by one by hand, so weapons were always very rare.
             correct: false
             info:
-              de: Technik und Material spielten eine sehr große Rolle.
-              en: Technology and material played a very large part.
+              de: Fabriken stellten Waffen und Munition in großen Mengen her.
+              en: Factories made weapons and ammunition in large numbers.
           - text:
               de: Eisenbahnen brachten Soldaten, Waffen und Nachschub in kurzer Zeit an die Front.
               en: Railways brought soldiers, weapons and supplies to the front in a short time.
@@ -304,12 +302,12 @@ blocks:
         id: verdun-front
         text:
           {
-            de: "Bei Verdun 1916 verschob sich die Front kaum, obwohl Hunderttausende Soldaten starben.",
-            en: "At Verdun in 1916 the front hardly moved, although hundreds of thousands of soldiers died.",
+            de: "Wer in einer Materialschlacht mehr Granaten verschoss, gewann schnell viel Land.",
+            en: "Whoever fired more shells in a battle of material quickly gained a lot of ground.",
           }
-        answer: true
+        answer: false
         explanation:
           {
-            de: "So sah eine Materialschlacht aus: Sehr viele Soldaten starben, aber keine Seite gewann viel Land.",
-            en: "This is what an attrition battle looked like: very many soldiers died, but neither side gained much ground.",
+            de: "Auch mit sehr vielen Granaten kam man kaum voran. Bei Verdun starben Hunderttausende, und die Front verschob sich kaum.",
+            en: "Even with huge numbers of shells, armies hardly advanced. At Verdun hundreds of thousands died and the front hardly moved.",
           }

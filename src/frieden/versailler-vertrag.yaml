@@ -5,9 +5,9 @@ description:
 competencies: [versailler-vertrag]
 scope:
   de: |
-    Die Seite erklärt den Versailler Vertrag. Waffenstillstand am 11. November 1918; Deutschland durfte nicht mitverhandeln und unterschrieb am 28. Juni 1919 unter Druck. Bestimmungen: Gebiete abgetreten (Elsass-Lothringen, Teile von Posen und Westpreußen, Nordschleswig, Eupen-Malmedy; Danzig und Saargebiet unter den Völkerbund; Kolonien verloren), Heer höchstens 100 000 Soldaten ohne Panzer, Flugzeuge und Wehrpflicht, Reparationen, Artikel 231. Deutsche Sicht: Diktat, ungerecht, viele glaubten, Deutschland habe sich nur verteidigt. Französische Sicht: zerstörter Norden, Ersatz und Sicherheit vor einem neuen Angriff. Ob zu hart oder zu mild, wird bis heute verschieden beurteilt. Der Brief von Louis ist erfunden.
+    Die Seite erklärt den Versailler Vertrag. Waffenstillstand am 11. November 1918; Deutschland durfte nicht mitverhandeln und unterschrieb am 28. Juni 1919 unter Druck. Kriegsende: US-Soldaten, Erschöpfung, Hunger, Streiks, Revolution, Kaiser ging. Scheidemann trat zurück, eine neue Regierung unterschrieb. Bestimmungen: Gebiete abgetreten (Elsass-Lothringen, Teile von Posen und Westpreußen, Nordschleswig, Eupen-Malmedy; Danzig und Saargebiet unter den Völkerbund; Kolonien verloren), Heer höchstens 100 000 Soldaten ohne Panzer, Flugzeuge und Wehrpflicht, Reparationen, Artikel 231. Deutsche Sicht: Diktat, ungerecht, viele glaubten, Deutschland habe sich nur verteidigt. Französische Sicht: zerstörter Norden, Ersatz und Sicherheit vor einem neuen Angriff. Ob zu hart oder zu mild, wird bis heute verschieden beurteilt. Der Brief von Louis ist erfunden.
   en: |
-    The page explains the Treaty of Versailles. Armistice on 11 November 1918; Germany was not allowed to negotiate and signed under pressure on 28 June 1919. Terms: territory given up (Alsace-Lorraine, parts of Posen and West Prussia, North Schleswig, Eupen-Malmedy; Danzig and the Saar under the League of Nations; colonies lost), army of at most 100,000 soldiers without tanks, aircraft or conscription, reparations, Article 231. German view: a dictate, unfair, many believed Germany had only defended itself. French view: the north destroyed, payment and security against another attack. Whether it was too harsh or too mild is still judged differently. Louis's letter is invented.
+    The page explains the Treaty of Versailles. Armistice on 11 November 1918; Germany was not allowed to negotiate and signed under pressure on 28 June 1919. End of the war: US soldiers, exhaustion, hunger, strikes, revolution, the Kaiser went. Scheidemann resigned, a new government signed. Terms: territory given up (Alsace-Lorraine, parts of Posen and West Prussia, North Schleswig, Eupen-Malmedy; Danzig and the Saar under the League of Nations; colonies lost), army of at most 100,000 soldiers without tanks, aircraft or conscription, reparations, Article 231. German view: a dictate, unfair, many believed Germany had only defended itself. French view: the north destroyed, payment and security against another attack. Whether it was too harsh or too mild is still judged differently. Louis's letter is invented.
 blocks:
   - type: section
     id: einstieg
@@ -18,15 +18,19 @@ blocks:
           de: |
             **Leitfrage: War der Frieden von 1919 gerecht?**
 
-            Deutschland und seine Verbündeten konnten den Krieg nicht mehr gewinnen. Deshalb unterschrieb Deutschland am 11. November 1918 einen **Waffenstillstand**: Die Kämpfe hörten auf.
+            1918 kamen immer mehr Soldaten aus den USA. Deutschlands Soldaten waren erschöpft, zu Hause wurde gehungert und gestreikt. Deshalb konnte Deutschland nicht mehr gewinnen. Im November 1918 gab es eine Revolution, und der Kaiser musste gehen.
 
-            Danach berieten die Sieger in Paris über den Frieden. Deutschland durfte nicht mitverhandeln, sondern nur schriftlich Einwände schicken. Am 28. Juni 1919 unterschrieb es im Schloss von Versailles den **Versailler Vertrag**. Es tat das unter Druck, weil die Sieger sonst weitergekämpft hätten.
+            Am 11. November 1918 unterschrieb die neue Regierung einen **Waffenstillstand**: Die Kämpfe hörten auf.
+
+            Danach berieten die Sieger, vor allem Frankreich, Großbritannien und die USA, in Paris über den Frieden. Deutschland durfte nicht mitverhandeln, sondern nur schriftlich Einwände schicken. Am 28. Juni 1919 unterschrieb es im Schloss von Versailles den **Versailler Vertrag**. Es tat das unter Druck, weil die Sieger sonst weitergekämpft hätten.
           en: |
             **Key question: Was the peace of 1919 fair?**
 
-            Germany and its allies could no longer win the war. That is why Germany signed an **armistice** on 11 November 1918: the fighting stopped.
+            In 1918 more and more soldiers arrived from the USA. Germany's soldiers were exhausted, and at home people went hungry and went on strike. So Germany could no longer win. In November 1918 there was a revolution and the Kaiser had to go.
 
-            Afterwards the victors discussed the peace in Paris. Germany was not allowed to negotiate, only to send written objections. On 28 June 1919 it signed the **Treaty of Versailles** in the palace of Versailles. It did so under pressure, because otherwise the victors would have gone on fighting.
+            On 11 November 1918 the new government signed an **armistice**: the fighting stopped.
+
+            Afterwards the victors, above all France, Britain and the USA, discussed the peace in Paris. Germany was not allowed to negotiate, only to send written objections. On 28 June 1919 it signed the **Treaty of Versailles** in the palace of Versailles. It did so under pressure, because otherwise the victors would have gone on fighting.
       - type: text
         text:
           de: "Was musste Deutschland laut dem Vertrag abgeben, leisten und anerkennen? Die Tabelle zeigt die wichtigsten Bestimmungen. Reparationen sind Zahlungen für Kriegsschäden. Wehrpflicht heißt, dass Männer Soldat werden müssen. Der Völkerbund war ein neuer Bund von Staaten."
@@ -38,8 +42,8 @@ blocks:
           - [
               { de: Gebiete, en: Territory },
               {
-                de: "Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen, außerdem Nordschleswig und Eupen-Malmedy. Danzig und das Saargebiet kamen unter den Völkerbund. Alle Kolonien gingen verloren.",
-                en: "Alsace-Lorraine to France, large parts of Posen and West Prussia to Poland, plus North Schleswig and Eupen-Malmedy. Danzig and the Saar went under the League of Nations. All colonies were lost.",
+                de: "Elsass-Lothringen an Frankreich, große Teile von Posen und Westpreußen an Polen, Nordschleswig an Dänemark (nach einer Abstimmung), Eupen-Malmedy an Belgien. Danzig und das Saargebiet kamen unter den Völkerbund. Alle Kolonien gingen verloren.",
+                en: "Alsace-Lorraine to France, large parts of Posen and West Prussia to Poland, North Schleswig to Denmark (after a vote), Eupen-Malmedy to Belgium. Danzig and the Saar went under the League of Nations. All colonies were lost.",
               },
             ]
           - [
@@ -59,8 +63,8 @@ blocks:
           - [
               { de: Schuld, en: Guilt },
               {
-                de: "Artikel 231: Deutschland und seine Verbündeten tragen die Verantwortung für alle Schäden des Krieges.",
-                en: "Article 231: Germany and its allies bear responsibility for all damage caused by the war.",
+                de: "Artikel 231: Deutschland und seine Verbündeten tragen die Verantwortung für alle Schäden, weil ihr Angriff den Krieg ausgelöst habe.",
+                en: "Article 231: Germany and its allies bear responsibility for all damage, because their attack had started the war.",
               },
             ]
       - type: figure
@@ -84,8 +88,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "**Die deutsche Sicht:** Wie klang die Ablehnung in Deutschland? Philipp Scheidemann führte damals die Regierung. Er wollte den Vertrag nicht unterschreiben, weil er ihn für unerträglich hielt. Er verglich ihn mit Fesseln."
-          en: "**The German view:** What did rejection sound like in Germany? Philipp Scheidemann was head of the government at the time. He did not want to sign the treaty because he thought it unbearable. He compared it to chains."
+          de: "**Die deutsche Sicht:** Wie klang die Ablehnung in Deutschland? Philipp Scheidemann führte damals die Regierung. Er wollte den Vertrag nicht unterschreiben, weil er ihn für unerträglich hielt. Deshalb trat er zurück, und eine neue Regierung unterschrieb. Vorher sprach er in der Nationalversammlung, dem neu gewählten Parlament. Er meinte: Wer so etwas unterschreibt, dem soll die Hand vertrocknen. Die Fesseln stehen für den Vertrag."
+          en: "**The German view:** What did rejection sound like in Germany? Philipp Scheidemann was head of the government at the time. He did not want to sign the treaty because he thought it unbearable. So he resigned, and a new government signed. Before that he spoke in the National Assembly, the newly elected parliament. He meant: the hand of anyone who signs such a thing should wither. The chains stand for the treaty."
       - type: quote
         text:
           de: "Welche Hand müßte nicht verdorren, die sich und uns in diese Fesseln legt?"
@@ -165,12 +169,12 @@ blocks:
           en: A German politician reads the Treaty of Versailles in 1919. What does it say? Choose everything that is true.
         options:
           - text:
-              de: "Deutschland behält die Grenzen von 1914, muss aber Reparationen zahlen."
-              en: "Germany keeps the borders of 1914 but must pay reparations."
+              de: "Deutschland muss alle Gebiete westlich des Rheins an Frankreich abgeben."
+              en: "Germany has to hand over all land west of the Rhine to France."
             correct: false
             info:
-              de: "Deutschland verlor Gebiete."
-              en: "Germany lost territory."
+              de: "An Frankreich ging Elsass-Lothringen, nicht alles westlich des Rheins."
+              en: "France received Alsace-Lorraine, not everything west of the Rhine."
           - text:
               de: "Deutschland verliert Elsass-Lothringen und alle seine Kolonien."
               en: "Germany loses Alsace-Lorraine and all its colonies."
@@ -217,19 +221,19 @@ blocks:
           en: Why did many Germans reject the Treaty of Versailles?
         options:
           - text:
-              de: "Sie wollten vor allem die Kolonien behalten, weil dort die meisten Deutschen lebten."
-              en: "Above all they wanted to keep the colonies because most Germans lived there."
+              de: "Sie sollten Berlin an Frankreich abgeben und eine neue Hauptstadt wählen."
+              en: "They were to hand Berlin to France and choose a new capital."
             correct: false
             info:
-              de: "Die meisten Deutschen lebten nicht in den Kolonien."
-              en: "Most Germans did not live in the colonies."
+              de: "Berlin blieb deutsch."
+              en: "Berlin stayed German."
           - text:
-              de: "Sie glaubten, der Vertrag verbiete Deutschland künftig jede Industrie."
-              en: "They believed the treaty banned Germany from having any industry in future."
+              de: "Sie sollten ihr Heer ganz auflösen und durften keinen Soldaten mehr haben."
+              en: "They were to disband their army and could not keep a single soldier."
             correct: false
             info:
-              de: "Ein Verbot der Industrie stand nicht im Vertrag."
-              en: "The treaty did not ban industry."
+              de: "Ein kleines Heer blieb erlaubt."
+              en: "A small army was still allowed."
           - text:
               de: "Sie durften nicht mitverhandeln und sollten die Verantwortung für die Schäden tragen."
               en: "They were not allowed to negotiate and were to bear responsibility for the damage."
@@ -294,12 +298,12 @@ blocks:
               de: "Gut begründet: Das Urteil wägt beide Sichten ab."
               en: "Well supported: the judgement weighs up both views."
           - text:
-              de: "Er war ungerecht, denn allein Frankreich bekam durch den Vertrag neue Gebiete."
-              en: "It was unfair, because France alone gained new land through the treaty."
+              de: "Teils: Deutschland verlor zwar Gebiete, aber dafür durfte es selbst mitverhandeln."
+              en: "Partly: Germany did lose land, but in return it was able to negotiate itself."
             correct: false
             info:
-              de: "Das stimmt nicht: Auch Polen und andere Staaten bekamen Gebiete."
-              en: "That is not true: Poland and other states also gained land."
+              de: "Das stimmt nicht: Deutschland durfte nicht mitverhandeln."
+              en: "That is not true: Germany was not allowed to negotiate."
         explanation:
           {
             de: "Ein gutes Urteil stützt sich auf Tatsachen und berücksichtigt, was beide Seiten erlebt hatten.",

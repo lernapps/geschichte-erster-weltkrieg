@@ -15,17 +15,17 @@ blocks:
 
             **Die Lage.** Europas Großmächte, die besonders starken Staaten, standen sich in zwei Lagern gegenüber. Im **Dreibund** waren Deutschland, Österreich-Ungarn und Italien, in der **Entente** Frankreich, Russland und Großbritannien. Sie misstrauten einander und rüsteten um die Wette auf.
 
-            **Das Attentat.** Am 28. Juni 1914 erschoss ein junger Serbe in Sarajevo Franz Ferdinand und seine Frau Sophie. Franz Ferdinand war der Thronfolger: Er sollte Kaiser von Österreich-Ungarn werden. Die Stadt Sarajevo gehörte damals zu Österreich-Ungarn.
+            **Das Attentat.** Am 28. Juni 1914 erschoss ein junger Serbe in Sarajevo Franz Ferdinand und seine Frau Sophie. Franz Ferdinand war der Thronfolger: Er sollte Kaiser von Österreich-Ungarn werden. Die Stadt Sarajevo gehörte damals zu Österreich-Ungarn. Der Täter wollte, dass die Serben in Österreich-Ungarn zu Serbien gehören. Österreich-Ungarn glaubte, dass Leute aus Serbien ihm geholfen hatten, und gab Serbien die Schuld.
 
-            **Anlass und Ursachen.** Die Schüsse waren der **Anlass**, sie lösten die Krise aus. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien (beherrschte Gebiete in fernen Ländern) und übersteigerter Nationalstolz. Die fünf Wochen nach dem Attentat nennt man die **Julikrise**.
+            **Anlass und Ursachen.** Die Schüsse waren der **Anlass**, sie lösten die Krise aus. Die **Ursachen** lagen tiefer: Bündnisse, Wettrüsten, Streit um Kolonien und Nationalstolz. Der Streit um Kolonien (beherrschte Gebiete in fernen Ländern) hatte die Staaten zu Gegnern gemacht. Viele hielten ihr Land für besser als andere und wollten nicht nachgeben. Die fünf Wochen nach dem Attentat nennt man die **Julikrise**.
           en: |
             **Key question: Why did war break out across the whole of Europe in 1914, and where could people still have stopped it?**
 
             **The situation.** Europe's great powers, the especially strong states, faced each other in two camps. The **Triple Alliance** was Germany, Austria-Hungary and Italy; the **Entente** was France, Russia and Britain. They distrusted each other and raced to build up weapons.
 
-            **The assassination.** On 28 June 1914 a young Serb shot Franz Ferdinand and his wife Sophie in Sarajevo. Franz Ferdinand was the heir to the throne: he was to become emperor of Austria-Hungary. The city of Sarajevo then belonged to Austria-Hungary.
+            **The assassination.** On 28 June 1914 a young Serb shot Franz Ferdinand and his wife Sophie in Sarajevo. Franz Ferdinand was the heir to the throne: he was to become emperor of Austria-Hungary. The city of Sarajevo then belonged to Austria-Hungary. The killer wanted the Serbs in Austria-Hungary to belong to Serbia. Austria-Hungary believed that people from Serbia had helped him, and blamed Serbia.
 
-            **Trigger and causes.** The shots were the **trigger**: they set off the crisis. The **causes** lay deeper: alliances, the arms race, quarrels over colonies (ruled areas in distant lands) and exaggerated national pride. The five weeks after the assassination are called the **July Crisis**.
+            **Trigger and causes.** The shots were the **trigger**: they set off the crisis. The **causes** lay deeper: alliances, the arms race, quarrels over colonies and national pride. Quarrels over colonies (ruled areas in distant lands) had made the states opponents. Many thought their own country better than others and did not want to give in. The five weeks after the assassination are called the **July Crisis**.
       - type: figure
         image: images/sarajevo-festnahme-1914.jpg
         alt:
@@ -79,8 +79,8 @@ blocks:
               title: { de: "Ultimatum", en: "Ultimatum" },
               text:
                 {
-                  de: "Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat 48 Stunden Zeit. Eine solche letzte Forderung mit Frist heißt Ultimatum.",
-                  en: "Austria-Hungary makes very harsh demands of Serbia. Serbia has 48 hours. Such a final demand with a deadline is called an ultimatum.",
+                  de: "Österreich-Ungarn stellt Serbien sehr harte Forderungen. Serbien hat nur 48 Stunden Zeit, so bleibt kaum Zeit zum Verhandeln. Eine solche letzte Forderung mit Frist heißt Ultimatum.",
+                  en: "Austria-Hungary makes very harsh demands of Serbia. Serbia has only 48 hours, which leaves hardly any time to negotiate. Such a final demand with a deadline is called an ultimatum.",
                 },
             }
           - {
@@ -127,23 +127,27 @@ blocks:
             }
       - type: text
         text:
-          de: "Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt es als Kette."
-          en: "How did the crisis jump from city to city? The drawing shows it as a chain."
-      - type: figure
+          de: "Wie sprang die Krise von Stadt zu Stadt? Die Zeichnung zeigt die Hauptstädte als Kette, von links nach rechts."
+          en: "How did the crisis jump from city to city? The drawing shows the capitals as a chain, from left to right."
+      - type: labelled-figure
         image: images/kriegsbeginn-1914.svg
         alt:
-          {
-            de: "Eine Reihe von sieben Kästchen mit Pfeilen, die von Sarajevo über Wien, Berlin und Sankt Petersburg bis nach London und Paris führen.",
-            en: "A row of seven boxes with arrows leading from Sarajevo through Vienna, Berlin and Saint Petersburg to London and Paris.",
-          }
+          de: "Sieben Kästchen, von links nach rechts durch Pfeile verbunden: 1 Sarajevo, 2 Wien, 3 Belgrad, 4 Sankt Petersburg, 5 Berlin, 6 Paris, 7 London."
+          en: "Seven boxes joined by arrows from left to right: 1 Sarajevo, 2 Vienna, 3 Belgrade, 4 Saint Petersburg, 5 Berlin, 6 Paris, 7 London."
         caption:
-          {
-            de: "Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen.",
-            en: "Drawing: Like a spark, the crisis reached one capital after another.",
-          }
+          de: "Zeichnung: Wie ein Funke erreichte die Krise eine Hauptstadt nach der anderen."
+          en: "Drawing: Like a spark, the crisis reached one capital after another."
         source: { de: eigene Zeichnung, en: own drawing }
         author: Oliver Jägle
         licence: CC-BY-4.0
+        labels:
+          - { x: 6.5, y: 50, text: { de: Sarajevo, en: Sarajevo } }
+          - { x: 20.5, y: 50, text: { de: Wien, en: Vienna } }
+          - { x: 34.5, y: 50, text: { de: Belgrad, en: Belgrade } }
+          - { x: 48.5, y: 50, text: { de: Sankt Petersburg, en: Saint Petersburg } }
+          - { x: 62.5, y: 50, text: { de: Berlin, en: Berlin } }
+          - { x: 76.5, y: 50, text: { de: Paris, en: Paris } }
+          - { x: 90.5, y: 50, text: { de: London, en: London } }
   - type: section
     id: motive
     title: { de: Was die Regierungen antrieb, en: What drove the governments }
@@ -155,7 +159,7 @@ blocks:
 
             **Österreich-Ungarn wollte Serbien schwächen.** In diesem Reich lebten viele Völker, auch Serben. Die Regierung fürchtete, Serbien könnte sie aufhetzen und das Reich zerbrechen. Deshalb wollte sie nach dem Attentat hart durchgreifen.
 
-            **Deutschland wollte seinen Partner halten.** Österreich-Ungarn war sein wichtigster Verbündeter. Die deutsche Regierung fühlte sich von Feinden umringt und fürchtete, Russland werde immer stärker. Manche meinten: lieber jetzt Krieg als später. Im Krieg wollte die Führung Frankreich schnell besiegen, bevor Russland bereit war. Deshalb schickte sie ihre Truppen durch Belgien.
+            **Deutschland wollte seinen Partner halten.** Österreich-Ungarn war sein wichtigster Verbündeter. Die deutsche Regierung fühlte sich von Feinden umringt und fürchtete, Russland werde immer stärker. Manche meinten: lieber jetzt Krieg als später. Die Führung rechnete damit, gegen Russland und dessen Partner Frankreich zugleich kämpfen zu müssen. Deshalb wollte sie zuerst Frankreich schnell besiegen. Der Weg durch Belgien umging die stark befestigte französische Grenze.
 
             **Russland wollte Serbien beistehen.** Russen und Serben sahen sich als verwandte Völker. Außerdem wollte der Zar seinen Einfluss in Südosteuropa nicht verlieren.
 
@@ -164,12 +168,14 @@ blocks:
             **Großbritannien wollte keinen übermächtigen Staat in Europa.** Es hatte Belgien versprochen, dessen Neutralität zu schützen. Der deutsche Einmarsch gab deshalb den Ausschlag.
 
             **Und die Menschen?** Viele jubelten, andere hatten Angst. Viele glaubten, sie müssten ihr Land verteidigen und der Krieg werde bald vorbei sein.
+
+            **Hätte man den Krieg aufhalten können?** Ja, an mehreren Stellen: Österreich-Ungarn hätte Serbiens Antwort annehmen, Deutschland zur Zurückhaltung raten und Russland mit der Mobilmachung warten können.
           en: |
             Why did no government stop the crisis? Each had its own worries and aims.
 
             **Austria-Hungary wanted to weaken Serbia.** Many peoples lived in this empire, including Serbs. The government feared that Serbia might stir them up and the empire would break apart. So after the assassination it wanted to strike hard.
 
-            **Germany wanted to keep its partner.** Austria-Hungary was its most important ally. The German government felt surrounded by enemies and feared that Russia was getting stronger and stronger. Some thought: better war now than later. In the war the leaders wanted to defeat France quickly, before Russia was ready. So they sent their troops through Belgium.
+            **Germany wanted to keep its partner.** Austria-Hungary was its most important ally. The German government felt surrounded by enemies and feared that Russia was getting stronger and stronger. Some thought: better war now than later. The leaders expected to have to fight Russia and its partner France at the same time. So they wanted to defeat France quickly first. The way through Belgium avoided the strongly fortified French border.
 
             **Russia wanted to stand by Serbia.** Russians and Serbs saw each other as related peoples. The Tsar also did not want to lose his influence in south-eastern Europe.
 
@@ -178,6 +184,8 @@ blocks:
             **Britain did not want one state to dominate Europe.** It had promised to protect Belgium's neutrality. So the German invasion tipped the balance.
 
             **And the people?** Many cheered, others were afraid. Many believed they had to defend their country and that the war would soon be over.
+
+            **Could the war have been stopped?** Yes, at several points: Austria-Hungary could have accepted Serbia's answer, Germany could have advised restraint, and Russia could have waited to mobilise.
   - type: section
     id: uebung
     title: { de: Übung, en: Practice }
@@ -207,20 +215,6 @@ blocks:
           en: "A classmate says: “The First World War only began because shots were fired in Sarajevo.” Which answer is right?"
         options:
           - text:
-              de: Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass.
-              en: The shot was the cause, and alliances and the arms race were only the trigger.
-            correct: false
-            info:
-              de: Das vertauscht Anlass und Ursache.
-              en: That swaps trigger and cause.
-          - text:
-              de: Der Schuss war ohne Bedeutung, weil die Regierungen den Krieg längst beschlossen hatten.
-              en: The shot meant nothing because the governments had long decided on war.
-            correct: false
-            info:
-              de: Die Krise entstand erst nach dem Attentat.
-              en: The crisis only arose after the assassination.
-          - text:
               de: Der Schuss war der Anlass, aber Bündnisse und Wettrüsten waren tiefere Ursachen.
               en: The shot was the trigger, but alliances and the arms race were deeper causes.
             correct: true
@@ -228,12 +222,26 @@ blocks:
               de: "Richtig: Anlass und Ursachen sind verschieden."
               en: "Right: trigger and causes are different things."
           - text:
-              de: Der Schuss war die einzige Ursache, denn ohne ihn hätte es nie Krieg gegeben.
-              en: The shot was the only cause, for without it there would never have been war.
+              de: Der Schuss war die Ursache, und Bündnisse und Wettrüsten waren nur der Anlass.
+              en: The shot was the cause, and alliances and the arms race were only the trigger.
             correct: false
             info:
-              de: Ein Anlass allein erklärt nicht, warum es so weit kam.
-              en: A trigger alone does not explain why it went so far.
+              de: "Das vertauscht Anlass und Ursache."
+              en: "That swaps trigger and cause."
+          - text:
+              de: Der Schuss war eine Ursache unter vielen, einen besonderen Anlass gab es nicht.
+              en: The shot was one cause among many; there was no particular trigger.
+            correct: false
+            info:
+              de: "Überlege, welches Ereignis die Krise auslöste."
+              en: "Think about which event set off the crisis."
+          - text:
+              de: Der Schuss war der wichtigste Grund, denn erst durch ihn entstanden die zwei Lager.
+              en: The shot was the main reason, because only then did the two camps form.
+            correct: false
+            info:
+              de: "Prüfe, seit wann es die Bündnisse gab."
+              en: "Check how long the alliances had existed."
         explanation:
           de: Ein Anlass löst aus, Ursachen machen es möglich.
           en: A trigger sets off, causes make it possible.
@@ -244,19 +252,19 @@ blocks:
           en: "You judge: at which points could governments still have stopped the war? Choose everything that fits."
         options:
           - text:
-              de: Die USA greifen schon im Juli 1914 ein und zwingen die Großmächte zum Frieden.
-              en: The USA steps in as early as July 1914 and forces the great powers to make peace.
-            correct: false
-            info:
-              de: Die USA hielten sich bis 1917 aus dem Krieg heraus.
-              en: The USA stayed out of the war until 1917.
-          - text:
               de: Österreich-Ungarn nimmt Serbiens fast vollständige Antwort an, statt den Krieg zu erklären.
               en: Austria-Hungary accepts Serbia's almost complete answer instead of declaring war.
             correct: true
             info:
               de: Ja, eine Einigung war nah, doch die Regierung nutzte sie nicht.
               en: Yes, an agreement was close, but the government did not use it.
+          - text:
+              de: Großbritannien erklärt Deutschland sofort nach dem Attentat den Krieg.
+              en: Britain declares war on Germany right after the assassination.
+            correct: false
+            info:
+              de: Das hätte den Krieg nicht verhindert, sondern früher beginnen lassen.
+              en: That would not have prevented the war, it would have started it earlier.
           - text:
               de: Deutschland rät Österreich-Ungarn zur Zurückhaltung, statt ihm Hilfe zu versprechen.
               en: Germany advises Austria-Hungary to hold back instead of promising it help.
@@ -286,8 +294,8 @@ blocks:
         unit: { de: Stunden, en: hours }
         explanation:
           {
-            de: "Serbien hatte zwei Tage, also 48 Stunden. Die Frist war sehr kurz, weil Serbien keine Zeit zum Verhandeln haben sollte.",
-            en: "Serbia had two days, so 48 hours. The deadline was very short because Serbia was not meant to have time to negotiate.",
+            de: "Serbien hatte zwei Tage, also 48 Stunden. Die Frist war sehr kurz, weil Serbien kaum Zeit zum Verhandeln haben sollte.",
+            en: "Serbia had two days, so 48 hours. The deadline was very short because Serbia was meant to have hardly any time to negotiate.",
           }
       - type: true-false
         id: einmarsch-belgien
@@ -335,6 +343,6 @@ blocks:
             Austria-Hungary wanted to weaken Serbia because it feared for the unity of its empire. Germany helped because it wanted to keep its most important partner and felt surrounded by enemies. Russia wanted to stand by Serbia and keep its influence. France stood by Russia because it feared Germany. Britain stepped in when Germany marched into neutral Belgium, because it did not want one state to dominate Europe.
 scope:
   de: |
-    Die Seite erklärt die Julikrise 1914. Das Attentat auf den Thronfolger Franz Ferdinand am 28. Juni in Sarajevo war der Anlass; Ursachen waren Bündnisse (Dreibund, Entente), Wettrüsten, Streit um Kolonien und Nationalstolz. Schritte: deutsches Hilfsversprechen an Österreich-Ungarn, Ultimatum an Serbien (48 Stunden), Antwort Serbiens, Kriegserklärung an Serbien, russische Mobilmachung, deutsche Kriegserklärungen an Russland und Frankreich, Einmarsch in Belgien, britische Kriegserklärung. Motive: Österreich-Ungarn fürchtete um sein Vielvölkerreich; Deutschland wollte seinen Partner halten, fühlte sich umringt und fürchtete Russlands wachsende Stärke; Russland wollte Serbien beistehen; Frankreich fürchtete Deutschland und hielt zu Russland; Großbritannien wollte keine Vormacht in Europa und schützte Belgiens Neutralität. Viele Menschen jubelten, andere hatten Angst. Der Krieg war nicht unausweichlich.
+    Die Seite erklärt die Julikrise 1914. Das Attentat auf den Thronfolger Franz Ferdinand am 28. Juni in Sarajevo war der Anlass; Ursachen waren Bündnisse (Dreibund, Entente), Wettrüsten, Streit um Kolonien und Nationalstolz. Schritte: deutsches Hilfsversprechen an Österreich-Ungarn, Ultimatum an Serbien (48 Stunden), Antwort Serbiens, Kriegserklärung an Serbien, russische Mobilmachung, deutsche Kriegserklärungen an Russland und Frankreich, Einmarsch in Belgien, britische Kriegserklärung. Motive: Österreich-Ungarn fürchtete um sein Vielvölkerreich; Deutschland wollte seinen Partner halten, fühlte sich umringt und fürchtete Russlands wachsende Stärke; Russland wollte Serbien beistehen; Frankreich fürchtete Deutschland und hielt zu Russland; Großbritannien wollte keine Vormacht in Europa und schützte Belgiens Neutralität. Viele Menschen jubelten, andere hatten Angst. Der Täter wollte, dass die Serben in Österreich-Ungarn zu Serbien gehören. Deutschland rechnete mit einem Krieg gegen Russland und Frankreich zugleich und marschierte durch Belgien, um die befestigte französische Grenze zu umgehen. Der Krieg war nicht unausweichlich: Österreich-Ungarn, Deutschland und Russland hätten anders handeln können.
   en: |
-    The page explains the July Crisis of 1914. The assassination of the heir to the throne Franz Ferdinand in Sarajevo on 28 June was the trigger; the causes were alliances (Triple Alliance, Entente), the arms race, quarrels over colonies and national pride. Steps: Germany's promise of help to Austria-Hungary, the ultimatum to Serbia (48 hours), Serbia's answer, the declaration of war on Serbia, Russia's mobilisation, Germany's declarations of war on Russia and France, the invasion of Belgium, Britain's declaration of war. Motives: Austria-Hungary feared for its empire of many peoples; Germany wanted to keep its partner, felt surrounded and feared Russia's growing strength; Russia wanted to stand by Serbia; France feared Germany and stood by Russia; Britain did not want one power to dominate Europe and protected Belgium's neutrality. Many people cheered, others were afraid. The war was not unavoidable.
+    The page explains the July Crisis of 1914. The assassination of the heir to the throne Franz Ferdinand in Sarajevo on 28 June was the trigger; the causes were alliances (Triple Alliance, Entente), the arms race, quarrels over colonies and national pride. Steps: Germany's promise of help to Austria-Hungary, the ultimatum to Serbia (48 hours), Serbia's answer, the declaration of war on Serbia, Russia's mobilisation, Germany's declarations of war on Russia and France, the invasion of Belgium, Britain's declaration of war. Motives: Austria-Hungary feared for its empire of many peoples; Germany wanted to keep its partner, felt surrounded and feared Russia's growing strength; Russia wanted to stand by Serbia; France feared Germany and stood by Russia; Britain did not want one power to dominate Europe and protected Belgium's neutrality. Many people cheered, others were afraid. The killer wanted the Serbs in Austria-Hungary to belong to Serbia. Germany expected war with Russia and France at once and marched through Belgium to avoid the fortified French border. The war was not unavoidable: Austria-Hungary, Germany and Russia could have acted differently.

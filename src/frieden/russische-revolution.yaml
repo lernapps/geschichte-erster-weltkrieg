@@ -13,6 +13,10 @@ blocks:
     id: einstieg
     title: { de: Hunger und Krieg in Russland, en: Hunger and war in Russia }
     blocks:
+      - type: text
+        text:
+          de: "Wann war das? Der Zeitstrahl zeigt, wo die Russische Revolution in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst."
+          en: "When was this? The timeline shows where the Russian Revolution sits in history, next to events you may know."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -50,6 +54,8 @@ blocks:
 
             **Die Soldaten** litten schwer unter diesem Krieg. Millionen waren gefallen, und ein Sieg war nicht in Sicht.
 
+            **Die Bauern** hatten oft zu wenig eigenes Land und wollten mehr.
+
             **Die Menschen in den Städten** hungerten, weil Brot fehlte. Deshalb streikten im Frühjahr 1917 Arbeiterinnen und Arbeiter in der Hauptstadt Petrograd: Sie hörten auf zu arbeiten und forderten Brot und ein Ende des Krieges.
 
             Die Soldaten in der Stadt sollten den Streik beenden. Doch viele weigerten sich, auf die Menschen zu schießen, und schlossen sich ihnen an. Auch sie hatten genug vom Krieg.
@@ -59,6 +65,8 @@ blocks:
             First we look at Russia. It was ruled by the **Tsar**, an emperor with almost unlimited power. He was called Nicholas II and did not want to share his power. Since 1914 Russia had been at war with Germany and Austria-Hungary.
 
             **The soldiers** suffered badly in this war. Millions had died, and there was no victory in sight.
+
+            **The peasants** often had too little land of their own and wanted more.
 
             **People in the cities** were hungry because there was not enough bread. That is why workers in the capital, Petrograd, went on strike in spring 1917: they stopped working and demanded bread and an end to the war.
 
@@ -184,19 +192,19 @@ blocks:
           en: "Someone says at the time: “The revolution in Russia only came because Lenin wanted it.” Which answer fits best?"
         options:
           - text:
+              de: "Ja: Ohne Lenin wäre der Zar nie gestürzt worden, denn er begann den Streik."
+              en: "Yes: without Lenin the Tsar would never have fallen, because he started the strike."
+            correct: false
+            info:
+              de: "Als der Zar stürzte, war Lenin noch im Ausland."
+              en: "When the Tsar fell, Lenin was still abroad."
+          - text:
               de: "Nein: Sie kam nur, weil der Zar schwach regierte und deshalb keine Armee mehr hatte."
               en: "No: it only came because the Tsar was a weak ruler and therefore had no army left."
             correct: false
             info:
               de: "Die Armee gab es noch. Aber viele Soldaten verweigerten die Befehle."
               en: "The army still existed. But many soldiers refused orders."
-          - text:
-              de: "Nein: Sie kam, weil Nachbarstaaten Russland mit Geld und Waffen erobert hatten."
-              en: "No: it came because neighbouring states had conquered Russia with money and weapons."
-            correct: false
-            info:
-              de: "Russland war nicht erobert. Die Unruhe entstand im Land selbst."
-              en: "Russia had not been conquered. The unrest grew inside the country."
           - text:
               de: "Nein: Krieg und Hunger hatten sie vorbereitet, Lenin nutzte diese Lage für sich."
               en: "No: war and hunger had prepared the ground, and Lenin used this situation."
@@ -205,49 +213,49 @@ blocks:
               de: "Richtig: Die Ursachen gab es schon, bevor Lenin nach Petrograd kam."
               en: "Right: the causes were there before Lenin came to Petrograd."
           - text:
-              de: "Ja: Russland hatte den Krieg gewonnen, und erst Lenin verlangte mehr Rechte."
-              en: "Yes: Russia had won the war, and only Lenin asked for more rights."
+              de: "Nein: Allein die Übergangsregierung wollte sie, um den Krieg zu beenden."
+              en: "No: only the provisional government wanted it, in order to end the war."
             correct: false
             info:
-              de: "Russland erlitt Niederlagen, und die Menschen protestierten schon vor Lenins Rückkehr."
-              en: "Russia suffered defeats, and people protested before Lenin returned."
+              de: "Die Übergangsregierung entstand erst durch die Revolution und führte den Krieg weiter."
+              en: "The provisional government only came out of the revolution and carried on the war."
         explanation:
           de: Krieg und Hunger waren Ursachen. Die Streiks in Petrograd waren der Anlass, der den Sturz des Zaren auslöste.
           en: War and hunger were causes. The strikes in Petrograd were the trigger that set off the fall of the Tsar.
       - type: single-choice
         id: bolschewiki-versprechen
         text:
-          de: "1917 hört ein russischer Soldat an der Front: Die Übergangsregierung will weiterkämpfen, Lenin will Frieden. Warum halten viele Soldaten eher zu Lenin?"
-          en: "In 1917 a Russian soldier at the front hears: the provisional government wants to keep fighting, Lenin wants peace. Why do many soldiers prefer to side with Lenin?"
+          de: "1917 halten in Russland viele Bauern zu den Bolschewiki. Warum?"
+          en: "In 1917 many peasants in Russia side with the Bolsheviks. Why?"
         options:
           - text:
-              de: "Sie halten Lenin für einen Offizier, der mehr vom Krieg versteht."
-              en: "They think Lenin is an officer who knows more about war."
-            correct: false
-            info:
-              de: "Lenin war Politiker, kein Offizier."
-              en: "Lenin was a politician, not an officer."
-          - text:
-              de: "Sie haben genug vom Sterben, und Frieden bedeutet für sie das Ende davon."
-              en: "They have had enough of the dying, and peace means an end to it for them."
+              de: "Die Bolschewiki versprechen ihnen Land, denn viele haben selbst zu wenig davon."
+              en: "The Bolsheviks promise them land, because many have too little of their own."
             correct: true
             info:
-              de: "Richtig: Lenin versprach, was die Soldaten am dringendsten wollten."
-              en: "Right: Lenin promised what the soldiers wanted most urgently."
+              de: "Richtig: Lenins Partei versprach, was viele Bauern sich wünschten."
+              en: "Right: Lenin's party promised what many peasants wished for."
           - text:
-              de: "Sie wollen den Krieg gewinnen und glauben, Lenin habe den besseren Plan."
-              en: "They want to win the war and believe Lenin has the better plan."
-            correct: false
-            info:
-              de: "Lenin wollte den Krieg beenden, nicht gewinnen."
-              en: "Lenin wanted to end the war, not to win it."
-          - text:
-              de: "Sie hoffen, dass der Zar zurückkehrt, sobald Lenin an der Macht ist."
-              en: "They hope the Tsar will return as soon as Lenin is in power."
+              de: "Die Bolschewiki wollen den Zaren zurückholen, der die Bauern beschützt hat."
+              en: "The Bolsheviks want to bring back the Tsar, who had protected the peasants."
             correct: false
             info:
               de: "Die Bolschewiki wollten keinen Zaren."
               en: "The Bolsheviks did not want a Tsar."
+          - text:
+              de: "Die Bolschewiki wollen weiterkämpfen, um für die Bauern Land zu erobern."
+              en: "The Bolsheviks want to keep fighting in order to conquer land for the peasants."
+            correct: false
+            info:
+              de: "Die Bolschewiki versprachen Frieden, nicht Eroberungen."
+              en: "The Bolsheviks promised peace, not conquests."
+          - text:
+              de: "Die Übergangsregierung hat ihnen Land gegeben, das die Bolschewiki schützen."
+              en: "The provisional government has given them land, which the Bolsheviks protect."
+            correct: false
+            info:
+              de: "Die Bolschewiki waren Gegner der Übergangsregierung."
+              en: "The Bolsheviks were opponents of the provisional government."
         explanation:
           de: Jedes Versprechen traf eine Not, Frieden die der Soldaten, Land die der Bauern, Brot die der Städter.
           en: Each promise met a need, peace that of the soldiers, land that of the peasants, bread that of the townspeople.

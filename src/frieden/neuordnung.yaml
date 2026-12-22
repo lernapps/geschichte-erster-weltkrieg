@@ -18,15 +18,19 @@ blocks:
           de: |
             **Leitfrage: War der Frieden von 1919 gerecht?**
 
-            Nach dem Krieg waren vier große Reiche am Ende: das deutsche Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich, das von der heutigen Türkei aus regiert wurde.
+            Nach dem Krieg waren vier große Reiche am Ende: das deutsche Kaiserreich, Österreich-Ungarn, das Russische Reich und das Osmanische Reich, das von der heutigen Türkei aus regiert wurde. Es hatte an der Seite Deutschlands gekämpft und verloren.
 
-            Wie sah Europa vor dem Krieg aus, und wie danach? Die Karte zeigt beides. Schalte zwischen 1914 und 1919 um und suche, was neu ist.
+            Wie sah Europa vor dem Krieg aus, und wie danach? Die Karte zeigt beides. Schalte zwischen 1914 und 1919 um und suche, was sich geändert hat.
+
+            Die Farben helfen dir: Blau sind 1914 die Staaten des Dreibunds und 1919 die Verlierer. Rot sind ihre Gegner, die 1919 als Sieger dastehen. Lila sind neue Staaten, Orange ist Sowjetrussland, Grün sind andere Staaten.
           en: |
             **Key question: Was the peace of 1919 fair?**
 
-            After the war four large empires were finished: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire, which was ruled from what is now Turkey.
+            After the war four large empires were finished: the German Empire under a Kaiser, Austria-Hungary, the Russian Empire and the Ottoman Empire, which was ruled from what is now Turkey. It had fought on Germany's side and lost.
 
-            What did Europe look like before the war, and what afterwards? The map shows both. Switch between 1914 and 1919 and look for what is new.
+            What did Europe look like before the war, and what afterwards? The map shows both. Switch between 1914 and 1919 and look for what has changed.
+
+            The colours help you: blue shows the states of the Triple Alliance in 1914 and the losers in 1919. Red shows their opponents, who are the victors in 1919. Purple shows new states, orange is Soviet Russia, green shows other states.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -77,14 +81,14 @@ blocks:
                 ]
               orte: [berlin, versailles, warschau, danzig]
               satz:
-                de: "1919: Polen, die Tschechoslowakei und das Königreich der Serben, Kroaten und Slowenen sind neue Staaten. Österreich und Ungarn sind getrennt. Estland, Lettland und Litauen sind selbstständig. Elsass-Lothringen gehört wieder zu Frankreich."
-                en: "1919: Poland, Czechoslovakia and the Kingdom of Serbs, Croats and Slovenes are new states. Austria and Hungary are separate. Estonia, Latvia and Lithuania are independent. Alsace-Lorraine belongs to France again."
+                de: "1919: Polen, die Tschechoslowakei und das Königreich der Serben, Kroaten und Slowenen sind neue Staaten. Serbien gehört jetzt zu diesem Königreich. Österreich und Ungarn sind getrennt. Estland, Lettland und Litauen sind selbstständig. Elsass-Lothringen gehört wieder zu Frankreich."
+                en: "1919: Poland, Czechoslovakia and the Kingdom of Serbs, Croats and Slovenes are new states. Serbia is now part of this kingdom. Austria and Hungary are separate. Estonia, Latvia and Lithuania are independent. Alsace-Lorraine belongs to France again."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
-            neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neu: { de: "neu oder geändert", en: "new or changed" }
+            neuLegende: { de: "neu oder geändert", en: "new or changed" }
             schmal:
               {
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
@@ -112,13 +116,13 @@ blocks:
 
             **Wer sollte wo dazugehören?** US-Präsident Wilson wollte, dass die Völker das selbst entscheiden (**Selbstbestimmung**). Er hoffte, so einen Grund für neue Kriege zu beseitigen. Viele Völker, etwa die Polen, wollten endlich einen eigenen Staat. Doch das gelang nur zum Teil, weil die Völker oft gemischt zusammenlebten. Deshalb gab es in vielen neuen Staaten **Minderheiten**: Menschen, die zu einem anderen Volk gehörten als die Mehrheit. Das führte zu neuem Streit.
 
-            **Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören.
+            **Wie sollte der Frieden halten?** Dafür wurde 1920 in Genf der **Völkerbund** gegründet. Staaten sollten dort ihren Streit durch Verhandeln lösen. Die USA traten aber nicht bei, weil viele Amerikaner nicht wieder in Kriege in Europa hineingezogen werden wollten. Deutschland durfte erst 1926 beitreten. Ohne diese wichtigen Staaten blieb der Völkerbund schwach. Er hatte auch keine eigene Armee. Seine Idee lebt heute in den **Vereinten Nationen** weiter, denen fast alle Staaten angehören.
           en: |
             **How was Europe reordered?** In Paris the victors made a separate treaty with each loser, for example at Versailles with Germany, at Saint-Germain with Austria and at Trianon with Hungary.
 
             **Who was to belong where?** US President Wilson wanted peoples to decide this for themselves (**self-determination**). He hoped to remove a reason for new wars in this way. Many peoples, such as the Poles, wanted a state of their own at last. But this only partly worked, because different peoples often lived mixed together. So many new states had **minorities**: people who belonged to a different people from the majority. That led to new quarrels.
 
-            **How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Its idea lives on today in the **United Nations**, to which almost all states belong.
+            **How was the peace to last?** For this the **League of Nations** was founded in Geneva in 1920. States were to settle their quarrels there by negotiating. But the USA did not join, because many Americans did not want to be drawn into wars in Europe again. Germany was only allowed to join in 1926. Without these important states the League stayed weak. Nor did it have an army of its own. Its idea lives on today in the **United Nations**, to which almost all states belong.
       - type: definition
         term: { de: Völkerbund, en: League of Nations }
         explanation:
@@ -158,12 +162,12 @@ blocks:
               de: "Rumänien gab es schon 1914, es wurde nur größer."
               en: "Romania already existed in 1914, it only grew."
           - text:
-              de: "Tschechoslowakei"
-              en: "Czechoslovakia"
+              de: "Litauen"
+              en: "Lithuania"
             correct: true
             info:
-              de: "Ja, aus Teilen von Österreich-Ungarn."
-              en: "Yes, from parts of Austria-Hungary."
+              de: "Ja, aus dem Russischen Reich."
+              en: "Yes, from the Russian Empire."
           - text:
               de: "Estland"
               en: "Estonia"
@@ -171,6 +175,13 @@ blocks:
             info:
               de: "Ja, aus dem Russischen Reich."
               en: "Yes, from the Russian Empire."
+          - text:
+              de: "Serbien"
+              en: "Serbia"
+            correct: false
+            info:
+              de: "Serbien gab es schon 1914. Es ging 1919 in einem größeren Königreich auf."
+              en: "Serbia already existed in 1914. In 1919 it became part of a larger kingdom."
         explanation:
           de: Weil große Reiche zerfielen, konnten neue Staaten entstehen. Andere Staaten wurden größer.
           en: Because large empires broke up, new states could form. Other states grew.
@@ -215,8 +226,8 @@ blocks:
         id: selbstbestimmung
         text:
           {
-            de: "Seit 1919 hatte in Europa jedes Volk seinen eigenen Staat, in dem keine anderen Völker lebten.",
-            en: "From 1919 every people in Europe had its own state in which no other peoples lived.",
+            de: "Weil 1919 neue Staaten entstanden, gab es in Europa kaum noch Streit zwischen Völkern.",
+            en: "Because new states were formed in 1919, there were hardly any quarrels between peoples in Europe any more.",
           }
         answer: false
         explanation:
@@ -231,12 +242,12 @@ blocks:
           en: What link is there between the League of Nations of 1920 and today?
         options:
           - text:
-              de: "Der Völkerbund besteht unverändert weiter und tagt jedes Jahr in Genf."
-              en: "The League still exists unchanged and meets in Geneva every year."
+              de: "Die Vereinten Nationen sind der Völkerbund, nur mit einem neuen Namen."
+              en: "The United Nations is the League of Nations, just with a new name."
             correct: false
             info:
-              de: "Er wurde 1946 aufgelöst."
-              en: "It was dissolved in 1946."
+              de: "Der Völkerbund wurde 1946 aufgelöst."
+              en: "The League was dissolved in 1946."
           - text:
               de: "Sein Gedanke lebt in den Vereinten Nationen weiter, denen fast alle Staaten angehören."
               en: "Its idea lives on in the United Nations, to which almost all states belong."
@@ -252,12 +263,12 @@ blocks:
               de: "Die Vereinten Nationen haben viel mehr Mitglieder."
               en: "The United Nations has many more members."
           - text:
-              de: "Der Völkerbund wurde zur Europäischen Union, sobald die USA beigetreten waren."
-              en: "The League became the European Union as soon as the USA had joined."
+              de: "Die Vereinten Nationen sollen dafür sorgen, dass die Grenzen von 1919 gelten."
+              en: "The United Nations is meant to make sure that the borders of 1919 stay in force."
             correct: false
             info:
-              de: "Die USA traten dem Völkerbund nie bei."
-              en: "The USA never joined the League."
+              de: "Ihr Ziel ist der Frieden, nicht die Karte von 1919."
+              en: "Its aim is peace, not the map of 1919."
         explanation:
           de: Der Völkerbund scheiterte, aber seine Idee blieb. Die Vereinten Nationen (UNO) wollen Streit zwischen Staaten gemeinsam lösen.
           en: The League failed, but its idea remained. The United Nations (UN) tries to settle quarrels between states together.

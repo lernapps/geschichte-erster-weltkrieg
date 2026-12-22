@@ -8,11 +8,15 @@ blocks:
     id: einstieg
     title: { de: Wo wir stehen, en: Where we are }
     blocks:
+      - type: text
+        text:
+          de: "Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst."
+          en: "When was this? The timeline shows where the war sits in history, next to events you may know."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: 1914, bis: 1919, name: { de: "1914–19", en: "1914–19" } }
+          abschnitt: { von: 1914, bis: 1918, name: { de: "1914–18", en: "1914–18" } }
           frueher:
             - { name: { de: Reformation, en: Reformation }, jahr: 1517 }
             - { name: { de: Französische Revolution, en: French Revolution }, jahr: 1789 }
@@ -22,8 +26,8 @@ blocks:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
-              de: "Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1919 liegt in der Neuzeit, nach Reformation, Französischer Revolution und Imperialismus."
-              en: "Timeline: The First World War from 1914 to 1919 lies in modern times, after the Reformation, the French Revolution and imperialism."
+              de: "Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1918 liegt in der Neuzeit, nach Reformation, Französischer Revolution und Imperialismus."
+              en: "Timeline: The First World War from 1914 to 1918 lies in modern times, after the Reformation, the French Revolution and imperialism."
             ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
             antike: { de: "Antike", en: "Ancient times" }
             mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
@@ -35,8 +39,8 @@ blocks:
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
-          de: "Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1919 steht am Ende der Neuzeit-Zeitleiste. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880."
-          en: "Timeline: The First World War from 1914 to 1919 sits late on the modern-times timeline. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880."
+          de: "Zeitstrahl: Der Erste Weltkrieg von 1914 bis 1918 steht am Ende der Neuzeit-Zeitleiste. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880."
+          en: "Timeline: The First World War from 1914 to 1918 sits late on the modern-times timeline. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880."
       - type: text
         text:
           de: |
@@ -57,8 +61,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wer hielt zu wem? Die Karte zeigt es für den Sommer 1914 und für den August 1914, als der Krieg begann. Zwei Namen brauchst du dafür: Der **Dreibund** und die **Entente** (sprich: Ongtongt) waren die beiden Lager."
-          en: "Who stood with whom? The map shows it for the summer of 1914 and for August 1914, when the war began. You need two names for this: the **Triple Alliance** and the **Entente** were the two camps."
+          de: "Wer hielt zu wem? Die Karte zeigt es für den Juni 1914, vor dem Krieg, und für den August 1914, als er begonnen hatte. Zwei Namen brauchst du dafür: Der **Dreibund** und die **Entente** (sprich: Angtangt) waren die beiden Lager."
+          en: "Who stood with whom? The map shows it for June 1914, before the war, and for August 1914, when it had begun. You need two names for this: the **Triple Alliance** and the **Entente** (say: on-TONT) were the two camps."
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -68,7 +72,7 @@ blocks:
           start: bund
           staende:
             - id: bund
-              name: { de: "Sommer 1914", en: "Summer 1914" }
+              name: { de: "Juni 1914", en: "June 1914" }
               gebiete:
                 [
                   andere,
@@ -83,8 +87,8 @@ blocks:
                 ]
               orte: [berlin, wien, paris, london, sarajevo]
               satz:
-                de: "Sommer 1914: Deutschland, Österreich-Ungarn und Italien bilden den Dreibund. Frankreich, Großbritannien und Russland bilden die Entente. Belgien ist neutral, es will also zu keinem Lager gehören."
-                en: "Summer 1914: Germany, Austria-Hungary and Italy form the Triple Alliance. France, Britain and Russia form the Entente. Belgium is neutral, which means it wants to belong to neither camp."
+                de: "Juni 1914: Deutschland, Österreich-Ungarn und Italien bilden den Dreibund. Frankreich, Großbritannien und Russland bilden die Entente. Belgien ist neutral, es will also zu keinem Lager gehören."
+                en: "June 1914: Germany, Austria-Hungary and Italy form the Triple Alliance. France, Britain and Russia form the Entente. Belgium is neutral, which means it wants to belong to neither camp."
             - id: krieg
               name: { de: "August 1914", en: "August 1914" }
               gebiete:
@@ -101,14 +105,14 @@ blocks:
                 ]
               orte: [berlin, wien, paris, london, sarajevo]
               satz:
-                de: "August 1914: Italien bleibt neutral und kämpft nicht mit. Deutschland marschiert durch Belgien. Deshalb stehen nun Belgien, Frankreich, Großbritannien, Russland und Serbien gegen Deutschland und Österreich-Ungarn."
-                en: "August 1914: Italy stays neutral and does not fight. Germany marches through Belgium. So Belgium, France, Britain, Russia and Serbia now stand against Germany and Austria-Hungary."
+                de: "August 1914: Deutschland und Österreich-Ungarn kämpfen gegen Serbien, Russland, Frankreich, Belgien und Großbritannien. Italien bleibt neutral und kämpft nicht mit."
+                en: "August 1914: Germany and Austria-Hungary are fighting Serbia, Russia, France, Belgium and Britain. Italy stays neutral and does not fight."
           texte:
             staende: { de: "Stand der Karte", en: "Stage of the map" }
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
-            neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neu: { de: "geändert", en: "changed" }
+            neuLegende: { de: "geändert", en: "changed" }
             schmal:
               {
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
@@ -116,8 +120,8 @@ blocks:
               }
             karte: { de: "Karte von Europa 1914.", en: "Map of Europe in 1914." }
         nojs:
-          de: "Karte von Europa. Sommer 1914: Dreibund aus Deutschland, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen."
-          en: "Map of Europe. Summer 1914: Triple Alliance of Germany, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded."
+          de: "Karte von Europa. Juni 1914: Dreibund aus Deutschland, Österreich-Ungarn und Italien. Entente aus Frankreich, Großbritannien und Russland. Serbien steht auf der Seite der Entente, Belgien ist neutral. August 1914: Italien bleibt neutral, Belgien wird überfallen."
+          en: "Map of Europe. June 1914: Triple Alliance of Germany, Austria-Hungary and Italy. Entente of France, Britain and Russia. Serbia is on the Entente side, Belgium is neutral. August 1914: Italy stays neutral, Belgium is invaded."
       - type: note
         title: { de: "Zur Karte", en: "About the map" }
         blocks:
@@ -154,7 +158,7 @@ blocks:
       - type: text
         text:
           de: |
-            **Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen.
+            **Zwei Bündnisse.** Ein Bündnis ist ein Vertrag: Staaten versprechen, einander zu helfen. Deutschland, Österreich-Ungarn und Italien schlossen 1882 den **Dreibund**. So wollte Deutschland nicht allein dastehen. Die Hilfe galt nur, wenn ein Partner angegriffen wurde.
 
             **Die Antwort darauf.** Frankreich und Russland fürchteten das starke Deutschland. Deshalb verbündeten sie sich 1892. Großbritannien einigte sich 1904 mit Frankreich und 1907 mit Russland, auch weil ihm die neue deutsche Flotte Sorgen machte. Zusammen hießen die drei die **Entente**.
 
@@ -164,7 +168,7 @@ blocks:
 
             Wie sahen Menschen damals diesen Wettlauf? Das zeigt die Karikatur, eine gezeichnete Kritik mit Übertreibung.
           en: |
-            **Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. This way Germany did not want to stand alone.
+            **Two alliances.** An alliance is a treaty: states promise to help each other. Germany, Austria-Hungary and Italy formed the **Triple Alliance** in 1882. In this way Germany wanted to make sure it would not stand alone. The help was only due if a partner was attacked.
 
             **The answer to it.** France and Russia feared strong Germany. So they became allies in 1892. Britain reached agreements with France in 1904 and with Russia in 1907, partly because the new German fleet worried it. Together the three were called the **Entente**.
 
@@ -238,7 +242,10 @@ blocks:
                 },
             }
         distractors:
-          - { de: "Ein Vertrag, der alle Kriege in Europa verbietet", en: "A treaty that forbids all wars in Europe" }
+          - {
+              de: "Ein Vertrag, in dem Staaten Waffen gemeinsam abschaffen",
+              en: "A treaty in which states give up weapons together",
+            }
         explanation:
           {
             de: "Im Dreibund waren Deutschland, Österreich-Ungarn und Italien. Frankreich, Russland und Großbritannien bildeten die Entente. Beim Wettrüsten kauft jede Seite mehr Waffen, weil sie der anderen misstraut.",
@@ -247,8 +254,8 @@ blocks:
       - type: single-choice
         id: kettenreaktion
         text:
-          de: "1914 bedroht Österreich-Ungarn Serbien, und Russland hat Serbien Hilfe versprochen. Was konnte wegen der Bündnisse am ehesten folgen?"
-          en: "In 1914 Austria-Hungary threatens Serbia, and Russia has promised Serbia help. What was most likely to follow because of the alliances?"
+          de: "1914 bedroht Österreich-Ungarn das kleine Land Serbien. Russland will Serbien helfen. Was konnte wegen der Bündnisse am ehesten folgen?"
+          en: "In 1914 Austria-Hungary threatens the small country of Serbia. Russia wants to help Serbia. What was most likely to follow because of the alliances?"
         options:
           - text:
               de: Nur Österreich-Ungarn und Russland kämpfen, weil Serbien die anderen Mächte nicht betrifft.
@@ -276,8 +283,8 @@ blocks:
               en: Germany takes Russia's side so that Austria-Hungary gives in.
             correct: false
             info:
-              de: Prüfe auf der Karte, mit wem Deutschland verbündet war.
-              en: Check on the map who Germany was allied with.
+              de: Überlege, mit wem Deutschland verbündet war.
+              en: Think about who Germany was allied with.
         explanation:
           de: "Die Bündnisse zogen weitere Staaten in den Streit: Aus zwei Gegnern konnten viele werden."
           en: "The alliances pulled more states into the quarrel: two opponents could turn into many."
@@ -308,12 +315,12 @@ blocks:
               de: Ja, so schaukelt sich das Wettrüsten auf.
               en: Yes, that is how an arms race escalates.
           - text:
-              de: Die Heere werden kleiner, weil stärkere Waffen den Krieg unwahrscheinlicher machen.
-              en: Armies shrink because stronger weapons make war less likely.
+              de: Die anderen hören mit dem Bauen auf, weil sie nicht mithalten können.
+              en: The others stop building because they cannot keep up.
             correct: false
             info:
-              de: Das war die Hoffnung, aber die Heere wuchsen.
-              en: That was the hope, but the armies grew.
+              de: Nein, sie bauten weiter.
+              en: No, they went on building.
           - text:
               de: Das Misstrauen wächst, auch wenn alle nur Sicherheit wollen.
               en: Distrust grows even if everyone only wants security.

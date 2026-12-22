@@ -38,7 +38,7 @@ Historical images are originals (photos, painting, cartoon, poster, field post c
 
 ## Sources
 
-The wording of the Kaiser quote (August 1914) is the commonly handed-down one, not checked against an original.
+Kaiser quote: speech from the throne, 4 August 1914 ("ich kenne nur Deutsche"), checked at 1000dokumente.de.
 
 Letters of Karl, Anna and Louis are invented ("erfunden"), based on field post letters; they are retellings. Real words only from public-domain sources: Wilhelm II, speech from the throne 4 Aug 1914; Scheidemann 12 May 1919 (shortened). Facts: LeMO (DHM), bpb, Lernlandkarte. Unchecked: exact map borders, number of casualties (not given).
 
