@@ -11,18 +11,19 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wann war das? Der Zeitstrahl zeigt, wo der Krieg in der Geschichte liegt, neben Ereignissen, die du vielleicht kennst."
-          en: "When was this? The timeline shows where the war sits in history, next to events you may know."
+          de: "Wann war das? Suche auf dem Zeitstrahl die Jahre des Krieges."
+          en: "When was this? Find the years of the war on the timeline."
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
           abschnitt: { von: 1914, bis: 1918, name: { de: "1914–18", en: "1914–18" } }
           frueher:
+            - { name: { de: Reformation, en: Reformation }, jahr: 1517 }
             - { name: { de: Französische Revolution, en: French Revolution }, jahr: 1789 }
             - { name: { de: Imperialismus, en: Imperialism }, jahr: 1880 }
           texte: &zs
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            massstab: { de: "Maßstab: die ganze Geschichte", en: "Scale: all of history" }
             kaestchen: { de: "Ein Kästchen ist ein Jahr.", en: "One box is one year." }
             satz:
               de: "Zeitstrahl: Der Krieg der Jahre 1914 bis 1918 liegt in der Neuzeit."
@@ -39,8 +40,8 @@ blocks:
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
             ausschnitt: { de: "Ausschnitt", en: "Close-up" }
         nojs:
-          de: "Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Französische Revolution 1789, Imperialismus um 1880."
-          en: "Timeline: The war of 1914 to 1918 lies late in modern times. Marked before: French Revolution 1789, imperialism about 1880."
+          de: "Zeitstrahl: Der Krieg von 1914 bis 1918 liegt am Ende der Neuzeit. Davor eingetragen: Reformation 1517, Französische Revolution 1789, Imperialismus um 1880."
+          en: "Timeline: The war of 1914 to 1918 lies late in modern times. Marked before: Reformation 1517, French Revolution 1789, imperialism about 1880."
       - type: text
         text:
           de: |
@@ -68,8 +69,8 @@ blocks:
         author: Oliver Jägle
       - type: text
         text:
-          de: "Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist direkt aus der Zeit erhalten, zum Beispiel ein alter Brief. Eine **Darstellung** erzählt erst später davon."
-          en: "The source card answers the question: what kind of text is Karl's letter, and what can it tell us? **Remains** survive directly from the time, for example an old letter. A later **account** tells about it only afterwards."
+          de: "Das Quellenkärtchen beantwortet die Frage: Was für ein Text ist Karls Brief, und was kann er uns sagen? Ein **Überrest** ist eine Quelle, die direkt aus der Zeit erhalten ist, zum Beispiel ein alter Brief. Eine **Darstellung** erzählt erst später davon."
+          en: "The source card answers the question: what kind of text is Karl's letter, and what can it tell us? **Remains** are sources that survive directly from the time, for example an old letter. A later **account** tells about it only afterwards."
       - type: table
         caption: { de: "Quellenkärtchen zu Karls Brief", en: "Source card for Karl's letter" }
         rowHeaders: true
@@ -154,13 +155,13 @@ blocks:
           de: |
             **Stellungskrieg.** An der Westfront zog sich ein Netz von Gräben von der Nordsee bis zur Schweiz. Die Front bewegte sich monatelang kaum. Das nennt man **Stellungskrieg**.
 
-            **Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her, und Eisenbahnen brachten es mit den Soldaten an die Front. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich kämpften 1916 Deutsche gegen Franzosen. In rund zehn Monaten starben dort Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum.
+            **Materialschlacht.** Beide Seiten wollten trotzdem durchbrechen. Deshalb setzten sie immer mehr Material ein: Granaten, giftiges Gas, später Panzer und Flugzeuge. Die Fabriken in der Heimat stellten es her, und Eisenbahnen brachten es mit den Soldaten an die Front. Eine Schlacht, in der die Menge an Material so wichtig wird, heißt **Materialschlacht**. Bei Verdun in Frankreich kämpften 1916 Deutsche gegen Franzosen. In rund zehn Monaten starben dort Hunderttausende Soldaten. Trotzdem verschob sich die Front kaum. Weil Fabriken, Eisenbahnen und neue Waffen den Krieg bestimmten, nennt man ihn einen **industriellen Krieg**.
 
             **Warum blieben die Soldaten?** Sie mussten Befehle befolgen, und wer weglief, wurde hart bestraft. Viele glaubten auch, dass sie ihr Land verteidigen. Und viele wollten ihre Kameraden nicht im Stich lassen.
           en: |
             **Trench warfare.** On the Western Front a network of trenches stretched from the North Sea to Switzerland. For months the front hardly moved. This is called **trench warfare**.
 
-            **Battle of material.** Both sides still wanted to break through. So they used more and more material: shells, poison gas, later tanks and aircraft. The factories at home produced it, and railways brought it to the front, along with the soldiers. A battle in which the amount of material matters so much is called a **battle of material**. At Verdun in France, Germans fought the French in 1916. Hundreds of thousands of soldiers died there in about ten months. Yet the front hardly moved.
+            **Battle of material.** Both sides still wanted to break through. So they used more and more material: shells, poison gas, later tanks and aircraft. The factories at home produced it, and railways brought it to the front, along with the soldiers. A battle in which the amount of material matters so much is called a **battle of material**. At Verdun in France, Germans fought the French in 1916. Hundreds of thousands of soldiers died there in about ten months. Yet the front hardly moved. Because factories, railways and new weapons shaped the war, it is called an **industrial war**.
 
             **Why did the soldiers stay?** They had to obey orders, and anyone who ran away was harshly punished. Many also believed they were defending their country. And many did not want to let their comrades down.
       - type: definition
@@ -228,12 +229,12 @@ blocks:
               de: "Richtig: Verteidigen war leichter als Angreifen."
               en: "Right: defending was easier than attacking."
           - text:
-              de: Der Angriff gelingt nur, wenn vorher Reiter auf Pferden die Gräben überrennen.
-              en: The attack only succeeds if soldiers on horseback overrun the trenches first.
+              de: Der Angriff gelingt leicht, wenn vorher sehr viele Granaten auf den Graben geschossen werden.
+              en: The attack succeeds easily if a great many shells are fired at the trench first.
             correct: false
             info:
-              de: Pferde hatten gegen Maschinengewehre keine Chance.
-              en: Horses had no chance against machine guns.
+              de: Auch nach sehr vielen Granaten kam man kaum voran.
+              en: Even after huge numbers of shells, armies hardly advanced.
         explanation:
           de: Beim Angriff starben sehr viele Soldaten. Deshalb blieben beide Seiten in den Gräben, und die Front bewegte sich kaum.
           en: Very many soldiers died in attacks. So both sides stayed in their trenches, and the front hardly moved.

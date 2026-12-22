@@ -34,7 +34,16 @@ Language (epic Nachtrag 6): short clear sentences, say how statements connect an
 
 ## Figures
 
-Historical images are originals (photos, painting, cartoon, poster, field post card) in `src/images/*.jpg`, delivered with `nachweis.yaml` (branch `vorgaben`, `bilder/geschichte-erster-weltkrieg/`), shown as `figure` with source, author, licence; they are captioned as source or retelling. Own SVGs only for schemas: `buendnisse-1914`, `kriegsbeginn-1914`, `schuetzengraben` (cross-section); no text in the SVGs, labels via `labelled-figure`. Missing originals (ration card, war memorial, no man's land, German poster, Petrograd) are described in text only. Maps: `src/data/europa-grundkarte.yaml` (copy from the G-02 template, Natural Earth) and `weltkrieg-gebiete.yaml`/`weltkrieg-orte.yaml`: areas built from today's country borders plus own cut lines (rough, marked as a drawing). Pattern 1 = Central Powers/losers, 2 = Entente/winners, 3 = neutral/other, 4 = new states, 5 = Soviet Russia. Components `ZeitstrahlAnzeige` and `KarteAnzeige` are copies from the epic's G-01/G-02 (origin in file head). The timeline takes `texte.ausschnitt`.
+Historical images are originals (photos, painting, cartoon, poster, field post card) in `src/images/*.jpg`, delivered with `nachweis.yaml` (branch `vorgaben`, `bilder/geschichte-erster-weltkrieg/`), shown as `figure` with source, author, licence; they are captioned as source or retelling. Own SVGs only for schemas: `buendnisse-1914`, `kriegsbeginn-1914`, `schuetzengraben` (cross-section); no text in the SVGs, labels via `labelled-figure`. Missing originals (ration card, war memorial, no man's land, German poster, Petrograd) are described in text only. Maps: `src/data/europa-grundkarte.yaml` (copy from the G-02 template, Natural Earth) and `weltkrieg-gebiete.yaml`/`weltkrieg-orte.yaml`: areas built from today's country borders plus own cut lines (rough, marked as a drawing). Pattern 1 (blue stripes) = Entente/winners, 2 (red grid) = Triple Alliance, Central Powers/losers (same colours as `buendnisse-1914.svg`), 3 = neutral, 4 = new states, 5 = Soviet Russia. A map state lists only areas the page talks about: no `andere`; an area whose id is new compared with the state before is marked “geändert”. Components `ZeitstrahlAnzeige` and `KarteAnzeige` are copies from the epic's G-01/G-02 (origin in file head). The timeline takes `texte.ausschnitt`.
+
+## Components
+
+Introduce a component where it first appears (what you see, what you can operate); later pages only name the task. One line per component:
+
+- `ZeitstrahlAnzeige`: introduced on `buendnisse`; read only; terms „Zeitstrahl“ / “timeline”; labels „Maßstab: die ganze Geschichte“, „Davor schon eingetragen:“; same three earlier events everywhere (Reformation 1517, Französische Revolution 1789, Imperialismus 1880).
+- `KarteAnzeige`: introduced on `buendnisse`; buttons above the map switch the state; terms „Karte“ / “map”; labels „geändert“ / “changed” (thick border), colours as under Figures, places only if the page names them.
+- `timeline` block: introduced on `julikrise`; read from top (earliest) to bottom; term „Zeitleiste“ / “event list” (never „Zeitstrahl“).
+- `labelled-figure`: introduced on `buendnisse`; markers in the drawing, explained by the list below; term „Zeichnung“ / “drawing”; on `buendnisse` red = Dreibund, blue = Entente, solid = firm duty, dotted = understanding.
 
 ## Sources
 

@@ -61,8 +61,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Der Zeitstrahl erzählt die wichtigsten Schritte in unseren Worten."
-          en: "How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The timeline tells the most important steps in our own words."
+          de: "Wie wurde aus dem Attentat in wenigen Wochen ein Krieg? Die Regierungen schrieben sich Telegramme und amtliche Briefe. Die Zeitleiste erzählt die wichtigsten Schritte in unseren Worten. Sie ist eine Liste mit Daten, das früheste steht oben. Lies sie von oben nach unten; antippen musst du nichts."
+          en: "How did the assassination turn into war within a few weeks? The governments sent each other telegrams and official letters. The event list tells the most important steps in our own words. It is a list with dates, the earliest at the top. Read it from top to bottom; there is nothing to tap."
       - type: timeline
         events:
           - {
@@ -142,9 +142,9 @@ blocks:
         licence: CC-BY-4.0
         labels:
           - { x: 6.5, y: 50, text: { de: Sarajevo, en: Sarajevo } }
-          - { x: 20.5, y: 50, text: { de: Wien, en: Vienna } }
-          - { x: 34.5, y: 50, text: { de: Belgrad, en: Belgrade } }
-          - { x: 48.5, y: 50, text: { de: Sankt Petersburg, en: Saint Petersburg } }
+          - { x: 20.5, y: 50, text: { de: "Wien (Österreich-Ungarn)", en: "Vienna (Austria-Hungary)" } }
+          - { x: 34.5, y: 50, text: { de: "Belgrad (Serbien)", en: "Belgrade (Serbia)" } }
+          - { x: 48.5, y: 50, text: { de: "Sankt Petersburg (Russland)", en: "Saint Petersburg (Russia)" } }
           - { x: 62.5, y: 50, text: { de: Berlin, en: Berlin } }
           - { x: 76.5, y: 50, text: { de: Paris, en: Paris } }
           - { x: 90.5, y: 50, text: { de: London, en: London } }
